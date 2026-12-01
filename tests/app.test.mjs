@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, readdirSync, statSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { allImageSources, availabilityChecked, classifyIntent, contact, imagePreloadsForPath, pageMeta, pricing, routes, servicePages, siteUrl, structuredDataForPath, validateForm } from "../src/site.js";
 
 test("route manifest and shared business facts stay complete", () => {
@@ -96,4 +96,37 @@ test("production form handlers require authenticated SMTP and preserve delivery 
   assert.match(tour, /tour-admin/);
   assert.match(tour, /tour-customer/);
   assert.match(tour, /confirmation_sent/);
+});
+
+test("structured data describes services, prices and visible FAQs", () => {
+  const types = (path) => structuredDataForPath(path)["@graph"].map((item) => item["@type"]);
+  assert.deepEqual(types("/meeting-rooms"), ["LocalBusiness", "WebPage", "BreadcrumbList", "Service", "FAQPage", "MeetingRoom"]);
+  assert.deepEqual(structuredDataForPath("/meeting-rooms/"), structuredDataForPath("/meeting-rooms"));
+  const service = structuredDataForPath("/meeting-rooms")["@graph"].find((item) => item["@type"] === "Service");
+  assert.equal(service.offers.price, 60);
+  assert.equal(service.offers.priceCurrency, "NZD");
+  assert.equal(service.offers.priceSpecification.valueAddedTaxIncluded, false);
+  assert.equal(structuredDataForPath("/virtual-office-auckland")["@graph"].find((item) => item["@type"] === "Service").offers, undefined);
+  const faq = structuredDataForPath("/office-suites")["@graph"].find((item) => item["@type"] === "FAQPage");
+  assert.deepEqual(faq.mainEntity.map((item) => item.name), servicePages.offices.faqs.map(([question]) => question));
+  const business = JSON.stringify(structuredDataForPath("/")["@graph"].find((item) => item["@type"] === "LocalBusiness"));
+  assert.doesNotMatch(business, /openingHours|aggregateRating|review/i);
+});
+
+test("build prerenders crawlable pages and crawler files", { skip: !existsSync(new URL("../dist/client/sitemap.xml", import.meta.url)) }, () => {
+  const read = (file) => readFileSync(new URL(`../dist/client/${file}`, import.meta.url), "utf8");
+  for (const [route] of routes) {
+    const html = read(route === "/" ? "index.html" : `${route.slice(1)}/index.html`);
+    assert.match(html, /<div id="root">.*<a class="skip-link"/);
+    assert.match(html, /<h1[\s>]/);
+    assert.ok(html.includes(`<link rel="canonical" href="https://cloudstudios.co.nz${route}" />`));
+    assert.ok(read("sitemap.xml").includes(`<loc>https://cloudstudios.co.nz${route}</loc>`));
+  }
+  assert.match(read("meeting-rooms/index.html"), /\$60 \/ hour/);
+  assert.match(read("faq/index.html"), /How much is a dedicated desk\?/);
+  assert.match(read("404.html"), /noindex,follow/);
+  assert.doesNotMatch(read("404.html"), /rel="canonical"/);
+  assert.match(read("robots.txt"), /Sitemap: https:\/\/cloudstudios\.co\.nz\/sitemap\.xml/);
+  assert.match(read("llms.txt"), /^# Cloud Studios/);
+  assert.doesNotMatch(read("llms.txt"), /Lunar Palace/);
 });

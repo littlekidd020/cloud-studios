@@ -214,6 +214,7 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
 .context-faq .text-link { margin-top: 32px; }
 .context-faq details { border-bottom: 1px solid var(--line); }
 .context-faq summary { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 20px; min-height: 94px; cursor: pointer; list-style: none; font: 500 clamp(24px, 2.4vw, 34px)/1.1 var(--serif); }
+.context-faq summary h3 { margin: 0; font: inherit; letter-spacing: inherit; }
 .context-faq summary::-webkit-details-marker { display: none; }
 .context-faq summary svg { transition: transform .25s; }
 .context-faq details[open] summary svg { transform: rotate(180deg); }

@@ -6,7 +6,7 @@ import {
   ClockCounterClockwise, CurrencyDollar, EnvelopeSimple, List, MapPin, Phone, X,
 } from "@phosphor-icons/react";
 import { HeroScene } from "./HeroScene.jsx";
-import { allImageSources, assets, availabilityChecked, classifyIntent, contact, imagePreloadsForPath, pageMeta, pricing, routes, servicePages, services, siteUrl, structuredDataForPath, validateForm } from "./site.js";
+import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, normalizePath, pageMeta, pricing, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
 
 const primaryNav = [
   ["/meeting-rooms", "Meeting rooms"], ["/virtual-office-auckland", "Virtual office"],
@@ -29,7 +29,7 @@ export function App() {
   return <BrowserRouter><Site /></BrowserRouter>;
 }
 
-function Site() {
+export function Site() {
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
   const previousPath = useRef(location.pathname);
@@ -90,7 +90,7 @@ function Site() {
   }, [location.pathname]);
 
   return <>
-    <Meta path={location.pathname} />
+    <Meta path={normalizePath(location.pathname)} />
     <a className="skip-link" href="#main">Skip to content</a>
     <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
     <main id="main">
@@ -131,6 +131,9 @@ function Meta({ path }) {
     setMeta("name", "twitter:card", "summary_large_image");
     setMeta("name", "twitter:title", meta.title);
     setMeta("name", "twitter:description", meta.description);
+    setMeta("property", "og:image", socialImageForPath(path));
+    setMeta("name", "twitter:image", socialImageForPath(path));
+    setMeta("name", "robots", pageMeta[path] ? "index,follow,max-image-preview:large" : "noindex,follow");
     document.querySelectorAll('link[data-route-image]').forEach((node) => node.remove());
     imagePreloadsForPath(path).forEach((source) => {
       const preload = document.createElement("link");
@@ -210,6 +213,9 @@ function Header({ menuOpen, setMenuOpen }) {
   const toggleRef = useRef(null);
   const menuRef = useRef(null);
   const header = useDirectionalHeader(menuOpen);
+  // The menu portal attaches after mount so prerendered pages hydrate against identical markup.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   useEffect(() => {
     if (!menuOpen) return;
@@ -277,7 +283,7 @@ function Header({ menuOpen, setMenuOpen }) {
         <button ref={toggleRef} className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-controls="mobile-menu" aria-label={menuOpen ? "Close menu" : "Open menu"}>{menuOpen ? <X /> : <List />}</button>
       </div>
     </header>
-    {createPortal(menu, document.body)}
+    {mounted ? createPortal(menu, document.body) : null}
   </>;
 }
 
@@ -383,20 +389,34 @@ function ContactCard({ tour = false }) {
   return <aside className="contact-card"><img src={tour ? assets.meetingFour : assets.building} alt={tour ? "Cloud Studios meeting area" : "Cloud Studios exterior"} loading="eager" decoding="async" /><div><p>{tour ? "Most tours take 10–15 minutes and there is no commitment." : "Prefer to contact the team directly?"}</p><small>Cloud Studios confirms availability directly.</small><a href={contact.phoneHref}><Phone />{contact.phone}</a><a href={`mailto:${contact.email}`}><EnvelopeSimple />{contact.email}</a><a href={contact.maps} target="_blank" rel="noreferrer"><MapPin />Get directions</a></div></aside>;
 }
 
+// Prerendered pages carry no query string. The form first renders exactly as prerendered, then
+// remounts once in the browser so ?interest=, ?sent= and ?ref= initialise it as they always have.
+let pageHydrated = false;
+
 function EnquiryForm({ type }) {
+  const location = useLocation();
+  const [hydrated, setHydrated] = useState(pageHydrated);
+  useEffect(() => {
+    pageHydrated = true;
+    setHydrated(true);
+  }, []);
+  return <EnquiryFormFields key={hydrated ? "browser" : "prerender"} type={type} search={hydrated ? location.search : ""} />;
+}
+
+function EnquiryFormFields({ type, search }) {
   const isTour = type === "tour";
   const required = isTour ? ["name", "email", "preferred_datetime", "interest"] : ["name", "email", "subject", "message"];
   const [errors, setErrors] = useState({});
   const location = useLocation();
-  const [status, setStatus] = useState(() => new URLSearchParams(location.search).get("sent") === "1" ? "success" : "idle");
+  const [status, setStatus] = useState(() => new URLSearchParams(search).get("sent") === "1" ? "success" : "idle");
   const [serverError, setServerError] = useState("");
-  const [requestId, setRequestId] = useState(() => new URLSearchParams(location.search).get("ref") || "");
-  const [confirmationSent, setConfirmationSent] = useState(() => new URLSearchParams(location.search).get("confirmation") !== "0");
+  const [requestId, setRequestId] = useState(() => new URLSearchParams(search).get("ref") || "");
+  const [confirmationSent, setConfirmationSent] = useState(() => new URLSearchParams(search).get("confirmation") !== "0");
   const summaryRef = useRef(null);
   const successRef = useRef(null);
   const resetPending = useRef(false);
   const started = useRef(false);
-  const requestedInterest = new URLSearchParams(location.search).get("interest") || "";
+  const requestedInterest = new URLSearchParams(search).get("interest") || "";
   const tourInterests = ["Dedicated Desks", "Office Suites", "Meeting Rooms", "Virtual Office", "Not sure — recommend me"];
 
   useEffect(() => {
@@ -487,7 +507,7 @@ function Field({ name, label, type = "text", required = false, error, ...inputPr
 }
 
 function ContextFaqs({ title, items }) {
-  return <section className="context-faq section-shell"><div><p className="eyebrow">Useful before you enquire</p><h2>{title}</h2><Link className="text-link" to="/faq">View all FAQs <ArrowRight /></Link></div><div>{items.map(([question, answer], index) => <details key={question} open={index === 0}><summary>{question}<CaretDown /></summary><p>{answer}</p></details>)}</div></section>;
+  return <section className="context-faq section-shell"><div><p className="eyebrow">Useful before you enquire</p><h2>{title}</h2><Link className="text-link" to="/faq">View all FAQs <ArrowRight /></Link></div><div>{items.map(([question, answer], index) => <details key={question} open={index === 0}><summary><h3>{question}</h3><CaretDown /></summary><p>{answer}</p></details>)}</div></section>;
 }
 
 function FaqPage() {

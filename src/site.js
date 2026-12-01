@@ -63,6 +63,7 @@ export const services = [
     title: "Private Office Suites",
     summary: "Premium serviced offices in Epsom, Auckland, for people who value privacy, focus and a polished place to meet clients.",
     price: "From $1,200 + GST / month",
+    offer: { price: 1200, unit: "month", from: true },
     availability: "Waitlist open · M2 team suite POA",
     image: assets.office,
     imageAlt: "Furnished private office at Cloud Studios",
@@ -74,6 +75,7 @@ export const services = [
     title: "Dedicated Desks",
     summary: "A fixed, reserved workstation in a calm Epsom coworking space, available part-time or full-time.",
     price: "From $300 + GST / month",
+    offer: { price: 300, unit: "month", from: true },
     image: assets.desks,
     imageAlt: "Dedicated desk workspace at Cloud Studios",
     features: ["A desk that stays yours", "Meeting-room options", "A clear path into a private office"],
@@ -84,6 +86,7 @@ export const services = [
     title: "Meeting Rooms",
     summary: "A practical, professional meeting and training room in Epsom with fast internet and straightforward booking.",
     price: "From $60 + GST / hour",
+    offer: { price: 60, unit: "hour", from: true },
     image: assets.meeting,
     imageAlt: "Cloud Studios meeting room set for a workshop",
     features: ["Up to 12 boardroom-style", "20+ for presentations", "65-inch interactive display and HDMI"],
@@ -126,7 +129,7 @@ export const availabilityChecked = "1 September 2026";
 export const servicePages = {
   offices: {
     title: "Private Office Suites",
-    intro: "A private, furnished room for your team, with the practical details already taken care of.",
+    intro: "Cloud Studios private office suites in Epsom, Auckland are furnished, lockable rooms for 1–4 people, with Wi-Fi, utilities and shared amenities included.",
     kicker: "From $1,200 + GST / month · all-inclusive · waitlist open",
     action: { label: "Book a viewing", to: "/book-a-tour?interest=Office%20Suites#tour-form" },
     gallery: [assets.officeOne, assets.officeTwo, assets.officeThree],
@@ -144,7 +147,7 @@ export const servicePages = {
   },
   desks: {
     title: "Dedicated Desks in Epsom",
-    intro: "Your own reserved workstation in a professional coworking environment, with part-time and full-time options.",
+    intro: "A Cloud Studios dedicated desk is your own reserved workstation in a quiet Epsom coworking space near Newmarket, part-time or full-time.",
     kicker: "From $300 + GST / month",
     action: { label: "Book a desk tour", to: "/book-a-tour?interest=Dedicated%20Desks#tour-form" },
     gallery: [assets.desksWide, assets.desks, assets.desksTwo],
@@ -163,7 +166,7 @@ export const servicePages = {
   meeting: {
     title: "Meeting & Training Room Hire",
     image: assets.meetingM1,
-    intro: "A flexible room for workshops, presentations and client conversations, close to Newmarket in Epsom.",
+    intro: "Cloud Studios hires out a meeting and training room in Epsom, near Newmarket, seating 12 boardroom-style or 20+ for presentations.",
     kicker: "$60 / hour (+GST) · clear confirmation",
     action: { label: "Check availability", to: "/contact?interest=Meeting%20Rooms#enquiry" },
     gallery: [assets.meetingM1, assets.meetingFour, assets.meetingClassroom],
@@ -181,7 +184,7 @@ export const servicePages = {
   },
   virtual: {
     title: "Virtual Office Services",
-    intro: "Build a credible Auckland presence with a professional Epsom address and mail handling.",
+    intro: "A Cloud Studios virtual office gives your business a professional Epsom, Auckland address with mail handling, without renting a permanent office.",
     kicker: "Enquire for current options",
     action: { label: "Ask about virtual office", to: "/contact?interest=Virtual%20Office#enquiry" },
     gallery: [assets.virtual, assets.building, assets.community],
@@ -208,6 +211,9 @@ export const faqs = [
   ["What is a dedicated desk?", "A dedicated desk is a fixed workstation reserved for you, so you can leave your setup in place between visits."],
   ["How many people fit in the meeting room?", "The main room seats up to 12 boardroom-style and can accommodate more than 20 people for presentations."],
   ["Can I use Cloud Studios as my business address?", "Yes. Virtual office services include a professional Epsom business address and mail handling."],
+  ["How much does it cost to hire the meeting room?", "Meeting and training room hire at Cloud Studios in Epsom is $60 per hour, $200 per half day or $360 per full day, all plus GST. Ask about recurring or multi-day bookings."],
+  ["How much is a dedicated desk?", "Dedicated desks start from $300 + GST per month part-time and from $430 + GST per month full-time."],
+  ["How much is a private office?", "Private office suites start from $1,200 + GST per month, including internet, utilities and shared amenities. The M2 team suite for up to eight people is priced on application."],
 ];
 
 export const pageMeta = {
@@ -243,8 +249,31 @@ export function imagePreloadsForPath(path) {
   return [assets.logo, ...(routeImages[path] || [])];
 }
 
-export function structuredDataForPath(path) {
+export function normalizePath(path = "/") {
+  return path.length > 1 ? path.replace(/\/+$/, "") || "/" : "/";
+}
+
+export function socialImageForPath(path) {
+  const [, hero] = imagePreloadsForPath(normalizePath(path));
+  return `${siteUrl}${hero && normalizePath(path) !== "/" ? hero : assets.location}`;
+}
+
+function faqEntity(items) {
+  return {
+    "@type": "FAQPage",
+    mainEntity: items.map(([question, answer]) => ({
+      "@type": "Question",
+      name: question,
+      acceptedAnswer: { "@type": "Answer", text: answer },
+    })),
+  };
+}
+
+export function structuredDataForPath(rawPath) {
+  const path = normalizePath(rawPath);
   const businessId = `${siteUrl}/#business`;
+  const pageUrl = `${siteUrl}${path}`;
+  const meta = pageMeta[path];
   const graph = [];
 
   if (path === "/") {
@@ -253,6 +282,7 @@ export function structuredDataForPath(path) {
       "@id": `${siteUrl}/#website`,
       url: `${siteUrl}/`,
       name: contact.brand,
+      inLanguage: "en-NZ",
       publisher: { "@id": businessId },
     });
   }
@@ -261,8 +291,10 @@ export function structuredDataForPath(path) {
     "@type": "LocalBusiness",
     "@id": businessId,
     name: contact.brand,
+    description: pageMeta["/"].description,
     url: `${siteUrl}/`,
     logo: `${siteUrl}${assets.logo}`,
+    image: [assets.location, assets.office, assets.meetingM1, assets.desks].map((source) => `${siteUrl}${source}`),
     telephone: "+6492188670",
     email: contact.email,
     address: {
@@ -274,33 +306,103 @@ export function structuredDataForPath(path) {
       addressCountry: "NZ",
     },
     geo: { "@type": "GeoCoordinates", latitude: contact.latitude, longitude: contact.longitude },
+    hasMap: contact.maps,
     areaServed: "Auckland",
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      telephone: "+6492188670",
+      email: contact.email,
+      areaServed: "NZ",
+      availableLanguage: "en",
+    },
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Workspace services",
+      itemListElement: services.map((item) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: item.title, url: `${siteUrl}${item.path}` } })),
+    },
   });
+
+  if (meta) {
+    graph.push({
+      "@type": "WebPage",
+      "@id": `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: meta.title,
+      description: meta.description,
+      inLanguage: "en-NZ",
+      isPartOf: { "@id": `${siteUrl}/#website` },
+      about: { "@id": businessId },
+      primaryImageOfPage: socialImageForPath(path),
+    });
+  }
+
+  const label = routes.find(([route]) => route === path)?.[1];
+  if (label && path !== "/") {
+    graph.push({
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+        { "@type": "ListItem", position: 2, name: label, item: pageUrl },
+      ],
+    });
+  }
 
   const service = services.find((item) => item.path === path);
   if (service) {
-    graph.push({
+    const entity = {
       "@type": "Service",
+      "@id": `${pageUrl}#service`,
       name: service.title,
+      serviceType: service.title,
       description: service.summary,
+      url: pageUrl,
+      image: `${siteUrl}${service.image}`,
       areaServed: "Auckland",
       provider: { "@id": businessId },
+    };
+    if (service.offer) {
+      entity.offers = {
+        "@type": "Offer",
+        url: pageUrl,
+        priceCurrency: "NZD",
+        price: service.offer.price,
+        description: service.price,
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          priceCurrency: "NZD",
+          price: service.offer.price,
+          unitText: service.offer.unit,
+          valueAddedTaxIncluded: false,
+        },
+      };
+    }
+    graph.push(entity);
+    const page = servicePages[servicePageKeys[path]];
+    if (page) graph.push(faqEntity(page.faqs));
+  }
+
+  if (path === "/meeting-rooms") {
+    graph.push({
+      "@type": "MeetingRoom",
+      name: "Cloud Studios meeting and training room",
+      description: servicePages.meeting.intro,
+      maximumAttendeeCapacity: 20,
+      containedInPlace: { "@id": businessId },
+      amenityFeature: [
+        { "@type": "LocationFeatureSpecification", name: "65-inch interactive display", value: true },
+        { "@type": "LocationFeatureSpecification", name: "HDMI connection", value: true },
+        { "@type": "LocationFeatureSpecification", name: "Fast internet", value: true },
+      ],
     });
   }
 
-  if (path === "/faq") {
-    graph.push({
-      "@type": "FAQPage",
-      mainEntity: faqs.map(([question, answer]) => ({
-        "@type": "Question",
-        name: question,
-        acceptedAnswer: { "@type": "Answer", text: answer },
-      })),
-    });
-  }
+  if (path === "/faq") graph.push(faqEntity(faqs));
 
   return { "@context": "https://schema.org", "@graph": graph };
 }
+
+const servicePageKeys = { "/office-suites": "offices", "/dedicated-desks": "desks", "/meeting-rooms": "meeting", "/virtual-office-auckland": "virtual" };
 
 export function validateForm(values, required) {
   const errors = Object.fromEntries(required.filter((name) => !String(values[name] || "").trim()).map((name) => [name, "This field is required."]));
