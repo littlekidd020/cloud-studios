@@ -6,7 +6,7 @@ import {
   ClockCounterClockwise, CurrencyDollar, EnvelopeSimple, List, MapPin, Phone, X,
 } from "@phosphor-icons/react";
 import { HeroScene } from "./HeroScene.jsx";
-import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, normalizePath, pageMeta, pricing, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
+import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, normalizePath, pageMeta, priceList, pricing, pricingSummary, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
 
 const primaryNav = [
   ["/meeting-rooms", "Meeting rooms"], ["/virtual-office-auckland", "Virtual office"],
@@ -104,6 +104,7 @@ export function Site() {
         <Route path="/community" element={<EditorialPage type="community" />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/book-a-tour" element={<TourPage />} />
+        <Route path="/pricing" element={<PricingPage />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/privacy-policy" element={<PolicyPage type="privacy" />} />
         <Route path="/workplace-policy" element={<PolicyPage type="workplace" />} />
@@ -508,6 +509,25 @@ function Field({ name, label, type = "text", required = false, error, ...inputPr
 
 function ContextFaqs({ title, items }) {
   return <section className="context-faq section-shell"><div><p className="eyebrow">Useful before you enquire</p><h2>{title}</h2><Link className="text-link" to="/faq">View all FAQs <ArrowRight /></Link></div><div>{items.map(([question, answer], index) => <details key={question} open={index === 0}><summary><h3>{question}</h3><CaretDown /></summary><p>{answer}</p></details>)}</div></section>;
+}
+
+const priceFaqs = faqs.filter(([question]) => question.startsWith("How much"));
+
+function PricingPage() {
+  return <>
+    <section className="form-page-heading pricing-heading"><p className="eyebrow">Current published rates</p><h1 tabIndex="-1">Workspace<br /><em>pricing.</em></h1><p>{pricingSummary}</p></section>
+    <section className="pricing-overview section-shell" aria-labelledby="price-list-title">
+      <h2 id="price-list-title" className="sr-only">Cloud Studios price list</h2>
+      <table className="pricing-table">
+        <caption>All prices in NZD and exclude GST. Published details checked {availabilityChecked}.</caption>
+        <thead><tr><th scope="col">Workspace</th><th scope="col">Option</th><th scope="col">Price</th><th scope="col">What it covers</th></tr></thead>
+        <tbody>{priceList.map(({ service, path, option, price, detail }) => <tr key={`${service}-${option}`}><th scope="row" data-label="Workspace"><Link to={path}>{service}</Link></th><td data-label="Option">{option}</td><td data-label="Price"><strong>{price}</strong></td><td data-label="What it covers">{detail}</td></tr>)}</tbody>
+      </table>
+      <div className="pricing-actions"><Link className="primary-button" to="/book-a-tour" data-intent="tour_cta"><CalendarBlank size={20} />Book a tour<ArrowRight /></Link><Link className="text-link" to="/contact#enquiry">Ask about a quote <ArrowRight /></Link></div>
+    </section>
+    <ContextFaqs title="Pricing questions" items={priceFaqs} />
+    <TourBand />
+  </>;
 }
 
 function FaqPage() {

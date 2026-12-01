@@ -1,14 +1,14 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
-import { allImageSources, availabilityChecked, classifyIntent, contact, imagePreloadsForPath, pageMeta, pricing, routes, servicePages, siteUrl, structuredDataForPath, validateForm } from "../src/site.js";
+import { allImageSources, availabilityChecked, classifyIntent, contact, imagePreloadsForPath, pageMeta, priceList, pricing, pricingSummary, routes, servicePages, siteUrl, structuredDataForPath, validateForm } from "../src/site.js";
 
 test("route manifest and shared business facts stay complete", () => {
-  assert.equal(routes.length, 14);
+  assert.equal(routes.length, 15);
   assert.deepEqual(routes.map(([path]) => path), [
     "/", "/office-suites", "/dedicated-desks", "/meeting-rooms",
     "/virtual-office-auckland", "/experiences", "/community", "/contact",
-    "/book-a-tour", "/faq", "/privacy-policy", "/workplace-policy", "/terms-of-service", "/location",
+    "/book-a-tour", "/pricing", "/faq", "/privacy-policy", "/workplace-policy", "/terms-of-service", "/location",
   ]);
   assert.equal(contact.email, "admin@cloudstudios.co.nz");
   assert.equal(contact.phoneHref, "tel:+6492188670");
@@ -133,4 +133,14 @@ test("build prerenders crawlable pages and crawler files", { skip: !existsSync(n
   // Google shows the site icon in results only when the homepage declares a crawlable, square icon.
   assert.match(read("index.html"), /<link rel="icon" href="\/favicon\.ico"/);
   for (const icon of ["favicon.ico", "favicon-192.png", "apple-touch-icon.png"]) assert.ok(existsSync(new URL(`../dist/client/${icon}`, import.meta.url)));
+});
+
+test("pricing page repeats only the published prices", () => {
+  const published = [...pricing.desks, ...pricing.meeting].map(([, price]) => price);
+  assert.ok(published.every((price) => priceList.some((row) => row.price === price)));
+  for (const figure of ["$1,200", "$300", "$430", "$60", "$200", "$360"]) assert.ok(pricingSummary.includes(figure), figure);
+  assert.ok(priceList.some((row) => row.path === "/virtual-office-auckland" && /Enquire/.test(row.price)));
+  const catalog = structuredDataForPath("/pricing")["@graph"].find((item) => item["@type"] === "OfferCatalog");
+  assert.deepEqual(catalog.itemListElement.map((offer) => offer.price), [1200, 300, 60]);
+  assert.ok(catalog.itemListElement.every((offer) => offer.priceSpecification.valueAddedTaxIncluded === false));
 });

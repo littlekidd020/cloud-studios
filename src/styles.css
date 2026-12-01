@@ -262,6 +262,19 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
 .success-state > p:not(.eyebrow) { max-width: 540px; margin-top: 24px; font-size: 14px; line-height: 1.8; }
 .success-state .button-row { margin-top: 34px; }
 
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.pricing-heading { padding-bottom: 90px; }
+.pricing-heading > p:last-child { max-width: 760px; }
+.pricing-overview { padding-block: 20px 110px; }
+.pricing-table { width: 100%; border-collapse: collapse; text-align: left; }
+.pricing-table caption { caption-side: bottom; padding-top: 22px; color: var(--gold-ink); font-size: 10px; font-weight: 700; letter-spacing: .1em; text-align: left; text-transform: uppercase; }
+.pricing-table thead th { padding: 0 20px 16px 0; border-bottom: 1px solid var(--ink); color: var(--gold-ink); font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.pricing-table tbody th, .pricing-table td { padding: 26px 20px 26px 0; border-bottom: 1px solid var(--line); vertical-align: top; font-size: 14px; line-height: 1.6; }
+.pricing-table tbody th { font: 500 26px/1.1 var(--serif); }
+.pricing-table tbody th a { border-bottom: 1px solid transparent; transition: border-color .2s; }
+.pricing-table tbody th a:hover, .pricing-table tbody th a:focus-visible { border-color: currentColor; }
+.pricing-table td strong { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.pricing-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 28px 40px; margin-top: 54px; }
 .faq-heading { padding-bottom: 100px; }
 .faq-list { padding-block: 40px 140px; }
 .faq-list details { border-bottom: 1px solid var(--line); }
@@ -315,6 +328,14 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
 }
 
 @media (max-width: 900px) {
+  .pricing-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .pricing-table, .pricing-table tbody, .pricing-table tr, .pricing-table th, .pricing-table td { display: block; width: 100%; }
+  .pricing-table caption { display: block; width: 100%; padding: 0 0 6px; line-height: 1.7; }
+  .pricing-table tr { padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .pricing-table tbody th, .pricing-table td { padding: 4px 0; border: 0; }
+  .pricing-table tbody th { margin-bottom: 8px; font-size: 24px; }
+  .pricing-table td::before { content: attr(data-label); display: block; color: var(--gold-ink); font-size: 9px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+  .pricing-table td strong { white-space: normal; }
   .site-header { position: fixed; height: 92px; grid-template-columns: 100px 1fr; padding: 0 20px; }
   .brand { width: 96px; height: 92px; border-radius: 0 0 48px 48px; }
   .desktop-nav, .header-tour { display: none; }

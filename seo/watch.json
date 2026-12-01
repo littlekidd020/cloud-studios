@@ -1,0 +1,213 @@
+{
+ "pages": {
+  "https://cloudstudios.co.nz/": {
+   "url": "https://cloudstudios.co.nz/",
+   "status": 200,
+   "error": null,
+   "final_url": "https://cloudstudios.co.nz/",
+   "redirects": 0,
+   "ttfb": 0.225,
+   "title": "Cloud Studios | Serviced Offices & Coworking Epsom",
+   "h1": [
+    "Space to focus.Room to grow."
+   ],
+   "canonical": "https://cloudstudios.co.nz/",
+   "noindex": false,
+   "words": 222,
+   "js_shell": false,
+   "jsonld": [
+    "LocalBusiness",
+    "WebPage",
+    "WebSite"
+   ],
+   "blocked": [],
+   "in_sitemap": true,
+   "sitemap_ok": true,
+   "expect": [
+    "Cloud Studios"
+   ]
+  },
+  "https://cloudstudios.co.nz/office-suites": {
+   "url": "https://cloudstudios.co.nz/office-suites",
+   "status": 200,
+   "error": null,
+   "final_url": "https://cloudstudios.co.nz/office-suites",
+   "redirects": 0,
+   "ttfb": 0.227,
+   "title": "Private Office Suites Epsom | Cloud Studios",
+   "h1": [
+    "Private Office Suites"
+   ],
+   "canonical": "https://cloudstudios.co.nz/office-suites",
+   "noindex": false,
+   "words": 297,
+   "js_shell": false,
+   "jsonld": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Offer",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "blocked": [],
+   "in_sitemap": true,
+   "sitemap_ok": true,
+   "expect": [
+    "$1,200"
+   ]
+  },
+  "https://cloudstudios.co.nz/dedicated-desks": {
+   "url": "https://cloudstudios.co.nz/dedicated-desks",
+   "status": 200,
+   "error": null,
+   "final_url": "https://cloudstudios.co.nz/dedicated-desks",
+   "redirects": 0,
+   "ttfb": 0.224,
+   "title": "Dedicated Desks Epsom Auckland | Cloud Studios",
+   "h1": [
+    "Dedicated Desks in Epsom"
+   ],
+   "canonical": "https://cloudstudios.co.nz/dedicated-desks",
+   "noindex": false,
+   "words": 268,
+   "js_shell": false,
+   "jsonld": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Offer",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "blocked": [],
+   "in_sitemap": true,
+   "sitemap_ok": true,
+   "expect": [
+    "$300"
+   ]
+  },
+  "https://cloudstudios.co.nz/meeting-rooms": {
+   "url": "https://cloudstudios.co.nz/meeting-rooms",
+   "status": 200,
+   "error": null,
+   "final_url": "https://cloudstudios.co.nz/meeting-rooms",
+   "redirects": 0,
+   "ttfb": 0.226,
+   "title": "Meeting & Training Room Hire Epsom | Cloud Studios",
+   "h1": [
+    "Meeting & Training Room Hire"
+   ],
+   "canonical": "https://cloudstudios.co.nz/meeting-rooms",
+   "noindex": false,
+   "words": 253,
+   "js_shell": false,
+   "jsonld": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "MeetingRoom",
+    "Offer",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "blocked": [],
+   "in_sitemap": true,
+   "sitemap_ok": true,
+   "expect": [
+    "$60"
+   ]
+  },
+  "https://cloudstudios.co.nz/virtual-office-auckland": {
+   "url": "https://cloudstudios.co.nz/virtual-office-auckland",
+   "status": 200,
+   "error": null,
+   "final_url": "https://cloudstudios.co.nz/virtual-office-auckland",
+   "redirects": 0,
+   "ttfb": 0.213,
+   "title": "Virtual Office & Business Address Epsom | Cloud Studios",
+   "h1": [
+    "Virtual Office Services"
+   ],
+   "canonical": "https://cloudstudios.co.nz/virtual-office-auckland",
+   "noindex": false,
+   "words": 249,
+   "js_shell": false,
+   "jsonld": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Question",
+    "Service",
+    "WebPage"
+   ],
+   "blocked": [],
+   "in_sitemap": true,
+   "sitemap_ok": true,
+   "expect": []
+  },
+  "https://cloudstudios.co.nz/location": {
+   "url": "https://cloudstudios.co.nz/location",
+   "status": 200,
+   "error": null,
+   "final_url": "https://cloudstudios.co.nz/location",
+   "redirects": 0,
+   "ttfb": 0.212,
+   "title": "Cloud Studios Location | Epsom Auckland",
+   "h1": [
+    "Close to the city.Calm by design."
+   ],
+   "canonical": "https://cloudstudios.co.nz/location",
+   "noindex": false,
+   "words": 85,
+   "js_shell": false,
+   "jsonld": [
+    "BreadcrumbList",
+    "ListItem",
+    "LocalBusiness",
+    "WebPage"
+   ],
+   "blocked": [],
+   "in_sitemap": true,
+   "sitemap_ok": true,
+   "expect": []
+  },
+  "https://cloudstudios.co.nz/faq": {
+   "url": "https://cloudstudios.co.nz/faq",
+   "status": 200,
+   "error": null,
+   "final_url": "https://cloudstudios.co.nz/faq",
+   "redirects": 0,
+   "ttfb": 0.219,
+   "title": "Cloud Studios FAQ | Epsom Workspace",
+   "h1": [
+    "Frequently askedquestions."
+   ],
+   "canonical": "https://cloudstudios.co.nz/faq",
+   "noindex": false,
+   "words": 338,
+   "js_shell": false,
+   "jsonld": [
+    "BreadcrumbList",
+    "FAQPage",
+    "ListItem",
+    "LocalBusiness",
+    "Question",
+    "WebPage"
+   ],
+   "blocked": [],
+   "in_sitemap": true,
+   "sitemap_ok": true,
+   "expect": []
+  }
+ },
+ "created": "2026-12-01T21:03:54+00:00",
+ "updated": "2026-12-01T21:03:54+00:00"
+}

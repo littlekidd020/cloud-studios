@@ -21,3 +21,8 @@ Judge results no earlier than 2027-02-01 (two months after go-live).
 ## 2026-12-02 — measurement baseline (no site change)
 - AI visibility: 12 frozen prompts (`seo/geo/prompts.csv` v1), Google AI Mode baseline n=1 logged in `seo/geo/ledger.csv`; report `seo/geo/report-2026-12-02.md`.
 - Keyword strategy `seo/keywords.md`, off-site tracker `seo/offsite.md`, wrong-claims tracker `seo/geo/wrong-claims.md`, first weekly review `seo/reviews/2026-12-02.md`.
+
+## 2026-12-02 — new /pricing page (local, not deployed)
+- New route `/pricing`: one price table (offices, desks, meeting room, virtual office) built from the existing published figures in `src/site.js`, answer-first summary, price FAQs, OfferCatalog JSON-LD (NZD, GST excluded). Added to sitemap, llms.txt, footer and menu (utility list).
+- Why: AI Mode quotes competitors' price tables for desk and meeting-room questions (p03–p05) and omits Cloud Studios. New URL, so no page under the 60-day WAIT is changed.
+- Expected to move: p03, p04, p05. Verdict due ~2027-01-15.

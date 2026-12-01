@@ -1,0 +1,3031 @@
+{
+ "start": "https://cloudstudios.co.nz/",
+ "origin": "https://cloudstudios.co.nz",
+ "run_at": "2026-12-02T10:03:07+1300",
+ "version": "1.0.0",
+ "market": "nz",
+ "robots": {
+  "status": 200,
+  "error": null,
+  "present": true,
+  "bytes": 209,
+  "named_agents": [
+   "*"
+  ],
+  "sitemaps": [
+   "https://cloudstudios.co.nz/sitemap.xml"
+  ],
+  "search_bots": {
+   "Googlebot": true,
+   "Bingbot": true,
+   "Applebot": true,
+   "Baiduspider": true,
+   "YandexBot": true
+  },
+  "ai_search_bots": {
+   "OAI-SearchBot": true,
+   "ChatGPT-User": true,
+   "Claude-SearchBot": true,
+   "Claude-User": true,
+   "PerplexityBot": true,
+   "Perplexity-User": true,
+   "DuckAssistBot": true,
+   "MistralAI-User": true
+  },
+  "ai_training_bots": {
+   "GPTBot": true,
+   "ClaudeBot": true,
+   "Google-Extended": true,
+   "Applebot-Extended": true,
+   "CCBot": true,
+   "Bytespider": true,
+   "meta-externalagent": true,
+   "Amazonbot": true
+  },
+  "our_agent_allowed": true,
+  "crawl_delay": null,
+  "body": "# Cloud Studios welcomes search engines and AI answer engines.\nUser-agent: *\nAllow: /\nDisallow: /send-enquiry.php\nDisallow: /send-tour.php\nDisallow: /includes/\n\nSitemap: https://cloudstudios.co.nz/sitemap.xml\n"
+ },
+ "sitemap": {
+  "checked": [
+   "https://cloudstudios.co.nz/sitemap.xml"
+  ],
+  "url_count": 14,
+  "urls": [
+   "https://cloudstudios.co.nz/",
+   "https://cloudstudios.co.nz/office-suites",
+   "https://cloudstudios.co.nz/dedicated-desks",
+   "https://cloudstudios.co.nz/meeting-rooms",
+   "https://cloudstudios.co.nz/virtual-office-auckland",
+   "https://cloudstudios.co.nz/experiences",
+   "https://cloudstudios.co.nz/community",
+   "https://cloudstudios.co.nz/contact",
+   "https://cloudstudios.co.nz/book-a-tour",
+   "https://cloudstudios.co.nz/faq",
+   "https://cloudstudios.co.nz/privacy-policy",
+   "https://cloudstudios.co.nz/workplace-policy",
+   "https://cloudstudios.co.nz/terms-of-service",
+   "https://cloudstudios.co.nz/location"
+  ],
+  "errors": [],
+  "lastmod_count": 14
+ },
+ "host": {
+  "http_to_https": {
+   "hops": [
+    [
+     301,
+     "http://cloudstudios.co.nz/"
+    ],
+    [
+     200,
+     "https://cloudstudios.co.nz/"
+    ]
+   ],
+   "final_https": true,
+   "first_status": 301
+  },
+  "alt_host": {
+   "host": "www.cloudstudios.co.nz",
+   "hops": [
+    [
+     301,
+     "https://www.cloudstudios.co.nz/"
+    ],
+    [
+     200,
+     "https://cloudstudios.co.nz/"
+    ]
+   ],
+   "redirects_to_primary": true,
+   "serves_200_itself": false,
+   "first_status": 301
+  },
+  "soft_404": {
+   "url": "https://cloudstudios.co.nz/ddhbdbfivhskne-seogeo-404-probe",
+   "final_status": 404,
+   "is_soft_404": false
+  }
+ },
+ "llms": {
+  "/llms.txt": {
+   "status": 200,
+   "present": true,
+   "bytes": 7726,
+   "head": "# Cloud Studios\n\n> Cloud Studios is a managed serviced office and coworking space at Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand, close to Newmarket. It offers private office suites, dedicated desks, meeting and training room hire and virtual office services in a quiet, low-density, work-focused environment.\n\n- Address: Level 2, 109 Great South Road, Epsom, Auckland 1051, New ",
+   "hops": [
+    [
+     200,
+     "https://cloudstudios.co.nz/llms.txt"
+    ]
+   ],
+   "final_url": "https://cloudstudios.co.nz/llms.txt",
+   "is_html": false
+  },
+  "/llms-full.txt": {
+   "status": 404,
+   "present": false,
+   "bytes": 0,
+   "head": "",
+   "hops": [
+    [
+     404,
+     "https://cloudstudios.co.nz/llms-full.txt"
+    ]
+   ],
+   "final_url": "https://cloudstudios.co.nz/llms-full.txt",
+   "is_html": true
+  }
+ },
+ "markdown": {
+  "status": 200,
+  "content_type": "text/html",
+  "rejected": false,
+  "error": null
+ },
+ "ua_test": {
+  "browser": {
+   "status": 200,
+   "bytes": 22224,
+   "challenge_page": false,
+   "error": null,
+   "elapsed": 0.219
+  },
+  "OAI-SearchBot": {
+   "status": 200,
+   "bytes": 22224,
+   "challenge_page": false,
+   "error": null,
+   "elapsed": 0.233
+  },
+  "GPTBot": {
+   "status": 429,
+   "bytes": 0,
+   "challenge_page": false,
+   "error": null,
+   "elapsed": 0.226
+  },
+  "ChatGPT-User": {
+   "status": 200,
+   "bytes": 22224,
+   "challenge_page": false,
+   "error": null,
+   "elapsed": 0.208
+  },
+  "ClaudeBot": {
+   "status": 200,
+   "bytes": 22224,
+   "challenge_page": false,
+   "error": null,
+   "elapsed": 0.21
+  },
+  "Claude-User": {
+   "status": 200,
+   "bytes": 22224,
+   "challenge_page": false,
+   "error": null,
+   "elapsed": 0.214
+  },
+  "PerplexityBot": {
+   "status": 200,
+   "bytes": 22224,
+   "challenge_page": false,
+   "error": null,
+   "elapsed": 0.312
+  }
+ },
+ "crawl": {
+  "pages": {
+   "https://cloudstudios.co.nz/": {
+    "title": "Cloud Studios | Serviced Offices & Coworking Epsom",
+    "title_count": 1,
+    "meta_description": "Premium serviced offices, dedicated desks, meeting rooms and virtual office services at 109 Great South Road, Epsom, Auckland.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Space to focus.Room to grow."
+    ],
+    "headings": [
+     [
+      1,
+      "Space to focus.Room to grow."
+     ],
+     [
+      2,
+      "Quiet Offices"
+     ],
+     [
+      2,
+      "Meeting &Making"
+     ],
+     [
+      2,
+      "ProfessionalAddress"
+     ],
+     [
+      2,
+      "Community"
+     ],
+     [
+      2,
+      "Professional space,without the noise."
+     ],
+     [
+      3,
+      "Private Office Suites"
+     ],
+     [
+      3,
+      "Dedicated Desks"
+     ],
+     [
+      3,
+      "Meeting Rooms"
+     ],
+     [
+      3,
+      "Virtual Office"
+     ],
+     [
+      2,
+      "Close to the city.Calm by design."
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 222,
+    "word_count_all": 304,
+    "html_bytes": 22232,
+    "text_ratio": 0.086,
+    "opening": "A calm, characterful workspace in Epsom. Private offices, dedicated desks, meeting rooms and a professional address with flexible terms and on-site parking.",
+    "opening_words": 22,
+    "first_block": "A calm, characterful workspace in Epsom. Private offices, dedicated desks, meeting rooms and a professional address with flexible terms and on-site parking.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "LocalBusiness",
+     "WebPage",
+     "WebSite"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 5
+    },
+    "images_total": 14,
+    "images_no_alt": [],
+    "images_no_dims": 14,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Premium serviced offices & dedicated desks Space to focus. Room to grow. A calm, characterful workspace in Epsom. Private offices, dedicated desks, meeting rooms and a professional address with flexible terms and on-site parking. Book a tour See how it feels On-site parking Near Newmarket Open-term flexibility Transparent value 109 Great South Road Epsom, Auckland EPSOM Quiet Offices Private offices for focused teams. Meeting & Making Professional rooms, ready when you are. Professional Address A credible Epsom address for business and mail. Community A professional community built around focused work. A quieter way to work Professional space, without the noise. Cloud Studios is deliberately calm and low-density: a place for meaningful work, clear conversations and teams who value their environment. Meet the community 0 1 Private Office Suites Waitlist open · M2 team suite POA 0 2 Dedicated Desks From $300 + GST / month 0 3 Meeting Rooms From $60 + GST / hour 0 4 Virtual Office Enquire for current options Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/",
+    "requested": "https://cloudstudios.co.nz/",
+    "status": 200,
+    "depth": 0,
+    "redirect_hops": 0,
+    "ttfb": 0.227,
+    "main_text": "Skip to content Premium serviced offices & dedicated desks Space to focus. Room to grow. A calm, characterful workspace in Epsom. Private offices, dedicated desks, meeting rooms and a professional address with flexible terms and on-site parking. Book a tour See how it feels On-site parking Near Newmarket Open-term flexibility Transparent value 109 Great South Road Epsom, Auckland EPSOM Quiet Offices Private offices for focused teams. Meeting & Making Professional rooms, ready when you are. Professional Address A credible Epsom address for business and mail. Community A professional community built around focused work. A quieter way to work Professional space, without the noise. Cloud Studios is deliberately calm and low-density: a place for meaningful work, clear conversations and teams who value their environment. Meet the community 0 1 Private Office Suites Waitlist open · M2 team suite POA 0 2 Dedicated Desks From $300 + GST / month 0 3 Meeting Rooms From $60 + GST / hour 0 4 Virtual Office Enquire for current options Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/office-suites": {
+    "title": "Private Office Suites Epsom | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "Furnished, lockable serviced offices for small teams in Epsom, with flexible terms, included utilities and on-site parking.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/office-suites",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Private Office Suites"
+    ],
+    "headings": [
+     [
+      1,
+      "Private Office Suites"
+     ],
+     [
+      2,
+      "A considered place to settle in."
+     ],
+     [
+      2,
+      "Simple, visible terms."
+     ],
+     [
+      2,
+      "Private Office Suites questions"
+     ],
+     [
+      3,
+      "Do you offer flexible terms?"
+     ],
+     [
+      3,
+      "What is included?"
+     ],
+     [
+      3,
+      "How do I check availability?"
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 3,
+    "word_count_main": 297,
+    "word_count_all": 370,
+    "html_bytes": 19166,
+    "text_ratio": 0.122,
+    "opening": "Cloud Studios private office suites in Epsom, Auckland are furnished, lockable rooms for 1–4 people, with Wi-Fi, utilities and shared amenities included.",
+    "opening_words": 23,
+    "first_block": "Cloud Studios private office suites in Epsom, Auckland are furnished, lockable rooms for 1–4 people, with Wi-Fi, utilities and shared amenities included.",
+    "opening_has_number": true,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "LocalBusiness",
+     "Offer",
+     "Question",
+     "Service",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": true,
+    "has_org_schema": true,
+    "dated": true,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 4,
+     "ul": 1,
+     "details": 3
+    },
+    "images_total": 6,
+    "images_no_alt": [],
+    "images_no_dims": 6,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Private, serviced and ready Private Office Suites Cloud Studios private office suites in Epsom, Auckland are furnished, lockable rooms for 1–4 people, with Wi-Fi, utilities and shared amenities included. From $1,200 + GST / month · all-inclusive · waitlist open Book a viewing Team fit Private suites for 1–4 people Included Fast Wi-Fi, utilities, coffee and shared amenities Ready to use Furnished, lockable rooms with meeting rooms available Terms & access Flexible terms and on-site car park Made for clear work A considered place to settle in. Premium serviced offices in Epsom, Auckland, for people who value privacy, focus and a polished place to meet clients. Furnished, lockable rooms Internet, utilities and shared amenities Flexible terms and room to scale Current pricing & availability Simple, visible terms. Private office suites begin from $1,200 + GST per month. Five private suites are leased; join the waitlist or ask about the M2 team suite. Published details checked 1 September 2026 Join the waitlist O1 Private office · Leased O2 Private office · Leased O3 Private office · Leased P2 Private office · Leased P1 Private office · Leased M2 Team suite · whole room · POA Useful before you enquire Private Office Suites questions View all FAQs Do you offer flexible terms? Yes. Office suites can be arranged on flexible terms without a long lease lock-in. Availability depends on suite size. What is included? High-speed Wi-Fi, utilities, coffee, shared amenities and a furnished setup are included. How do I check availability? All five private suites are currently leased. Join the waitlist or ask about the M2 team suite, which is available by quote. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/office-suites",
+    "requested": "https://cloudstudios.co.nz/office-suites",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.215,
+    "main_text": "Skip to content Private, serviced and ready Private Office Suites Cloud Studios private office suites in Epsom, Auckland are furnished, lockable rooms for 1–4 people, with Wi-Fi, utilities and shared amenities included. From $1,200 + GST / month · all-inclusive · waitlist open Book a viewing Team fit Private suites for 1–4 people Included Fast Wi-Fi, utilities, coffee and shared amenities Ready to use Furnished, lockable rooms with meeting rooms available Terms & access Flexible terms and on-site car park Made for clear work A considered place to settle in. Premium serviced offices in Epsom, Auckland, for people who value privacy, focus and a polished place to meet clients. Furnished, lockable rooms Internet, utilities and shared amenities Flexible terms and room to scale Current pricing & availability Simple, visible terms. Private office suites begin from $1,200 + GST per month. Five private suites are leased; join the waitlist or ask about the M2 team suite. Published details checked 1 September 2026 Join the waitlist O1 Private office · Leased O2 Private office · Leased O3 Private office · Leased P2 Private office · Leased P1 Private office · Leased M2 Team suite · whole room · POA Useful before you enquire Private Office Suites questions View all FAQs Do you offer flexible terms? Yes. Office suites can be arranged on flexible terms without a long lease lock-in. Availability depends on suite size. What is included? High-speed Wi-Fi, utilities, coffee, shared amenities and a furnished setup are included. How do I check availability? All five private suites are currently leased. Join the waitlist or ask about the M2 team suite, which is available by quote. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/dedicated-desks": {
+    "title": "Dedicated Desks Epsom Auckland | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "Part-time and full-time reserved desks in a quiet professional workspace near Newmarket, from $300 + GST per month.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/dedicated-desks",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Dedicated Desks in Epsom"
+    ],
+    "headings": [
+     [
+      1,
+      "Dedicated Desks in Epsom"
+     ],
+     [
+      2,
+      "A considered place to settle in."
+     ],
+     [
+      2,
+      "Simple, visible terms."
+     ],
+     [
+      2,
+      "Dedicated Desks questions"
+     ],
+     [
+      3,
+      "What is a dedicated desk?"
+     ],
+     [
+      3,
+      "Can a small team sit together?"
+     ],
+     [
+      3,
+      "Can I meet clients here?"
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 3,
+    "word_count_main": 268,
+    "word_count_all": 341,
+    "html_bytes": 18134,
+    "text_ratio": 0.113,
+    "opening": "A Cloud Studios dedicated desk is your own reserved workstation in a quiet Epsom coworking space near Newmarket, part-time or full-time.",
+    "opening_words": 21,
+    "first_block": "A Cloud Studios dedicated desk is your own reserved workstation in a quiet Epsom coworking space near Newmarket, part-time or full-time.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "LocalBusiness",
+     "Offer",
+     "Question",
+     "Service",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": true,
+    "has_org_schema": true,
+    "dated": true,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 4,
+     "ul": 1,
+     "details": 3
+    },
+    "images_total": 6,
+    "images_no_alt": [],
+    "images_no_dims": 6,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Your own desk, every day Dedicated Desks in Epsom A Cloud Studios dedicated desk is your own reserved workstation in a quiet Epsom coworking space near Newmarket, part-time or full-time. From $300 + GST / month Book a desk tour Part-time A reserved desk a few days per week from $300 + GST Full-time Your desk every weekday from $430 + GST Consistent setup Fixed seating means you can leave your setup in place Room to grow Meeting rooms are available, with a path into a private office Made for clear work A considered place to settle in. A fixed, reserved workstation in a calm Epsom coworking space, available part-time or full-time. A desk that stays yours Meeting-room options A clear path into a private office Current pricing & availability Simple, visible terms. Pricing shown is the current rate published by Cloud Studios. Published details checked 1 September 2026 Part-time dedicated desk From $300 + GST / month Full-time dedicated desk From $430 + GST / month M2 team suite · up to 8 POA Useful before you enquire Dedicated Desks questions View all FAQs What is a dedicated desk? It is a reserved workstation that stays yours, avoiding the daily pack-down of casual hot desking. Can a small team sit together? Ask about grouped desks or the M2 team suite for up to eight people. Can I meet clients here? Yes. Professional meeting rooms can be booked when you need them. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/dedicated-desks",
+    "requested": "https://cloudstudios.co.nz/dedicated-desks",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.212,
+    "main_text": "Skip to content Your own desk, every day Dedicated Desks in Epsom A Cloud Studios dedicated desk is your own reserved workstation in a quiet Epsom coworking space near Newmarket, part-time or full-time. From $300 + GST / month Book a desk tour Part-time A reserved desk a few days per week from $300 + GST Full-time Your desk every weekday from $430 + GST Consistent setup Fixed seating means you can leave your setup in place Room to grow Meeting rooms are available, with a path into a private office Made for clear work A considered place to settle in. A fixed, reserved workstation in a calm Epsom coworking space, available part-time or full-time. A desk that stays yours Meeting-room options A clear path into a private office Current pricing & availability Simple, visible terms. Pricing shown is the current rate published by Cloud Studios. Published details checked 1 September 2026 Part-time dedicated desk From $300 + GST / month Full-time dedicated desk From $430 + GST / month M2 team suite · up to 8 POA Useful before you enquire Dedicated Desks questions View all FAQs What is a dedicated desk? It is a reserved workstation that stays yours, avoiding the daily pack-down of casual hot desking. Can a small team sit together? Ask about grouped desks or the M2 team suite for up to eight people. Can I meet clients here? Yes. Professional meeting rooms can be booked when you need them. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/meeting-rooms": {
+    "title": "Meeting & Training Room Hire Epsom | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "Hire a meeting and training room near Newmarket for up to 12 boardroom-style or 20+ presentation-style, from $60 + GST per hour.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/meeting-rooms",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Meeting & Training Room Hire"
+    ],
+    "headings": [
+     [
+      1,
+      "Meeting & Training Room Hire"
+     ],
+     [
+      2,
+      "Everything ready, when you are."
+     ],
+     [
+      2,
+      "Simple, visible terms."
+     ],
+     [
+      2,
+      "Meeting Rooms questions"
+     ],
+     [
+      3,
+      "What are the rates?"
+     ],
+     [
+      3,
+      "How many people fit?"
+     ],
+     [
+      3,
+      "What technology is included?"
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 3,
+    "word_count_main": 253,
+    "word_count_all": 326,
+    "html_bytes": 18564,
+    "text_ratio": 0.113,
+    "opening": "Cloud Studios hires out a meeting and training room in Epsom, near Newmarket, seating 12 boardroom-style or 20+ for presentations.",
+    "opening_words": 20,
+    "first_block": "Cloud Studios hires out a meeting and training room in Epsom, near Newmarket, seating 12 boardroom-style or 20+ for presentations.",
+    "opening_has_number": true,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "LocalBusiness",
+     "MeetingRoom",
+     "Offer",
+     "Question",
+     "Service",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": true,
+    "has_org_schema": true,
+    "dated": true,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 4,
+     "ul": 1,
+     "details": 3
+    },
+    "images_total": 6,
+    "images_no_alt": [],
+    "images_no_dims": 6,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Meet, present and train Meeting & Training Room Hire Cloud Studios hires out a meeting and training room in Epsom, near Newmarket, seating 12 boardroom-style or 20+ for presentations. $60 / hour (+GST) · clear confirmation Check availability Capacity 12 boardroom-style or 20+ in presentation format AV included 65-inch interactive display, HDMI and fast internet Flexible sessions Hourly, half-day, full-day and recurring bookings Access Epsom near Newmarket, with on-site and nearby street parking Made for clear work Everything ready, when you are. A practical, professional meeting and training room in Epsom with fast internet and straightforward booking. Up to 12 boardroom-style 20+ for presentations 65-inch interactive display and HDMI Current pricing & availability Simple, visible terms. Pricing shown is the current rate published by Cloud Studios. Published details checked 1 September 2026 Hourly $60 / hour (+GST) Half day $200 / half day (+GST) Full day $360 / day (+GST) Useful before you enquire Meeting Rooms questions View all FAQs What are the rates? Rates are $60 per hour, $200 per half day or $360 per full day, all plus GST. Ask about recurring or multi-day pricing. How many people fit? The room seats 12 comfortably in boardroom format and can accommodate more than 20 for presentations. What technology is included? A 65-inch interactive display, professional screen, HDMI connection and fast internet are included. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/meeting-rooms",
+    "requested": "https://cloudstudios.co.nz/meeting-rooms",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.249,
+    "main_text": "Skip to content Meet, present and train Meeting & Training Room Hire Cloud Studios hires out a meeting and training room in Epsom, near Newmarket, seating 12 boardroom-style or 20+ for presentations. $60 / hour (+GST) · clear confirmation Check availability Capacity 12 boardroom-style or 20+ in presentation format AV included 65-inch interactive display, HDMI and fast internet Flexible sessions Hourly, half-day, full-day and recurring bookings Access Epsom near Newmarket, with on-site and nearby street parking Made for clear work Everything ready, when you are. A practical, professional meeting and training room in Epsom with fast internet and straightforward booking. Up to 12 boardroom-style 20+ for presentations 65-inch interactive display and HDMI Current pricing & availability Simple, visible terms. Pricing shown is the current rate published by Cloud Studios. Published details checked 1 September 2026 Hourly $60 / hour (+GST) Half day $200 / half day (+GST) Full day $360 / day (+GST) Useful before you enquire Meeting Rooms questions View all FAQs What are the rates? Rates are $60 per hour, $200 per half day or $360 per full day, all plus GST. Ask about recurring or multi-day pricing. How many people fit? The room seats 12 comfortably in boardroom format and can accommodate more than 20 for presentations. What technology is included? A 65-inch interactive display, professional screen, HDMI connection and fast internet are included. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/virtual-office-auckland": {
+    "title": "Virtual Office & Business Address Epsom | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "A professional Epsom business address and mail handling for Auckland businesses that do not need a permanent office.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/virtual-office-auckland",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Virtual Office Services"
+    ],
+    "headings": [
+     [
+      1,
+      "Virtual Office Services"
+     ],
+     [
+      2,
+      "A considered place to settle in."
+     ],
+     [
+      2,
+      "Your business address,without a permanent office."
+     ],
+     [
+      2,
+      "Virtual Office questions"
+     ],
+     [
+      3,
+      "What is a virtual office?"
+     ],
+     [
+      3,
+      "Is Epsom a suitable business address?"
+     ],
+     [
+      3,
+      "Can I upgrade later?"
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 3,
+    "word_count_main": 249,
+    "word_count_all": 322,
+    "html_bytes": 17929,
+    "text_ratio": 0.115,
+    "opening": "A Cloud Studios virtual office gives your business a professional Epsom, Auckland address with mail handling, without renting a permanent office.",
+    "opening_words": 21,
+    "first_block": "A Cloud Studios virtual office gives your business a professional Epsom, Auckland address with mail handling, without renting a permanent office.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "LocalBusiness",
+     "Question",
+     "Service",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": true,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 4,
+     "ul": 1,
+     "details": 3
+    },
+    "images_total": 6,
+    "images_no_alt": [],
+    "images_no_dims": 6,
+    "js_shell": false,
+    "main_text_sample": "Skip to content A credible Auckland presence Virtual Office Services A Cloud Studios virtual office gives your business a professional Epsom, Auckland address with mail handling, without renting a permanent office. Enquire for current options Ask about virtual office Professional presence A real Epsom business address near Newmarket Mail handling A practical address service without a full-time office Cost control An alternative to renting space you do not need every day Upgrade path Move into a dedicated desk or office suite as you grow Made for clear work A considered place to settle in. Use a professional Epsom business address with mail handling, without taking a permanent office. Professional business address Mail handling Upgrade when your workspace needs change A flexible starting point Your business address, without a permanent office. Talk with the Cloud Studios team about the current virtual office options and mail-handling arrangements. Ask about virtual office Useful before you enquire Virtual Office questions View all FAQs What is a virtual office? It provides a professional business address without renting a full-time physical office, with mail handling available. Is Epsom a suitable business address? Epsom is a central, well-known Auckland location close to Newmarket. Can I upgrade later? Yes. You can move into a dedicated desk or private office when you need physical workspace. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/virtual-office-auckland",
+    "requested": "https://cloudstudios.co.nz/virtual-office-auckland",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.219,
+    "main_text": "Skip to content A credible Auckland presence Virtual Office Services A Cloud Studios virtual office gives your business a professional Epsom, Auckland address with mail handling, without renting a permanent office. Enquire for current options Ask about virtual office Professional presence A real Epsom business address near Newmarket Mail handling A practical address service without a full-time office Cost control An alternative to renting space you do not need every day Upgrade path Move into a dedicated desk or office suite as you grow Made for clear work A considered place to settle in. Use a professional Epsom business address with mail handling, without taking a permanent office. Professional business address Mail handling Upgrade when your workspace needs change A flexible starting point Your business address, without a permanent office. Talk with the Cloud Studios team about the current virtual office options and mail-handling arrangements. Ask about virtual office Useful before you enquire Virtual Office questions View all FAQs What is a virtual office? It provides a professional business address without renting a full-time physical office, with mail handling available. Is Epsom a suitable business address? Epsom is a central, well-known Auckland location close to Newmarket. Can I upgrade later? Yes. You can move into a dedicated desk or private office when you need physical workspace. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/experiences": {
+    "title": "Training, Workshops & Private Sessions | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "A premium Epsom setting for training, workshops, presentations and carefully planned private sessions.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/experiences",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Experiences"
+    ],
+    "headings": [
+     [
+      1,
+      "Experiences"
+     ],
+     [
+      2,
+      "Training & workshops"
+     ],
+     [
+      2,
+      "Private sessions"
+     ],
+     [
+      2,
+      "Showcases & presentations"
+     ],
+     [
+      2,
+      "Tell us your format, headcount and timing."
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 123,
+    "word_count_all": 196,
+    "html_bytes": 13094,
+    "text_ratio": 0.098,
+    "opening": "A professional setting for thoughtful training, private sessions, workshops and presentations.",
+    "opening_words": 11,
+    "first_block": "A professional setting for thoughtful training, private sessions, workshops and presentations.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 1
+    },
+    "images_total": 3,
+    "images_no_alt": [],
+    "images_no_dims": 3,
+    "js_shell": false,
+    "main_text_sample": "Skip to content After-hours at Cloud Studios Experiences A professional setting for thoughtful training, private sessions, workshops and presentations. Epsom, Auckland Discuss an experience 0 1 Training & workshops A practical setting for structured learning and hands-on workshops. 0 2 Private sessions A calm setting for private discussions, interviews or focused sessions. 0 3 Showcases & presentations Present products or ideas in a controlled, professional environment. Defined by use Tell us your format, headcount and timing. Cloud Studios will recommend the most suitable room setup and confirm availability directly. Discuss an experience Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/experiences",
+    "requested": "https://cloudstudios.co.nz/experiences",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.223,
+    "main_text": "Skip to content After-hours at Cloud Studios Experiences A professional setting for thoughtful training, private sessions, workshops and presentations. Epsom, Auckland Discuss an experience 0 1 Training & workshops A practical setting for structured learning and hands-on workshops. 0 2 Private sessions A calm setting for private discussions, interviews or focused sessions. 0 3 Showcases & presentations Present products or ideas in a controlled, professional environment. Defined by use Tell us your format, headcount and timing. Cloud Studios will recommend the most suitable room setup and confirm availability directly. Discuss an experience Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/contact?interest=Experiences",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/community": {
+    "title": "Professional Workspace Community Epsom | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "A calm, work-oriented community for independent professionals and small teams in Epsom, Auckland.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/community",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Quietly connected"
+    ],
+    "headings": [
+     [
+      1,
+      "Quietly connected"
+     ],
+     [
+      2,
+      "Serious atmosphere"
+     ],
+     [
+      2,
+      "Clear communication"
+     ],
+     [
+      2,
+      "A place that grows with you"
+     ],
+     [
+      2,
+      "Professional, not performative."
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 149,
+    "word_count_all": 222,
+    "html_bytes": 13178,
+    "text_ratio": 0.107,
+    "opening": "A respectful, work-oriented environment for independent professionals and small teams.",
+    "opening_words": 10,
+    "first_block": "A respectful, work-oriented environment for independent professionals and small teams.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 1
+    },
+    "images_total": 3,
+    "images_no_alt": [],
+    "images_no_dims": 3,
+    "js_shell": false,
+    "main_text_sample": "Skip to content A professional community Quietly connected A respectful, work-oriented environment for independent professionals and small teams. Epsom, Auckland Book a community visit 0 1 Serious atmosphere Designed for focus and long-term work, not constant churn or noisy hot-desking. 0 2 Clear communication A professional environment that works comfortably across cultures and communication styles. 0 3 A place that grows with you Start with desks, then add meeting rooms or move into a private suite as your team evolves. What community means here Professional, not performative. Cloud Studios is not positioned as a social club. It is a calm workplace where independent professionals and small teams work alongside each other respectfully. Book a community visit Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/community",
+    "requested": "https://cloudstudios.co.nz/community",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.216,
+    "main_text": "Skip to content A professional community Quietly connected A respectful, work-oriented environment for independent professionals and small teams. Epsom, Auckland Book a community visit 0 1 Serious atmosphere Designed for focus and long-term work, not constant churn or noisy hot-desking. 0 2 Clear communication A professional environment that works comfortably across cultures and communication styles. 0 3 A place that grows with you Start with desks, then add meeting rooms or move into a private suite as your team evolves. What community means here Professional, not performative. Cloud Studios is not positioned as a social club. It is a calm workplace where independent professionals and small teams work alongside each other respectfully. Book a community visit Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/contact": {
+    "title": "Contact Cloud Studios Epsom",
+    "title_count": 1,
+    "meta_description": "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/contact",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Let’s start aconversation."
+    ],
+    "headings": [
+     [
+      1,
+      "Let’s start aconversation."
+     ],
+     [
+      2,
+      "How can we help?"
+     ],
+     [
+      2,
+      "Close to the city.Calm by design."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 1,
+    "word_count_main": 61,
+    "word_count_all": 198,
+    "html_bytes": 15482,
+    "text_ratio": 0.082,
+    "opening": "Tell us what you need and the team will point you towards the right option.",
+    "opening_words": 15,
+    "first_block": "Tell us what you need and the team will point you towards the right option.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5,
+     "figure": 1
+    },
+    "images_total": 4,
+    "images_no_alt": [],
+    "images_no_dims": 4,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/contact",
+    "requested": "https://cloudstudios.co.nz/contact",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.22,
+    "main_text": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/book-a-tour": {
+    "title": "Book a Cloud Studios Tour | Epsom Auckland",
+    "title_count": 1,
+    "meta_description": "Request a quick, no-pressure tour of Cloud Studios at 109 Great South Road, Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/book-a-tour",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Book apersonal tour."
+    ],
+    "headings": [
+     [
+      1,
+      "Book apersonal tour."
+     ],
+     [
+      2,
+      "Tell us what suits you."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 30,
+    "word_count_all": 195,
+    "html_bytes": 14827,
+    "text_ratio": 0.084,
+    "opening": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_words": 14,
+    "first_block": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5
+    },
+    "images_total": 3,
+    "images_no_alt": [],
+    "images_no_dims": 3,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/book-a-tour",
+    "requested": "https://cloudstudios.co.nz/book-a-tour",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.227,
+    "main_text": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/faq": {
+    "title": "Cloud Studios FAQ | Epsom Workspace",
+    "title_count": 1,
+    "meta_description": "Answers about Cloud Studios office suites, dedicated desks, meeting rooms, virtual office services, access and parking.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/faq",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Frequently askedquestions."
+    ],
+    "headings": [
+     [
+      1,
+      "Frequently askedquestions."
+     ],
+     [
+      2,
+      "What kind of workspace is Cloud Studios?"
+     ],
+     [
+      2,
+      "Where is Cloud Studios located?"
+     ],
+     [
+      2,
+      "Is parking available?"
+     ],
+     [
+      2,
+      "Who is the space best suited to?"
+     ],
+     [
+      2,
+      "What is included with a private office?"
+     ],
+     [
+      2,
+      "What is a dedicated desk?"
+     ],
+     [
+      2,
+      "How many people fit in the meeting room?"
+     ],
+     [
+      2,
+      "Can I use Cloud Studios as my business address?"
+     ],
+     [
+      2,
+      "How much does it cost to hire the meeting room?"
+     ],
+     [
+      2,
+      "How much is a dedicated desk?"
+     ],
+     [
+      2,
+      "How much is a private office?"
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 11,
+    "word_count_main": 338,
+    "word_count_all": 411,
+    "html_bytes": 18669,
+    "text_ratio": 0.132,
+    "opening": "Cloud Studios is a managed serviced office and coworking space in Epsom. It is designed as a quiet, low-density, work-focused environment rather than a large social coworking floor.",
+    "opening_words": 28,
+    "first_block": "Cloud Studios is a managed serviced office and coworking space in Epsom. It is designed as a quiet, low-density, work-focused environment rather than a large social coworking floor.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "FAQPage",
+     "ListItem",
+     "LocalBusiness",
+     "Question",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": true,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "details": 11
+    },
+    "images_total": 2,
+    "images_no_alt": [],
+    "images_no_dims": 2,
+    "js_shell": false,
+    "main_text_sample": "Skip to content The practical details Frequently asked questions. 01 What kind of workspace is Cloud Studios? Cloud Studios is a managed serviced office and coworking space in Epsom. It is designed as a quiet, low-density, work-focused environment rather than a large social coworking floor. 02 Where is Cloud Studios located? Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand 03 Is parking available? On-site parking may be available by arrangement and is subject to availability. 04 Who is the space best suited to? The space suits consultants, advisers, brokers, accountants, agencies, remote professionals and small teams who want a calm professional base. 05 What is included with a private office? Private suites are furnished and lockable, with internet, utilities and access to shared amenities included. 06 What is a dedicated desk? A dedicated desk is a fixed workstation reserved for you, so you can leave your setup in place between visits. 07 How many people fit in the meeting room? The main room seats up to 12 boardroom-style and can accommodate more than 20 people for presentations. 08 Can I use Cloud Studios as my business address? Yes. Virtual office services include a professional Epsom business address and mail handling. 09 How much does it cost to hire the meeting room? Meeting and training room hire at Cloud Studios in Epsom is $60 per hour, $200 per half day or $360 per full day, all plus GST. Ask about recurring or multi-day bookings. 10 How much is a dedicated desk? Dedicated desks start from $300 + GST per month part-time and from $430 + GST per month full-time. 11 How much is a private office? Private office suites start from $1,200 + GST per month, including internet, utilities and shared amenities. The M2 team suite for up to eight people is priced on application. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/faq",
+    "requested": "https://cloudstudios.co.nz/faq",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.207,
+    "main_text": "Skip to content The practical details Frequently asked questions. 01 What kind of workspace is Cloud Studios? Cloud Studios is a managed serviced office and coworking space in Epsom. It is designed as a quiet, low-density, work-focused environment rather than a large social coworking floor. 02 Where is Cloud Studios located? Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand 03 Is parking available? On-site parking may be available by arrangement and is subject to availability. 04 Who is the space best suited to? The space suits consultants, advisers, brokers, accountants, agencies, remote professionals and small teams who want a calm professional base. 05 What is included with a private office? Private suites are furnished and lockable, with internet, utilities and access to shared amenities included. 06 What is a dedicated desk? A dedicated desk is a fixed workstation reserved for you, so you can leave your setup in place between visits. 07 How many people fit in the meeting room? The main room seats up to 12 boardroom-style and can accommodate more than 20 people for presentations. 08 Can I use Cloud Studios as my business address? Yes. Virtual office services include a professional Epsom business address and mail handling. 09 How much does it cost to hire the meeting room? Meeting and training room hire at Cloud Studios in Epsom is $60 per hour, $200 per half day or $360 per full day, all plus GST. Ask about recurring or multi-day bookings. 10 How much is a dedicated desk? Dedicated desks start from $300 + GST per month part-time and from $430 + GST per month full-time. 11 How much is a private office? Private office suites start from $1,200 + GST per month, including internet, utilities and shared amenities. The M2 team suite for up to eight people is priced on application. Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/location": {
+    "title": "Cloud Studios Location | Epsom Auckland",
+    "title_count": 1,
+    "meta_description": "Find Cloud Studios at Level 2, 109 Great South Road, Epsom, Auckland, close to Newmarket with on-site parking available by arrangement.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/location",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Close to the city.Calm by design."
+    ],
+    "headings": [
+     [
+      1,
+      "Close to the city.Calm by design."
+     ],
+     [
+      2,
+      "Find your placeto do your best work."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 85,
+    "word_count_all": 158,
+    "html_bytes": 12678,
+    "text_ratio": 0.076,
+    "opening": "Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand",
+    "opening_words": 11,
+    "first_block": "Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand",
+    "opening_has_number": true,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 1,
+     "figure": 1
+    },
+    "images_total": 3,
+    "images_no_alt": [],
+    "images_no_dims": 3,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket · on-site parking by arrangement Open in Google Maps Address Level 2, 109 Great South Road Suburb Epsom, Auckland 1051 Nearby Close to Newmarket Parking On-site by arrangement Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/location",
+    "requested": "https://cloudstudios.co.nz/location",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.216,
+    "main_text": "Skip to content Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket · on-site parking by arrangement Open in Google Maps Address Level 2, 109 Great South Road Suburb Epsom, Auckland 1051 Nearby Close to Newmarket Parking On-site by arrangement Come and see how it feels Find your place to do your best work. Most tours take 10–15 minutes. There is no commitment. Book a tour Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/privacy-policy": {
+    "title": "Privacy Policy | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "How Cloud Studios handles information submitted through enquiries, tour requests and website use.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/privacy-policy",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Privacy Policy"
+    ],
+    "headings": [
+     [
+      1,
+      "Privacy Policy"
+     ],
+     [
+      2,
+      "Website forms"
+     ],
+     [
+      2,
+      "Information collected"
+     ],
+     [
+      2,
+      "How information is used"
+     ],
+     [
+      2,
+      "Sharing"
+     ],
+     [
+      2,
+      "Privacy contact"
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 1,
+    "word_count_main": 154,
+    "word_count_all": 227,
+    "html_bytes": 11098,
+    "text_ratio": 0.133,
+    "opening": "How Cloud Studios handles information submitted through enquiries, tour requests and website use.",
+    "opening_words": 13,
+    "first_block": "How Cloud Studios handles information submitted through enquiries, tour requests and website use.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": true,
+    "authored": false,
+    "counts": {
+     "button": 1
+    },
+    "images_total": 2,
+    "images_no_alt": [],
+    "images_no_dims": 2,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Your information Privacy Policy How Cloud Studios handles information submitted through enquiries, tour requests and website use. Last updated 2 September 2026 01 Website forms Contact and tour forms send the information you provide to Cloud Studios and keep a private submission record so the team can respond and administer your request. 02 Information collected Contact details, enquiry or booking information and basic website analytics may be collected when you contact Cloud Studios, book a tour or use the website. 03 How information is used Information is used to respond to enquiries, arrange tours, provide requested services and improve the website experience. 04 Sharing Cloud Studios does not sell personal information. Information is shared only with service providers needed to operate the website or process enquiries, and only as required. 05 Privacy contact Questions about your information can be sent to admin@cloudstudios.co.nz. Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/privacy-policy",
+    "requested": "https://cloudstudios.co.nz/privacy-policy",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.24,
+    "main_text": "Skip to content Your information Privacy Policy How Cloud Studios handles information submitted through enquiries, tour requests and website use. Last updated 2 September 2026 01 Website forms Contact and tour forms send the information you provide to Cloud Studios and keep a private submission record so the team can respond and administer your request. 02 Information collected Contact details, enquiry or booking information and basic website analytics may be collected when you contact Cloud Studios, book a tour or use the website. 03 How information is used Information is used to respond to enquiries, arrange tours, provide requested services and improve the website experience. 04 Sharing Cloud Studios does not sell personal information. Information is shared only with service providers needed to operate the website or process enquiries, and only as required. 05 Privacy contact Questions about your information can be sent to admin@cloudstudios.co.nz. Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/workplace-policy": {
+    "title": "Workplace Policy | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "Professional conduct, access, shared-space, guest, safety and privacy expectations at Cloud Studios.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/workplace-policy",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Workplace Policy"
+    ],
+    "headings": [
+     [
+      1,
+      "Workplace Policy"
+     ],
+     [
+      2,
+      "Professional conduct"
+     ],
+     [
+      2,
+      "Private offices & access"
+     ],
+     [
+      2,
+      "Shared spaces"
+     ],
+     [
+      2,
+      "Meeting rooms & guests"
+     ],
+     [
+      2,
+      "Safety, security & privacy"
+     ],
+     [
+      2,
+      "Enforcement"
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 162,
+    "word_count_all": 235,
+    "html_bytes": 11333,
+    "text_ratio": 0.142,
+    "opening": "Professional standards and shared-space expectations for members, guests and visitors.",
+    "opening_words": 10,
+    "first_block": "Professional standards and shared-space expectations for members, guests and visitors.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": true,
+    "authored": false,
+    "counts": {
+     "button": 1
+    },
+    "images_total": 2,
+    "images_no_alt": [],
+    "images_no_dims": 2,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Working well together Workplace Policy Professional standards and shared-space expectations for members, guests and visitors. Last updated 15 February 2026 01 Professional conduct Treat others respectfully, maintain reasonable noise levels, and do not engage in harassment, discrimination, intimidation or abusive behaviour. 02 Private offices & access Use private offices for legitimate professional activity, keep access credentials secure and secure your office and belongings when leaving. 03 Shared spaces Leave communal areas clean, follow waste and recycling guidance, and return furniture and equipment to their original configuration. 04 Meeting rooms & guests Use booked facilities within the agreed time and remain responsible for your guests while they are on site. 05 Safety, security & privacy Do not share access devices or codes. Respect confidential work and do not record in shared spaces without clear permission. 06 Enforcement Cloud Studios may use warnings, suspend access or terminate an arrangement in accordance with the relevant agreement and applicable law. Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/workplace-policy",
+    "requested": "https://cloudstudios.co.nz/workplace-policy",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.217,
+    "main_text": "Skip to content Working well together Workplace Policy Professional standards and shared-space expectations for members, guests and visitors. Last updated 15 February 2026 01 Professional conduct Treat others respectfully, maintain reasonable noise levels, and do not engage in harassment, discrimination, intimidation or abusive behaviour. 02 Private offices & access Use private offices for legitimate professional activity, keep access credentials secure and secure your office and belongings when leaving. 03 Shared spaces Leave communal areas clean, follow waste and recycling guidance, and return furniture and equipment to their original configuration. 04 Meeting rooms & guests Use booked facilities within the agreed time and remain responsible for your guests while they are on site. 05 Safety, security & privacy Do not share access devices or codes. Respect confidential work and do not record in shared spaces without clear permission. 06 Enforcement Cloud Studios may use warnings, suspend access or terminate an arrangement in accordance with the relevant agreement and applicable law. Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/terms-of-service": {
+    "title": "Terms of Service | Cloud Studios",
+    "title_count": 1,
+    "meta_description": "Terms governing use of the Cloud Studios website, enquiries and confirmed bookings.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/terms-of-service",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Terms of Service"
+    ],
+    "headings": [
+     [
+      1,
+      "Terms of Service"
+     ],
+     [
+      2,
+      "Business identity"
+     ],
+     [
+      2,
+      "Website information"
+     ],
+     [
+      2,
+      "Bookings"
+     ],
+     [
+      2,
+      "Website enquiries"
+     ],
+     [
+      2,
+      "Acceptable use"
+     ],
+     [
+      2,
+      "Third-party links"
+     ],
+     [
+      2,
+      "Contact"
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 161,
+    "word_count_all": 234,
+    "html_bytes": 11219,
+    "text_ratio": 0.135,
+    "opening": "The basis on which Cloud Studios presents website information, enquiries and bookings.",
+    "opening_words": 12,
+    "first_block": "The basis on which Cloud Studios presents website information, enquiries and bookings.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": true,
+    "authored": false,
+    "counts": {
+     "button": 1
+    },
+    "images_total": 2,
+    "images_no_alt": [],
+    "images_no_dims": 2,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Using this website Terms of Service The basis on which Cloud Studios presents website information, enquiries and bookings. Last updated 2 September 2026 01 Business identity Cloud Studios 02 Website information Information is provided in good faith and may change without notice. Contact the team to confirm current pricing, availability and service details. 03 Bookings Meeting-room, tour and workspace bookings are subject to confirmation by Cloud Studios. Confirm the applicable booking terms directly before relying on a date or service. 04 Website enquiries Sending a form does not create a booking or service agreement. Cloud Studios will contact you directly to confirm availability and next steps. 05 Acceptable use Do not misuse the website, attempt unauthorised access or interfere with its operation. 06 Third-party links External services such as Google Maps operate under their own terms and policies. 07 Contact Questions about these terms can be sent to admin@cloudstudios.co.nz. Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/terms-of-service",
+    "requested": "https://cloudstudios.co.nz/terms-of-service",
+    "status": 200,
+    "depth": 1,
+    "redirect_hops": 0,
+    "ttfb": 0.225,
+    "main_text": "Skip to content Using this website Terms of Service The basis on which Cloud Studios presents website information, enquiries and bookings. Last updated 2 September 2026 01 Business identity Cloud Studios 02 Website information Information is provided in good faith and may change without notice. Contact the team to confirm current pricing, availability and service details. 03 Bookings Meeting-room, tour and workspace bookings are subject to confirmation by Cloud Studios. Confirm the applicable booking terms directly before relying on a date or service. 04 Website enquiries Sending a form does not create a booking or service agreement. Cloud Studios will contact you directly to confirm availability and next steps. 05 Acceptable use Do not misuse the website, attempt unauthorised access or interfere with its operation. 06 Third-party links External services such as Google Maps operate under their own terms and policies. 07 Contact Questions about these terms can be sent to admin@cloudstudios.co.nz. Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites": {
+    "title": "Book a Cloud Studios Tour | Epsom Auckland",
+    "title_count": 1,
+    "meta_description": "Request a quick, no-pressure tour of Cloud Studios at 109 Great South Road, Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/book-a-tour",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Book apersonal tour."
+    ],
+    "headings": [
+     [
+      1,
+      "Book apersonal tour."
+     ],
+     [
+      2,
+      "Tell us what suits you."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 30,
+    "word_count_all": 195,
+    "html_bytes": 14827,
+    "text_ratio": 0.084,
+    "opening": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_words": 14,
+    "first_block": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5
+    },
+    "images_total": 3,
+    "images_no_alt": [],
+    "images_no_dims": 3,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "requested": "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "status": 200,
+    "depth": 2,
+    "redirect_hops": 0,
+    "ttfb": 0.228,
+    "main_text": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist": {
+    "title": "Contact Cloud Studios Epsom",
+    "title_count": 1,
+    "meta_description": "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/contact",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Let’s start aconversation."
+    ],
+    "headings": [
+     [
+      1,
+      "Let’s start aconversation."
+     ],
+     [
+      2,
+      "How can we help?"
+     ],
+     [
+      2,
+      "Close to the city.Calm by design."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 1,
+    "word_count_main": 61,
+    "word_count_all": 198,
+    "html_bytes": 15482,
+    "text_ratio": 0.082,
+    "opening": "Tell us what you need and the team will point you towards the right option.",
+    "opening_words": 15,
+    "first_block": "Tell us what you need and the team will point you towards the right option.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5,
+     "figure": 1
+    },
+    "images_total": 4,
+    "images_no_alt": [],
+    "images_no_dims": 4,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "requested": "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "status": 200,
+    "depth": 2,
+    "redirect_hops": 0,
+    "ttfb": 0.227,
+    "main_text": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks": {
+    "title": "Book a Cloud Studios Tour | Epsom Auckland",
+    "title_count": 1,
+    "meta_description": "Request a quick, no-pressure tour of Cloud Studios at 109 Great South Road, Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/book-a-tour",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Book apersonal tour."
+    ],
+    "headings": [
+     [
+      1,
+      "Book apersonal tour."
+     ],
+     [
+      2,
+      "Tell us what suits you."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 30,
+    "word_count_all": 195,
+    "html_bytes": 14827,
+    "text_ratio": 0.084,
+    "opening": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_words": 14,
+    "first_block": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5
+    },
+    "images_total": 3,
+    "images_no_alt": [],
+    "images_no_dims": 3,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "requested": "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "status": 200,
+    "depth": 2,
+    "redirect_hops": 0,
+    "ttfb": 0.205,
+    "main_text": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms": {
+    "title": "Contact Cloud Studios Epsom",
+    "title_count": 1,
+    "meta_description": "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/contact",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Let’s start aconversation."
+    ],
+    "headings": [
+     [
+      1,
+      "Let’s start aconversation."
+     ],
+     [
+      2,
+      "How can we help?"
+     ],
+     [
+      2,
+      "Close to the city.Calm by design."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 1,
+    "word_count_main": 61,
+    "word_count_all": 198,
+    "html_bytes": 15482,
+    "text_ratio": 0.082,
+    "opening": "Tell us what you need and the team will point you towards the right option.",
+    "opening_words": 15,
+    "first_block": "Tell us what you need and the team will point you towards the right option.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5,
+     "figure": 1
+    },
+    "images_total": 4,
+    "images_no_alt": [],
+    "images_no_dims": 4,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "requested": "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "status": 200,
+    "depth": 2,
+    "redirect_hops": 0,
+    "ttfb": 0.231,
+    "main_text": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/contact?interest=Virtual%20Office": {
+    "title": "Contact Cloud Studios Epsom",
+    "title_count": 1,
+    "meta_description": "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/contact",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Let’s start aconversation."
+    ],
+    "headings": [
+     [
+      1,
+      "Let’s start aconversation."
+     ],
+     [
+      2,
+      "How can we help?"
+     ],
+     [
+      2,
+      "Close to the city.Calm by design."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 1,
+    "word_count_main": 61,
+    "word_count_all": 198,
+    "html_bytes": 15482,
+    "text_ratio": 0.082,
+    "opening": "Tell us what you need and the team will point you towards the right option.",
+    "opening_words": 15,
+    "first_block": "Tell us what you need and the team will point you towards the right option.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5,
+     "figure": 1
+    },
+    "images_total": 4,
+    "images_no_alt": [],
+    "images_no_dims": 4,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "requested": "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "status": 200,
+    "depth": 2,
+    "redirect_hops": 0,
+    "ttfb": 0.218,
+    "main_text": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/contact?interest=Experiences": {
+    "title": "Contact Cloud Studios Epsom",
+    "title_count": 1,
+    "meta_description": "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/contact",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Let’s start aconversation."
+    ],
+    "headings": [
+     [
+      1,
+      "Let’s start aconversation."
+     ],
+     [
+      2,
+      "How can we help?"
+     ],
+     [
+      2,
+      "Close to the city.Calm by design."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 1,
+    "word_count_main": 61,
+    "word_count_all": 198,
+    "html_bytes": 15482,
+    "text_ratio": 0.082,
+    "opening": "Tell us what you need and the team will point you towards the right option.",
+    "opening_words": 15,
+    "first_block": "Tell us what you need and the team will point you towards the right option.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5,
+     "figure": 1
+    },
+    "images_total": 4,
+    "images_no_alt": [],
+    "images_no_dims": 4,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "requested": "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "status": 200,
+    "depth": 2,
+    "redirect_hops": 0,
+    "ttfb": 0.216,
+    "main_text": "Skip to content Contact Cloud Studios Let’s start a conversation. Tell us what you need and the team will point you towards the right option. Epsom · Auckland Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand Near Newmarket with on-site parking available by arrangement. View location Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   },
+   "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me": {
+    "title": "Book a Cloud Studios Tour | Epsom Auckland",
+    "title_count": 1,
+    "meta_description": "Request a quick, no-pressure tour of Cloud Studios at 109 Great South Road, Epsom.",
+    "meta_robots": "index,follow,max-image-preview:large",
+    "x_robots": "",
+    "viewport": true,
+    "og_title": true,
+    "og_image": true,
+    "lang": "en-NZ",
+    "canonical": "https://cloudstudios.co.nz/book-a-tour",
+    "hreflang": [],
+    "favicon": true,
+    "markdown_alternate": [],
+    "h1": [
+     "Book apersonal tour."
+    ],
+    "headings": [
+     [
+      1,
+      "Book apersonal tour."
+     ],
+     [
+      2,
+      "Tell us what suits you."
+     ],
+     [
+      2,
+      "A calmer placeto do good work."
+     ]
+    ],
+    "heading_skips": 0,
+    "question_headings": 0,
+    "word_count_main": 30,
+    "word_count_all": 195,
+    "html_bytes": 14827,
+    "text_ratio": 0.084,
+    "opening": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_words": 14,
+    "first_block": "See the workspace, ask questions and get a feel for which option suits you.",
+    "opening_has_number": false,
+    "jsonld_types": [
+     "BreadcrumbList",
+     "ListItem",
+     "LocalBusiness",
+     "WebPage"
+    ],
+    "jsonld_errors": [],
+    "job_valid_through": [],
+    "has_faq_schema": false,
+    "has_org_schema": true,
+    "dated": false,
+    "authored": false,
+    "counts": {
+     "button": 2,
+     "form": 1,
+     "input": 5
+    },
+    "images_total": 3,
+    "images_no_alt": [],
+    "images_no_dims": 3,
+    "js_shell": false,
+    "main_text_sample": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "url": "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "requested": "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "status": 200,
+    "depth": 2,
+    "redirect_hops": 0,
+    "ttfb": 0.226,
+    "main_text": "Skip to content Visit Cloud Studios Book a personal tour. See the workspace, ask questions and get a feel for which option suits you. Call us on 09 218 8670",
+    "internal_links": [
+     "https://cloudstudios.co.nz/",
+     "https://cloudstudios.co.nz/book-a-tour",
+     "https://cloudstudios.co.nz/community",
+     "https://cloudstudios.co.nz/contact",
+     "https://cloudstudios.co.nz/dedicated-desks",
+     "https://cloudstudios.co.nz/experiences",
+     "https://cloudstudios.co.nz/faq",
+     "https://cloudstudios.co.nz/location",
+     "https://cloudstudios.co.nz/meeting-rooms",
+     "https://cloudstudios.co.nz/office-suites",
+     "https://cloudstudios.co.nz/privacy-policy",
+     "https://cloudstudios.co.nz/terms-of-service",
+     "https://cloudstudios.co.nz/virtual-office-auckland",
+     "https://cloudstudios.co.nz/workplace-policy"
+    ]
+   }
+  },
+  "statuses": {
+   "https://cloudstudios.co.nz/": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/",
+    "error": null,
+    "elapsed": 0.227
+   },
+   "https://cloudstudios.co.nz/office-suites": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/office-suites"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/office-suites",
+    "error": null,
+    "elapsed": 0.215
+   },
+   "https://cloudstudios.co.nz/dedicated-desks": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/dedicated-desks"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/dedicated-desks",
+    "error": null,
+    "elapsed": 0.212
+   },
+   "https://cloudstudios.co.nz/meeting-rooms": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/meeting-rooms"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/meeting-rooms",
+    "error": null,
+    "elapsed": 0.249
+   },
+   "https://cloudstudios.co.nz/virtual-office-auckland": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/virtual-office-auckland"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/virtual-office-auckland",
+    "error": null,
+    "elapsed": 0.219
+   },
+   "https://cloudstudios.co.nz/experiences": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/experiences"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/experiences",
+    "error": null,
+    "elapsed": 0.223
+   },
+   "https://cloudstudios.co.nz/community": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/community"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/community",
+    "error": null,
+    "elapsed": 0.216
+   },
+   "https://cloudstudios.co.nz/contact": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/contact"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/contact",
+    "error": null,
+    "elapsed": 0.22
+   },
+   "https://cloudstudios.co.nz/book-a-tour": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/book-a-tour"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/book-a-tour",
+    "error": null,
+    "elapsed": 0.227
+   },
+   "https://cloudstudios.co.nz/faq": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/faq"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/faq",
+    "error": null,
+    "elapsed": 0.207
+   },
+   "https://cloudstudios.co.nz/location": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/location"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/location",
+    "error": null,
+    "elapsed": 0.216
+   },
+   "https://cloudstudios.co.nz/privacy-policy": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/privacy-policy"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/privacy-policy",
+    "error": null,
+    "elapsed": 0.24
+   },
+   "https://cloudstudios.co.nz/workplace-policy": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/workplace-policy"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/workplace-policy",
+    "error": null,
+    "elapsed": 0.217
+   },
+   "https://cloudstudios.co.nz/terms-of-service": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/terms-of-service"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/terms-of-service",
+    "error": null,
+    "elapsed": 0.225
+   },
+   "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "error": null,
+    "elapsed": 0.228
+   },
+   "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "error": null,
+    "elapsed": 0.227
+   },
+   "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "error": null,
+    "elapsed": 0.205
+   },
+   "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "error": null,
+    "elapsed": 0.231
+   },
+   "https://cloudstudios.co.nz/contact?interest=Virtual%20Office": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/contact?interest=Virtual%20Office"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "error": null,
+    "elapsed": 0.218
+   },
+   "https://cloudstudios.co.nz/contact?interest=Experiences": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/contact?interest=Experiences"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "error": null,
+    "elapsed": 0.216
+   },
+   "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me": {
+    "status": 200,
+    "hops": [
+     [
+      200,
+      "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me"
+     ]
+    ],
+    "final": "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "error": null,
+    "elapsed": 0.226
+   }
+  },
+  "inlinks": {
+   "https://cloudstudios.co.nz/office-suites": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/dedicated-desks": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/meeting-rooms": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/virtual-office-auckland": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/experiences": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/location": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/community": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/contact": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/book-a-tour": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/faq": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/privacy-policy": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/workplace-policy": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland"
+   ],
+   "https://cloudstudios.co.nz/terms-of-service": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/": [
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/faq",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/terms-of-service",
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/workplace-policy"
+   ],
+   "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites": [
+    "https://cloudstudios.co.nz/office-suites"
+   ],
+   "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist": [
+    "https://cloudstudios.co.nz/office-suites"
+   ],
+   "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks": [
+    "https://cloudstudios.co.nz/dedicated-desks"
+   ],
+   "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms": [
+    "https://cloudstudios.co.nz/meeting-rooms"
+   ],
+   "https://cloudstudios.co.nz/contact?interest=Virtual%20Office": [
+    "https://cloudstudios.co.nz/virtual-office-auckland"
+   ],
+   "https://cloudstudios.co.nz/contact?interest=Experiences": [
+    "https://cloudstudios.co.nz/experiences"
+   ],
+   "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me": [
+    "https://cloudstudios.co.nz/community"
+   ]
+  },
+  "skipped_robots": [],
+  "queue_left": 0,
+  "cap_reached": false
+ },
+ "ignore_robots": true,
+ "find": {
+  "Enquire": [
+   "https://cloudstudios.co.nz/",
+   "https://cloudstudios.co.nz/office-suites",
+   "https://cloudstudios.co.nz/dedicated-desks",
+   "https://cloudstudios.co.nz/meeting-rooms",
+   "https://cloudstudios.co.nz/virtual-office-auckland"
+  ],
+  "8:00": []
+ },
+ "findings": [
+  {
+   "id": "find_enquire",
+   "area": "consistency",
+   "severity": "high",
+   "title": "Stale/forbidden phrase still on site: 'Enquire'",
+   "count": 5,
+   "urls": [
+    "https://cloudstudios.co.nz/",
+    "https://cloudstudios.co.nz/office-suites",
+    "https://cloudstudios.co.nz/dedicated-desks",
+    "https://cloudstudios.co.nz/meeting-rooms",
+    "https://cloudstudios.co.nz/virtual-office-auckland"
+   ],
+   "evidence": "5 pages contain it",
+   "fix": "Update every occurrence (and llms.txt, schema, directories, guest posts) the same day.",
+   "heuristic": false,
+   "layer": "described"
+  },
+  {
+   "id": "waf_blocks_ai_ua",
+   "area": "access",
+   "severity": "high",
+   "title": "CDN/WAF treats AI crawler user-agents differently from a browser",
+   "count": 1,
+   "urls": [
+    "https://cloudstudios.co.nz/"
+   ],
+   "evidence": "GPTBot: HTTP 429 (browser got HTTP 200)",
+   "fix": "Check Cloudflare/WAF bot settings (AI-crawler blocking has been default on Cloudflare since 2025-07-01). Allow verified search/answer bots. Note this test spoofs UA only: real bots are verified by IP, so confirm in server logs.",
+   "heuristic": false,
+   "layer": "found"
+  },
+  {
+   "id": "thin",
+   "area": "content",
+   "severity": "medium",
+   "title": "Pages with little main content (<250 words)",
+   "count": 9,
+   "urls": [
+    "https://cloudstudios.co.nz/virtual-office-auckland",
+    "https://cloudstudios.co.nz/experiences",
+    "https://cloudstudios.co.nz/community",
+    "https://cloudstudios.co.nz/contact",
+    "https://cloudstudios.co.nz/book-a-tour",
+    "https://cloudstudios.co.nz/location",
+    "https://cloudstudios.co.nz/privacy-policy",
+    "https://cloudstudios.co.nz/workplace-policy",
+    "https://cloudstudios.co.nz/terms-of-service"
+   ],
+   "evidence": "249w; 123w; 149w; 61w; 30w; 85w; 154w; 162w",
+   "fix": "Expand with substance the visitor needs, merge, or prune (410). Word count is a warning sign, not a ranking factor.",
+   "heuristic": true,
+   "layer": "selected"
+  },
+  {
+   "id": "trust_pages",
+   "area": "trust",
+   "severity": "medium",
+   "title": "Trust/fact pages not found in crawl: pricing",
+   "count": 1,
+   "urls": [
+    "https://cloudstudios.co.nz/"
+   ],
+   "evidence": "no URL or link text matched",
+   "fix": "AI answers check: who runs this, how to contact, what happens to my data, refunds, real price. Publish them (and use a domain email, not gmail/qq).",
+   "heuristic": false,
+   "layer": "described"
+  },
+  {
+   "id": "param_variants",
+   "area": "crawl",
+   "severity": "info",
+   "title": "Query-string variants canonicalise to their clean URL (correct)",
+   "count": 7,
+   "urls": [
+    "https://cloudstudios.co.nz/book-a-tour?interest=Office%20Suites",
+    "https://cloudstudios.co.nz/contact?interest=Office%20Suite%20Waitlist",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Dedicated%20Desks",
+    "https://cloudstudios.co.nz/contact?interest=Meeting%20Rooms",
+    "https://cloudstudios.co.nz/contact?interest=Virtual%20Office",
+    "https://cloudstudios.co.nz/contact?interest=Experiences",
+    "https://cloudstudios.co.nz/book-a-tour?interest=Not%20sure%20%E2%80%94%20recommend%20me"
+   ],
+   "evidence": "7 ?param URLs; content checks skip them",
+   "fix": "Nothing to fix. If there are many, keep them out of the sitemap and avoid linking facets/filters as crawlable URLs.",
+   "heuristic": false,
+   "layer": "found"
+  }
+ ]
+}

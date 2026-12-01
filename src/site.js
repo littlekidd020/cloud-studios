@@ -49,6 +49,7 @@ export const routes = [
   ["/community", "Community"],
   ["/contact", "Contact"],
   ["/book-a-tour", "Book a Tour"],
+  ["/pricing", "Pricing"],
   ["/faq", "FAQ"],
   ["/privacy-policy", "Privacy Policy"],
   ["/workplace-policy", "Workplace Policy"],
@@ -125,6 +126,22 @@ export const pricing = {
 };
 
 export const availabilityChecked = "1 September 2026";
+
+// One price list for /pricing, built only from the published figures above so the page cannot drift from the service pages.
+const [deskPartTime, deskFullTime, teamSuite] = pricing.desks;
+const [meetingHourly, meetingHalfDay, meetingFullDay] = pricing.meeting;
+export const priceList = [
+  { service: "Private office suite", path: "/office-suites", option: "Furnished, lockable suite for 1–4 people", price: services[0].price, detail: "Internet, utilities, coffee and shared amenities included · all five suites leased, waitlist open" },
+  { service: "M2 team suite", path: "/office-suites", option: "Whole room for up to 8 people", price: teamSuite[1], detail: "Priced on application" },
+  { service: "Dedicated desk", path: "/dedicated-desks", option: deskPartTime[0], price: deskPartTime[1], detail: "A reserved desk a few days per week" },
+  { service: "Dedicated desk", path: "/dedicated-desks", option: deskFullTime[0], price: deskFullTime[1], detail: "Your desk every weekday" },
+  { service: "Meeting & training room", path: "/meeting-rooms", option: meetingHourly[0], price: meetingHourly[1], detail: "Seats 12 boardroom-style or 20+ for presentations" },
+  { service: "Meeting & training room", path: "/meeting-rooms", option: meetingHalfDay[0], price: meetingHalfDay[1], detail: "65-inch interactive display, HDMI and fast internet included" },
+  { service: "Meeting & training room", path: "/meeting-rooms", option: meetingFullDay[0], price: meetingFullDay[1], detail: "Ask about recurring or multi-day bookings" },
+  { service: "Virtual office", path: "/virtual-office-auckland", option: "Business address and mail handling", price: services[3].price, detail: "A professional Epsom address without a permanent office" },
+];
+
+export const pricingSummary = "Cloud Studios prices in Epsom, Auckland: private office suites from $1,200 + GST a month, dedicated desks from $300 + GST a month part-time or $430 + GST full-time, and meeting and training room hire at $60 + GST an hour, $200 a half day or $360 a full day. Virtual office options are quoted on enquiry.";
 
 export const servicePages = {
   offices: {
@@ -226,6 +243,7 @@ export const pageMeta = {
   "/community": { title: "Professional Workspace Community Epsom | Cloud Studios", description: "A calm, work-oriented community for independent professionals and small teams in Epsom, Auckland." },
   "/contact": { title: "Contact Cloud Studios Epsom", description: "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom." },
   "/book-a-tour": { title: "Book a Cloud Studios Tour | Epsom Auckland", description: "Request a quick, no-pressure tour of Cloud Studios at 109 Great South Road, Epsom." },
+  "/pricing": { title: "Workspace Prices Epsom Auckland | Cloud Studios", description: "Current Cloud Studios prices: private offices from $1,200, dedicated desks from $300 a month and meeting rooms from $60 an hour, all + GST, in Epsom." },
   "/faq": { title: "Cloud Studios FAQ | Epsom Workspace", description: "Answers about Cloud Studios office suites, dedicated desks, meeting rooms, virtual office services, access and parking." },
   "/privacy-policy": { title: "Privacy Policy | Cloud Studios", description: "How Cloud Studios handles information submitted through enquiries, tour requests and website use." },
   "/workplace-policy": { title: "Workplace Policy | Cloud Studios", description: "Professional conduct, access, shared-space, guest, safety and privacy expectations at Cloud Studios." },
@@ -400,6 +418,24 @@ export function structuredDataForPath(rawPath) {
   }
 
   if (path === "/faq") graph.push(faqEntity(faqs));
+
+  if (path === "/pricing") {
+    graph.push({
+      "@type": "OfferCatalog",
+      "@id": `${pageUrl}#prices`,
+      name: "Cloud Studios workspace prices",
+      url: pageUrl,
+      itemListElement: services.filter((item) => item.offer).map((item) => ({
+        "@type": "Offer",
+        url: `${siteUrl}${item.path}`,
+        description: item.price,
+        priceCurrency: "NZD",
+        price: item.offer.price,
+        priceSpecification: { "@type": "UnitPriceSpecification", priceCurrency: "NZD", price: item.offer.price, unitText: item.offer.unit, valueAddedTaxIncluded: false },
+        itemOffered: { "@type": "Service", name: item.title, url: `${siteUrl}${item.path}`, provider: { "@id": businessId } },
+      })),
+    });
+  }
 
   return { "@context": "https://schema.org", "@graph": graph };
 }
