@@ -282,6 +282,8 @@ export function structuredDataForPath(rawPath) {
       "@id": `${siteUrl}/#website`,
       url: `${siteUrl}/`,
       name: contact.brand,
+      // Fallback Google may use as the search-result site name if it declines the preferred name.
+      alternateName: "Cloud Studios Epsom",
       inLanguage: "en-NZ",
       publisher: { "@id": businessId },
     });

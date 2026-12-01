@@ -24,6 +24,7 @@ test("homepage exposes one preferred Google site name", () => {
   const website = homeGraph.filter((item) => item["@type"] === "WebSite");
   assert.equal(website.length, 1);
   assert.equal(website[0].name, "Cloud Studios");
+  assert.equal(website[0].alternateName, "Cloud Studios Epsom");
   assert.equal(website[0].url, "https://cloudstudios.co.nz/");
   assert.equal(structuredDataForPath("/meeting-rooms")["@graph"].some((item) => item["@type"] === "WebSite"), false);
 });
