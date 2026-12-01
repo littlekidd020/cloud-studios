@@ -17,3 +17,7 @@ Baseline: `seo/data/audit-live-2026-12-01.md` (live site, before these changes).
 Not changed: page titles, H1s, photography, layout, prices, policies.
 
 Judge results no earlier than 2027-02-01 (two months after go-live).
+
+## 2026-12-02 — measurement baseline (no site change)
+- AI visibility: 12 frozen prompts (`seo/geo/prompts.csv` v1), Google AI Mode baseline n=1 logged in `seo/geo/ledger.csv`; report `seo/geo/report-2026-12-02.md`.
+- Keyword strategy `seo/keywords.md`, off-site tracker `seo/offsite.md`, wrong-claims tracker `seo/geo/wrong-claims.md`, first weekly review `seo/reviews/2026-12-02.md`.

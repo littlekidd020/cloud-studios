@@ -1,0 +1,13 @@
+prompt_id,prompt_version,prompt_group,funnel,branded,goal,language,market,source,text,frozen_on
+p01,1,coworking-central,find,n,win,en,nz,gsc:coworking space auckland,"Where can I find a quiet coworking space in central Auckland, near Newmarket or Epsom, with parking?",2026-12-02
+p02,1,coworking-central,find,n,win,en,nz,gsc:serviced office auckland,Which serviced offices in Auckland suit a 2-3 person team that wants a private lockable office on flexible terms?,2026-12-02
+p03,1,dedicated-desk,price,n,win,en,nz,gsc:dedicated desk,I need a dedicated desk in Auckland for about 3 days a week. What are the cheapest decent options and what do they cost?,2026-12-02
+p04,1,meeting-room,find,n,win,en,nz,gsc:training room hire auckland,"I'm running a training workshop for 15 people in Auckland. Where can I hire a room with a big screen by the day, ideally with parking?",2026-12-02
+p05,1,meeting-room,price,n,win,en,nz,gsc:meeting rooms newmarket,"How much does it cost to hire a small meeting room by the hour near Newmarket, Auckland?",2026-12-02
+p06,1,virtual-office,find,n,win,en,nz,gsc:virtual office auckland,What are good virtual office options in Auckland for a small business that needs a professional business address and mail handling?,2026-12-02
+p07,1,virtual-office,scenario,n,win,en,nz,persona,I'm an accountant working from home in Auckland. Is there somewhere near Epsom where I can get a business address and also rent a room to meet clients?,2026-12-02
+p08,1,coworking-central,category,n,win,en,nz,positioning,"What are the best coworking spaces in Auckland for focused, quiet work rather than a busy social vibe?",2026-12-02
+p09,1,brand,trust,y,accuracy,en,nz,brand,"Is Cloud Studios in Epsom, Auckland a good place to rent an office? What do they offer?",2026-12-02
+p10,1,brand,conversion,y,accuracy,en,nz,conversion,"What is the address and phone number of Cloud Studios coworking in Epsom, Auckland?",2026-12-02
+p11,1,brand,price,y,accuracy,en,nz,price accuracy,How much does Cloud Studios in Epsom charge for a dedicated desk and for meeting room hire?,2026-12-02
+p12,1,comparison,comparison,n,win,en,nz,serp:newmarket competitors,Should I rent a desk at Spaces Newmarket or look at smaller coworking spaces in Epsom instead?,2026-12-02
