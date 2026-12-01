@@ -56,4 +56,6 @@ Use the same 2048×1170 Location exterior WebP in the home-page Professional Add
 
 Keep every public route crawlable without JavaScript: `npm run build` prerenders each route in `src/site.js` into `dist/client`, and generates `robots.txt`, `sitemap.xml`, `llms.txt` and a noindex `404.html` from the same data. Components must render on the server (no `window` or `document` during render) and hydrate without mismatches; read query strings only after mount. Structured data may state only facts that are visible on the page, and never opening hours, ratings or reviews. Canonical URLs are slash-free on the bare domain; `public/.htaccess` enforces that on Hostinger. Log search-facing changes in `seo/changelog.md`.
 
+Keep the site icon declared on every page (`/favicon.ico`, `/favicon-192.png`, `/apple-touch-icon.png`): the gold cloud symbol from the logo on the header badge's ink colour. Google drops the icon from search results when it is missing.
+
 Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. Before a Sites handoff, run `npm run build` and `npm run test:sites`; the build must leave `dist/client/index.html`, `dist/server/index.js`, and `dist/.openai/hosting.json`.

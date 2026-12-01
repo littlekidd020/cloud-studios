@@ -129,4 +129,7 @@ test("build prerenders crawlable pages and crawler files", { skip: !existsSync(n
   assert.match(read("robots.txt"), /Sitemap: https:\/\/cloudstudios\.co\.nz\/sitemap\.xml/);
   assert.match(read("llms.txt"), /^# Cloud Studios/);
   assert.doesNotMatch(read("llms.txt"), /Lunar Palace/);
+  // Google shows the site icon in results only when the homepage declares a crawlable, square icon.
+  assert.match(read("index.html"), /<link rel="icon" href="\/favicon\.ico"/);
+  for (const icon of ["favicon.ico", "favicon-192.png", "apple-touch-icon.png"]) assert.ok(existsSync(new URL(`../dist/client/${icon}`, import.meta.url)));
 });
