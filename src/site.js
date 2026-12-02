@@ -237,7 +237,7 @@ export const faqs = [
 
 export const pageMeta = {
   "/": { title: "Cloud Studios | Serviced Offices & Coworking Epsom", description: "Premium serviced offices, dedicated desks, meeting rooms and virtual office services at 109 Great South Road, Epsom, Auckland." },
-  "/office-suites": { title: "Private Office Suites Epsom | Cloud Studios", description: "Furnished, lockable serviced offices for small teams in Epsom, with flexible terms, included utilities and on-site parking." },
+  "/office-suites": { title: "Private Office Suites Epsom | Cloud Studios", description: "Furnished, lockable serviced offices for small teams in Epsom, with flexible terms, included utilities and free street parking nearby." },
   "/dedicated-desks": { title: "Dedicated Desks Epsom Auckland | Cloud Studios", description: "Part-time and full-time reserved desks in a quiet professional workspace near Newmarket, from $300 + GST per month." },
   "/meeting-rooms": { title: "Meeting & Training Room Hire Epsom | Cloud Studios", description: "Hire a meeting and training room near Newmarket for up to 12 boardroom-style or 20+ presentation-style, from $60 + GST per hour." },
   "/virtual-office-auckland": { title: "Virtual Office & Business Address Epsom | Cloud Studios", description: "A professional Epsom business address and mail handling for Auckland businesses that do not need a permanent office." },
@@ -250,7 +250,7 @@ export const pageMeta = {
   "/privacy-policy": { title: "Privacy Policy | Cloud Studios", description: "How Cloud Studios handles information submitted through enquiries, tour requests and website use." },
   "/workplace-policy": { title: "Workplace Policy | Cloud Studios", description: "Professional conduct, access, shared-space, guest, safety and privacy expectations at Cloud Studios." },
   "/terms-of-service": { title: "Terms of Service | Cloud Studios", description: "Terms governing use of the Cloud Studios website, enquiries and confirmed bookings." },
-  "/location": { title: "Cloud Studios Location | Epsom Auckland", description: "Find Cloud Studios at Level 2, 109 Great South Road, Epsom, Auckland, close to Newmarket with on-site parking available by arrangement." },
+  "/location": { title: "Cloud Studios Location | Epsom Auckland", description: "Find Cloud Studios at Level 2, 109 Great South Road, Epsom, Auckland, close to Newmarket, with free street parking nearby and on-site parking by arrangement." },
 };
 
 export function imagePreloadsForPath(path) {

@@ -32,3 +32,15 @@ Judge results no earlier than 2027-02-01 (two months after go-live).
 - Jay confirmed: open 8:00 am – 2:00 am daily; showers, lockers, printing, AC; free street parking nearby; half day up to 4 h, full day up to 8 h. Virtual-office price stays private. GPTBot allowed in hPanel.
 - Site: FAQ gains "What are the opening hours?" and "What facilities are available?"; parking answer adds free street parking; meeting-room half/full-day lengths on /meeting-rooms, /pricing, /faq and llms.txt. Hours kept out of structured data (new test).
 - Factual correction, allowed during the 60-day WAIT. Ledger: AI Mode claims re-scored as correct (described correctly 6/6).
+
+## 2026-12-02 · parking wording made consistent (local, not yet live)
+
+Factual correction backed by the owner's confirmation (Jay, 2026-12-02): free street parking nearby; on-site parking by arrangement, subject to availability.
+
+| Change | Where | Why |
+|---|---|---|
+| Home intro and proof row: "on-site parking" → "free street parking nearby" / "Free street parking" | `src/App.jsx` | Home stated on-site parking without conditions, contradicting the FAQ |
+| Location hero, facts and home Location section: free street parking nearby + on-site by arrangement | `src/App.jsx` | Location page never mentioned street parking |
+| `/office-suites` and `/location` meta descriptions aligned | `src/site.js` | Same contradiction in search snippets and llms.txt |
+
+Expected to affect: p01 (quiet coworking near Newmarket/Epsom with parking). Re-test on the 2026-12-09 AI Mode run.

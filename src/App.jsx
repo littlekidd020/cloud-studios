@@ -295,9 +295,9 @@ function Home() {
       <div className="hero-copy">
         <p className="eyebrow">Premium serviced offices & dedicated desks</p>
         <h1 tabIndex="-1">Space to focus.<br />Room to <em>grow.</em></h1>
-        <p className="hero-intro">A calm, characterful workspace in Epsom. Private offices, dedicated desks, meeting rooms and a professional address with flexible terms and on-site parking.</p>
+        <p className="hero-intro">A calm, characterful workspace in Epsom. Private offices, dedicated desks, meeting rooms and a professional address with flexible terms and free street parking nearby.</p>
         <div className="button-row"><Link className="primary-button" to="/book-a-tour" data-intent="tour_cta"><CalendarBlank size={20} />Book a tour<ArrowRight /></Link><a className="text-link" href="#spaces">See how it feels <ArrowRight /></a></div>
-        <div className="proof-row"><Proof icon={<Briefcase />} title="On-site parking" /><Proof icon={<MapPin />} title="Near Newmarket" /><Proof icon={<ClockCounterClockwise />} title="Open-term flexibility" /><Proof icon={<CurrencyDollar />} title="Transparent value" /></div>
+        <div className="proof-row"><Proof icon={<Briefcase />} title="Free street parking" /><Proof icon={<MapPin />} title="Near Newmarket" /><Proof icon={<ClockCounterClockwise />} title="Open-term flexibility" /><Proof icon={<CurrencyDollar />} title="Transparent value" /></div>
       </div>
       <HeroScene />
     </section>
@@ -362,16 +362,16 @@ function EditorialPage({ type }) {
 function LocationPage() {
   return <>
     <section className="page-hero location-page-hero">
-      <div className="page-hero-copy"><p className="eyebrow">Epsom · Auckland</p><h1 tabIndex="-1">Close to the city.<br /><em>Calm by design.</em></h1><p>{contact.address}</p><strong>Near Newmarket · on-site parking by arrangement</strong><a className="primary-button" href={contact.maps} target="_blank" rel="noreferrer">Open in Google Maps <ArrowRight /></a></div>
+      <div className="page-hero-copy"><p className="eyebrow">Epsom · Auckland</p><h1 tabIndex="-1">Close to the city.<br /><em>Calm by design.</em></h1><p>{contact.address}</p><strong>Near Newmarket · free street parking nearby</strong><a className="primary-button" href={contact.maps} target="_blank" rel="noreferrer">Open in Google Maps <ArrowRight /></a></div>
       <figure><img src={assets.location} srcSet={`${assets.location} 2048w, ${assets.location4k} 4096w`} sizes="(max-width: 780px) 100vw, 55vw" alt="Cloud Studios building at 109 Great South Road, Epsom" loading="eager" decoding="sync" fetchPriority="high" /></figure>
     </section>
-    <ServiceFacts items={[["Address", "Level 2, 109 Great South Road"], ["Suburb", "Epsom, Auckland 1051"], ["Nearby", "Close to Newmarket"], ["Parking", "On-site by arrangement"]]} />
+    <ServiceFacts items={[["Address", "Level 2, 109 Great South Road"], ["Suburb", "Epsom, Auckland 1051"], ["Nearby", "Close to Newmarket"], ["Parking", "Free street parking nearby; on-site by arrangement"]]} />
     <TourBand />
   </>;
 }
 
 function LocationSection() {
-  return <section id="location" className="location-section"><figure data-reveal><img src={assets.location} srcSet={`${assets.location} 2048w, ${assets.location4k} 4096w`} sizes="(max-width: 780px) 100vw, 55vw" alt="Cloud Studios building at 109 Great South Road, Epsom" loading="eager" decoding="sync" /></figure><div data-reveal><p className="eyebrow">Epsom · Auckland</p><h2>Close to the city.<br /><em>Calm by design.</em></h2><address>{contact.address}</address><p>Near Newmarket with on-site parking available by arrangement.</p><Link className="text-link" to="/location">View location <ArrowRight /></Link></div></section>;
+  return <section id="location" className="location-section"><figure data-reveal><img src={assets.location} srcSet={`${assets.location} 2048w, ${assets.location4k} 4096w`} sizes="(max-width: 780px) 100vw, 55vw" alt="Cloud Studios building at 109 Great South Road, Epsom" loading="eager" decoding="sync" /></figure><div data-reveal><p className="eyebrow">Epsom · Auckland</p><h2>Close to the city.<br /><em>Calm by design.</em></h2><address>{contact.address}</address><p>Near Newmarket, with free street parking nearby and on-site parking by arrangement.</p><Link className="text-link" to="/location">View location <ArrowRight /></Link></div></section>;
 }
 
 function TourBand() {
