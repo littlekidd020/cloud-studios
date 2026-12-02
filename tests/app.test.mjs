@@ -144,3 +144,10 @@ test("pricing page repeats only the published prices", () => {
   assert.deepEqual(catalog.itemListElement.map((offer) => offer.price), [1200, 300, 60]);
   assert.ok(catalog.itemListElement.every((offer) => offer.priceSpecification.valueAddedTaxIncluded === false));
 });
+
+test("opening hours appear in page copy but never in structured data", () => {
+  for (const route of ["/", "/faq", "/pricing", "/meeting-rooms"]) {
+    const json = JSON.stringify(structuredDataForPath(route));
+    assert.doesNotMatch(json, /openingHours|2:00 am/i, route);
+  }
+});

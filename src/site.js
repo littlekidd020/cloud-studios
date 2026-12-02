@@ -120,8 +120,8 @@ export const pricing = {
   ],
   meeting: [
     ["Hourly", "$60 / hour (+GST)"],
-    ["Half day", "$200 / half day (+GST)"],
-    ["Full day", "$360 / day (+GST)"],
+    ["Half day (up to 4 hours)", "$200 / half day (+GST)"],
+    ["Full day (up to 8 hours)", "$360 / day (+GST)"],
   ],
 };
 
@@ -191,10 +191,10 @@ export const servicePages = {
       ["Capacity", "12 boardroom-style or 20+ in presentation format"],
       ["AV included", "65-inch interactive display, HDMI and fast internet"],
       ["Flexible sessions", "Hourly, half-day, full-day and recurring bookings"],
-      ["Access", "Epsom near Newmarket, with on-site and nearby street parking"],
+      ["Access", "Epsom near Newmarket, with on-site parking by arrangement and free street parking nearby"],
     ],
     faqs: [
-      ["What are the rates?", "Rates are $60 per hour, $200 per half day or $360 per full day, all plus GST. Ask about recurring or multi-day pricing."],
+      ["What are the rates?", "Rates are $60 per hour, $200 per half day (up to 4 hours) or $360 per full day (up to 8 hours), all plus GST. Ask about recurring or multi-day pricing."],
       ["How many people fit?", "The room seats 12 comfortably in boardroom format and can accommodate more than 20 for presentations."],
       ["What technology is included?", "A 65-inch interactive display, professional screen, HDMI connection and fast internet are included."],
     ],
@@ -222,13 +222,15 @@ export const servicePages = {
 export const faqs = [
   ["What kind of workspace is Cloud Studios?", "Cloud Studios is a managed serviced office and coworking space in Epsom. It is designed as a quiet, low-density, work-focused environment rather than a large social coworking floor."],
   ["Where is Cloud Studios located?", contact.address],
-  ["Is parking available?", "On-site parking may be available by arrangement and is subject to availability."],
+  ["What are the opening hours?", "Cloud Studios is open from 8:00 am to 2:00 am, seven days a week."],
+  ["Is parking available?", "Free street parking is available nearby. On-site parking may be available by arrangement and is subject to availability."],
+  ["What facilities are available?", "Members can use showers, lockers, printing and air conditioning, alongside fast Wi-Fi, coffee and the shared amenities."],
   ["Who is the space best suited to?", "The space suits consultants, advisers, brokers, accountants, agencies, remote professionals and small teams who want a calm professional base."],
   ["What is included with a private office?", "Private suites are furnished and lockable, with internet, utilities and access to shared amenities included."],
   ["What is a dedicated desk?", "A dedicated desk is a fixed workstation reserved for you, so you can leave your setup in place between visits."],
   ["How many people fit in the meeting room?", "The main room seats up to 12 boardroom-style and can accommodate more than 20 people for presentations."],
   ["Can I use Cloud Studios as my business address?", "Yes. Virtual office services include a professional Epsom business address and mail handling."],
-  ["How much does it cost to hire the meeting room?", "Meeting and training room hire at Cloud Studios in Epsom is $60 per hour, $200 per half day or $360 per full day, all plus GST. Ask about recurring or multi-day bookings."],
+  ["How much does it cost to hire the meeting room?", "Meeting and training room hire at Cloud Studios in Epsom is $60 per hour, $200 per half day (up to 4 hours) or $360 per full day (up to 8 hours), all plus GST. Ask about recurring or multi-day bookings."],
   ["How much is a dedicated desk?", "Dedicated desks start from $300 + GST per month part-time and from $430 + GST per month full-time."],
   ["How much is a private office?", "Private office suites start from $1,200 + GST per month, including internet, utilities and shared amenities. The M2 team suite for up to eight people is priced on application."],
 ];
@@ -417,7 +419,8 @@ export function structuredDataForPath(rawPath) {
     });
   }
 
-  if (path === "/faq") graph.push(faqEntity(faqs));
+  // Opening hours stay in page text only; structured data never states them.
+  if (path === "/faq") graph.push(faqEntity(faqs.filter(([question]) => !/opening hours/i.test(question))));
 
   if (path === "/pricing") {
     graph.push({

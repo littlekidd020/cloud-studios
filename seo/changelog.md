@@ -26,3 +26,9 @@ Judge results no earlier than 2027-02-01 (two months after go-live).
 - New route `/pricing`: one price table (offices, desks, meeting room, virtual office) built from the existing published figures in `src/site.js`, answer-first summary, price FAQs, OfferCatalog JSON-LD (NZD, GST excluded). Added to sitemap, llms.txt, footer and menu (utility list).
 - Why: AI Mode quotes competitors' price tables for desk and meeting-room questions (p03–p05) and omits Cloud Studios. New URL, so no page under the 60-day WAIT is changed.
 - Expected to move: p03, p04, p05. Verdict due ~2027-01-15.
+- 2026-12-02: /pricing live (828f7f6). Google Search Console: indexing requested (was "URL is unknown to Google"). Brave submit-url: Success.
+
+## 2026-12-02 — owner-confirmed facts added (local, awaiting deploy)
+- Jay confirmed: open 8:00 am – 2:00 am daily; showers, lockers, printing, AC; free street parking nearby; half day up to 4 h, full day up to 8 h. Virtual-office price stays private. GPTBot allowed in hPanel.
+- Site: FAQ gains "What are the opening hours?" and "What facilities are available?"; parking answer adds free street parking; meeting-room half/full-day lengths on /meeting-rooms, /pricing, /faq and llms.txt. Hours kept out of structured data (new test).
+- Factual correction, allowed during the 60-day WAIT. Ledger: AI Mode claims re-scored as correct (described correctly 6/6).

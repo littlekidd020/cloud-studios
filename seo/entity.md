@@ -24,5 +24,5 @@ Newmarket and Remuera; on-site meeting/training room with 65-inch interactive di
 ## What we do NOT cover / do
 - Not a CBD, North Shore or Takapuna space: don't target those queries.
 - No hot-desk / day-pass product on the site: don't claim one.
-- Virtual-office price: not published (owner decision pending).
+- Virtual-office price: not published (owner decision 2026-12-02). Track AI accuracy only.
 - No opening hours, response times, ratings or reviews in schema or copy unless confirmed and visible.

@@ -59,3 +59,5 @@ Keep every public route crawlable without JavaScript: `npm run build` prerenders
 Keep the site icon declared on every page (`/favicon.ico`, `/favicon-192.png`, `/apple-touch-icon.png`): the gold cloud symbol from the logo on the header badge's ink colour. Google drops the icon from search results when it is missing.
 
 Build app UI in `src/`. Keep `.openai/hosting.json`, `worker/index.js`, `scripts/prepare-sites-build.mjs`, and `tests/sites-worker.test.mjs` intact so the same local prototype can be handed to Sites. Before a Sites handoff, run `npm run build` and `npm run test:sites`; the build must leave `dist/client/index.html`, `dist/server/index.js`, and `dist/.openai/hosting.json`.
+
+Owner-confirmed facts (Jay, 2 December 2026) may be stated in page copy: open 8:00 am to 2:00 am seven days a week; showers, lockers, printing and air conditioning; free street parking nearby; half-day meeting-room hire up to 4 hours and full day up to 8 hours. Keep opening hours out of structured data. Do not publish a virtual-office price: the owner keeps it private, so the site says "Enquire".
