@@ -1,0 +1,46 @@
+{
+  "output": {
+    "answer": "For a quiet coworking space in the Newmarket and Epsom area with parking access, look at these established operators:\n\nRegus (Newmarket — 110 Carlton Gore Road & 60 Broadway): Offers quiet private offices, dedicated desks, and business lounges. Both locations sit right by major transport links and commercial parking buildings (such as Westfield Newmarket and Wilson Parking garages on Carlton Gore Road), with on-site parking options available through building management.\n\nBizDojo / B:HIVE or City-Fringe Alternatives (Grafton / Parnell border): While Newmarket proper leans toward serviced office operators like Regus, looking just north along Khyber Pass Road or into Grafton/Parnell opens up quieter boutique shared offices that typically bundle dedicated basement car parks with monthly desk memberships.\n\nServcorp (City Centre / Shortland Street — ~10 min drive from Newmarket): If you need a guaranteed, strictly quiet corporate environment rather than a startup-style open floor, Servcorp provides sound-insulated private offices and quiet coworking zones with secure underground building parking.\n\nParking & Noise Tips for the Area:\n\nWestfield Newmarket: Offers up to 2 hours of free parking for Westfield members, with paid all-day rates if you are working out of a nearby Broadway space for a full day.\n\nBook a Trial Day: Before committing, ask for a day pass to test the acoustics—many Newmarket spaces sit along busy arterial routes (Broadway and Khyber Pass Road), so internal or rear-facing rooms are noticeably quieter than street-facing hot desks.",
+    "markdown": "For a quiet coworking space in the Newmarket and Epsom area with parking access, look at these established operators:\n\n  * **Regus (Newmarket — 110 Carlton Gore Road & 60 Broadway):** Offers quiet private offices, dedicated desks, and business lounges. Both locations sit right by major transport links and commercial parking buildings (such as Westfield Newmarket and Wilson Parking garages on Carlton Gore Road), with on-site parking options available through building management.\n\n  * **BizDojo / B:HIVE or City-Fringe Alternatives (Grafton / Parnell border):** While Newmarket proper leans toward serviced office operators like Regus, looking just north along Khyber Pass Road or into Grafton/Parnell opens up quieter boutique shared offices that typically bundle dedicated basement car parks with monthly desk memberships.\n\n  * **Servcorp (City Centre / Shortland Street — ~10 min drive from Newmarket):** If you need a guaranteed, strictly quiet corporate environment rather than a startup-style open floor, Servcorp provides sound-insulated private offices and quiet coworking zones with secure underground building parking.\n\n**Parking & Noise Tips for the Area:**\n\n  * **Westfield Newmarket:** Offers up to 2 hours of free parking for Westfield members, with paid all-day rates if you are working out of a nearby Broadway space for a full day.\n\n  * **Book a Trial Day:** Before committing, ask for a day pass to test the acoustics—many Newmarket spaces sit along busy arterial routes (Broadway and Khyber Pass Road), so internal or rear-facing rooms are noticeably quieter than street-facing hot desks.",
+    "sources": []
+  },
+  "raw": {
+    "success": true,
+    "result": {
+      "text": "For a quiet coworking space in the Newmarket and Epsom area with parking access, look at these established operators:\n\nRegus (Newmarket — 110 Carlton Gore Road & 60 Broadway): Offers quiet private offices, dedicated desks, and business lounges. Both locations sit right by major transport links and commercial parking buildings (such as Westfield Newmarket and Wilson Parking garages on Carlton Gore Road), with on-site parking options available through building management.\n\nBizDojo / B:HIVE or City-Fringe Alternatives (Grafton / Parnell border): While Newmarket proper leans toward serviced office operators like Regus, looking just north along Khyber Pass Road or into Grafton/Parnell opens up quieter boutique shared offices that typically bundle dedicated basement car parks with monthly desk memberships.\n\nServcorp (City Centre / Shortland Street — ~10 min drive from Newmarket): If you need a guaranteed, strictly quiet corporate environment rather than a startup-style open floor, Servcorp provides sound-insulated private offices and quiet coworking zones with secure underground building parking.\n\nParking & Noise Tips for the Area:\n\nWestfield Newmarket: Offers up to 2 hours of free parking for Westfield members, with paid all-day rates if you are working out of a nearby Broadway space for a full day.\n\nBook a Trial Day: Before committing, ask for a day pass to test the acoustics—many Newmarket spaces sit along busy arterial routes (Broadway and Khyber Pass Road), so internal or rear-facing rooms are noticeably quieter than street-facing hot desks.",
+      "sources": [],
+      "citationPills": [],
+      "markdown": "For a quiet coworking space in the Newmarket and Epsom area with parking access, look at these established operators:\n\n  * **Regus (Newmarket — 110 Carlton Gore Road & 60 Broadway):** Offers quiet private offices, dedicated desks, and business lounges. Both locations sit right by major transport links and commercial parking buildings (such as Westfield Newmarket and Wilson Parking garages on Carlton Gore Road), with on-site parking options available through building management.\n\n  * **BizDojo / B:HIVE or City-Fringe Alternatives (Grafton / Parnell border):** While Newmarket proper leans toward serviced office operators like Regus, looking just north along Khyber Pass Road or into Grafton/Parnell opens up quieter boutique shared offices that typically bundle dedicated basement car parks with monthly desk memberships.\n\n  * **Servcorp (City Centre / Shortland Street — ~10 min drive from Newmarket):** If you need a guaranteed, strictly quiet corporate environment rather than a startup-style open floor, Servcorp provides sound-insulated private offices and quiet coworking zones with secure underground building parking.\n\n**Parking & Noise Tips for the Area:**\n\n  * **Westfield Newmarket:** Offers up to 2 hours of free parking for Westfield members, with paid all-day rates if you are working out of a nearby Broadway space for a full day.\n\n  * **Book a Trial Day:** Before committing, ask for a day pass to test the acoustics—many Newmarket spaces sit along busy arterial routes (Broadway and Khyber Pass Road), so internal or rear-facing rooms are noticeably quieter than street-facing hot desks."
+    }
+  },
+  "_treg": {
+    "served_by": "cloro.ai-search.gemini.scrape",
+    "provider": "cloro",
+    "tier": "platform",
+    "outcome": "hit",
+    "tried": [
+      {
+        "endpoint_id": "dataforseo.x.ai-optimization-gemini-llm-scraper-live-advanced",
+        "provider": "dataforseo",
+        "outcome": "error",
+        "status": 504,
+        "charged_micro": 0,
+        "detail": "no answer within 100.954 s; moved on"
+      },
+      {
+        "endpoint_id": "cloro.ai-search.gemini.scrape",
+        "provider": "cloro",
+        "outcome": "hit",
+        "status": 200,
+        "charged_micro": 2400,
+        "ignored_filters": [
+          "language"
+        ]
+      }
+    ],
+    "charged_micro": 2400,
+    "ignored_filters": [
+      "language"
+    ]
+  }
+}

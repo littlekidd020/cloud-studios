@@ -1,0 +1,85 @@
+{
+  "output": {
+    "answer": "Cloud Studios in Epsom, Auckland is located at:\n\nAddress: Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand\n\nPhone: 09 218 8670\n\nEmail: admin@cloudstudios.co.nz",
+    "markdown": "Cloud Studios in Epsom, Auckland is located at:\n\n  * **Address:** Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand [Contact Cloud Studios Epsom](https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.)\n\n  * **Phone:** 09 218 8670 [Contact Cloud Studios Epsom](https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.)\n\n  * **Email:** admin@cloudstudios.co.nz [Contact Cloud Studios Epsom](https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.)",
+    "sources": [
+      {
+        "position": 1,
+        "label": "Contact Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.",
+        "description": " Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, \nAuckland 1051, New Zealand. A calmer place. to do good work. Workspaces. \n01Home02Offic..."
+      }
+    ]
+  },
+  "raw": {
+    "success": true,
+    "result": {
+      "text": "Cloud Studios in Epsom, Auckland is located at:\n\nAddress: Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand\n\nPhone: 09 218 8670\n\nEmail: admin@cloudstudios.co.nz",
+      "sources": [
+        {
+          "position": 1,
+          "label": "Contact Cloud Studios Epsom",
+          "url": "https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.",
+          "description": " Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, \nAuckland 1051, New Zealand. A calmer place. to do good work. Workspaces. \n01Home02Offic..."
+        }
+      ],
+      "citationPills": [
+        {
+          "label": "Contact Cloud Studios Epsom",
+          "url": "https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.",
+          "domain": "cloudstudios.co.nz",
+          "position": 1,
+          "description": " Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, \nAuckland 1051, New Zealand. A calmer place. to do good work. Workspaces. \n01Home02Offic...",
+          "citationPillId": 1
+        },
+        {
+          "label": "Contact Cloud Studios Epsom",
+          "url": "https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.",
+          "domain": "cloudstudios.co.nz",
+          "position": 1,
+          "description": " Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, \nAuckland 1051, New Zealand. A calmer place. to do good work. Workspaces. \n01Home02Offic...",
+          "citationPillId": 2
+        },
+        {
+          "label": "Contact Cloud Studios Epsom",
+          "url": "https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.",
+          "domain": "cloudstudios.co.nz",
+          "position": 1,
+          "description": " Close to the city. Calm by design. Level 2, 109 Great South Road, Epsom, \nAuckland 1051, New Zealand. A calmer place. to do good work. Workspaces. \n01Home02Offic...",
+          "citationPillId": 3
+        }
+      ],
+      "markdown": "Cloud Studios in Epsom, Auckland is located at:\n\n  * **Address:** Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand [Contact Cloud Studios Epsom](https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.)\n\n  * **Phone:** 09 218 8670 [Contact Cloud Studios Epsom](https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.)\n\n  * **Email:** admin@cloudstudios.co.nz [Contact Cloud Studios Epsom](https://cloudstudios.co.nz/contact#:~:text=Close%20to%20the%20city.%20Calm%20by%20design.,PolicyWorkplace%20PolicyTerms%20of%20ServiceLocation.%2009%20218%208670admin%40cloudstudios.co.nz.)"
+    }
+  },
+  "_treg": {
+    "served_by": "cloro.ai-search.gemini.scrape",
+    "provider": "cloro",
+    "tier": "platform",
+    "outcome": "hit",
+    "tried": [
+      {
+        "endpoint_id": "dataforseo.x.ai-optimization-gemini-llm-scraper-live-advanced",
+        "provider": "dataforseo",
+        "outcome": "error",
+        "status": 504,
+        "charged_micro": 0,
+        "detail": "no answer within 100.954 s; moved on"
+      },
+      {
+        "endpoint_id": "cloro.ai-search.gemini.scrape",
+        "provider": "cloro",
+        "outcome": "hit",
+        "status": 200,
+        "charged_micro": 2400,
+        "ignored_filters": [
+          "language"
+        ]
+      }
+    ],
+    "charged_micro": 2400,
+    "ignored_filters": [
+      "language"
+    ]
+  }
+}

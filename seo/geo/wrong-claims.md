@@ -11,5 +11,7 @@
 | Private office price "Enquire" | chatgpt (p09) | 2026-12-04 | unclear; site publishes "from $1,200 / month" | check that the price is plain text on /office-suites and /pricing (not only in an image or tab) | — | — | no |
 | "I couldn't verify a current public desk rate" | chatgpt (p12) | 2026-12-04 | answer used only sharedspace.co.nz and trademe.co.nz | site publishes $300 / $430 + GST on /dedicated-desks and /pricing; add the desk prices to the Sharedspace listing | — | — | no |
 | "On-site parking is a practical advantage" | chatgpt (p12) | 2026-12-04 | overstated from "on-site parking by arrangement" | site wording is right ("free street parking nearby; on-site by arrangement"); watch only | — | — | no |
+| Location "Greenlane / Remuera" | gemini (p08) | 2026-12-04 | model memory (no sources cited) | site, schema and GBP all say Epsom; watch | — | — | no |
+| "24/7 secure keycard access"; room "seats 24 chair-only" | gemini (p09) | 2026-12-04 | model memory (no sources cited) | site says open 8 am–2 am seven days; room 12 boardroom / 20+ presentation. Check no listing says 24/7 | — | — | no |
 
 "Resolved" = the engine says it right on the same frozen prompt after a re-crawl, not just that a page changed.
