@@ -57,3 +57,13 @@ their base page.
 
 Not changed: `http://www` → `https://www` → `https://` is two hops, but the first hop is Hostinger's forced HTTPS, which
 runs before `.htaccess`; the `.htaccess` www rule already goes straight to the final URL.
+
+## 2026-12-04 · Checks (no site change)
+
+- Search Console URL Inspection, `https://cloudstudios.co.nz/`: last crawl 4 Dec 2026 03:19 as Googlebot smartphone,
+  crawl allowed, page fetch successful, indexed. Live test 08:35 "URL is available to Google". Hostinger's 403 to
+  spoofed Googlebot user agents doesn't affect real Googlebot.
+- Search Console query × page exports pulled via treg (free) → `seo/data/gsc-query-page-*.csv`; `gsc.py blocker` run.
+- Live NZ SERPs for three coworking searches ($0.012) → `seo/data/serp-nz-desktop-2026-12-04/`: map pack + AI Overview
+  built only from it; Cloud Studios absent from central-Auckland results. Led to `seo/gbp-checklist.md`.
+- treg has no Google Business Profile connection; requested in the treg catalog 2026-12-04.
