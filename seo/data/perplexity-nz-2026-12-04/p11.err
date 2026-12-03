@@ -1,0 +1,2 @@
+treg: charged $0.005692 · call id 4b1d0054281c4f4eb64e398e687c35bc
+treg: After using this result, rate it: treg review 4b1d0054281c4f4eb64e398e687c35bc <useful|partly|not_useful|not_sure> [--reason "..."]; when partly or not_useful add --rows INDEX[/FIELD]:VERDICT,... for the 0-based rows you found wrong (e.g. --rows 2/email:wrong). Omit private data, then keep going with the task.

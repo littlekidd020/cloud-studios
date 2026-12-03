@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "3.2310 sec.",
+  "cost": 0.005903,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032102-2171-0612-0000-cb0d6b86a810",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.2170 sec.",
+      "cost": 0.005903,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "Where can I find a quiet coworking space in central Auckland, near Newmarket or Epsom, with parking?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 31,
+          "output_tokens": 272,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005303,
+          "datetime": "2026-12-03 21:02:47 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "For a **quiet coworking space near Newmarket or Epsom with parking**, these are the strongest options:\n\n- **Thinkspace Grafton — 33 Boston Road:** Close to Newmarket, with a quiet meeting room and **on-site visitor parking**. A good fit if you want a professional, relatively calm environment near Auckland Hospital and the university.[1]\n- **Spaces\/Regus — 110 Carlton Gore Road, Newmarket:** About a **7-minute walk from Newmarket**, beside Auckland Domain, with coworking desks and **on-site parking listed among the amenities**.[5][9]\n- **Thinkspace Dominion — 373 Dominion Road, Mount Eden:** Probably the best match for a quieter suburban setting, with **free on-site parking** and a professional workspace near Eden Park.[6]\n- **Thinkspace Parnell — 16 York Street:** Described as quiet enough for focused work, with free timed street parking and paid AT parking buildings nearby. It is a short drive from Newmarket, though parking is less convenient than the options above.[3]\n\n**Best overall choice:** Thinkspace Dominion if free parking and quiet surroundings matter most; Thinkspace Grafton if being closest to Newmarket is the priority. Confirm day-pass availability and parking terms before visiting, as these can vary.",
+                  "annotations": [
+                    {
+                      "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Thinkspace Downtown Coworking Space in Auckland CBD",
+                      "url": "https:\/\/thinkspace.nz\/downtown\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Parnell | Level 1, 16 York Street | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/parnell\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Space Te Tōangaroa | Convenient 24\/7 Access - WOTSO",
+                      "url": "https:\/\/wotso.com\/locations\/north-island\/auckland\/te-toangaroa\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Serviced Office Space in Auckland | Offices for Rent",
+                      "url": "https:\/\/www.regus.com\/en-gb\/new-zealand\/auckland",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Mount Eden Coworking Space | Dominion Road - Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/dominion\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Space Morningside | Inner-West | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/morningside\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking, Hot Desks, Meeting Rooms & Offices in Ponsonby | The Workshop",
+                      "url": "https:\/\/www.theworkshopauckland.co.nz\/locations\/the-workshop-ponsonby-shared-space\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Space in Auckland | Hot Desking - Regus",
+                      "url": "https:\/\/www.regus.com\/en-us\/new-zealand\/auckland\/coworking",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "For lease 17 Great South Road, Epsom - realestate.co.nz",
+                      "url": "https:\/\/www.realestate.co.nz\/43174289\/commercial\/lease\/17-great-south-road-epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Premium coworking spaces across Auckland - CBD, Grafton, Parnell, Ponsonby,\nMount Eden, Onehunga, Botany, and Morningside\n...\nNow open in Auckland's buzzing inner-west, Thinkspace Morningside is a 600m² floor with light-filled open-plan desks, private office suites, meeting rooms and free street par..."
+            },
+            {
+              "title": "Thinkspace Downtown Coworking Space in Auckland CBD",
+              "url": "https:\/\/thinkspace.nz\/downtown\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Coworking Space Auckland CBD | Thinkspace Downtown\n1. Downtown\n136 Customs Street West, Auckland CBD\n# Thinkspace Downtown Coworking Space in Auckland CBD\nPremium CBD coworking with exclusive gym, pool & private park access\n...\nThinkspace Downtown is a coworking space at 136 Customs Street West in t..."
+            },
+            {
+              "title": "Coworking Parnell | Level 1, 16 York Street | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/parnell\/",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "Coworking Parnell | Level 1, 16 York Street | Thinkspace\n...\n# Thinkspace Parnell Coworking Space in Parnell\n...\nThinkspace Parnell is a coworking space at Level 1, 16 York Street in Parnell Village, in a heritage building with large original windows.\n...\nIt is quiet enough to focus and lively enoug..."
+            },
+            {
+              "title": "Coworking Space Te Tōangaroa | Convenient 24\/7 Access - WOTSO",
+              "url": "https:\/\/wotso.com\/locations\/north-island\/auckland\/te-toangaroa\/",
+              "date": "2026-11-20 00:00:00 +00:00",
+              "snippet": "## Coworking Space te tōangaroa\nWOTSO Te Tōangaroa is a coworking space Te Tōangaroa businesses and individuals use for flexible desks, private offices and meeting rooms at 8 Mahuhu Crescent Auckland, right in the heart of Auckland.\n...\nYou’re just 2 minutes from Spark Arena bus stop, with local met..."
+            },
+            {
+              "title": "Serviced Office Space in Auckland | Offices for Rent",
+              "url": "https:\/\/www.regus.com\/en-gb\/new-zealand\/auckland",
+              "date": "2026-11-27 00:00:00 +00:00",
+              "snippet": "With locations in the bustling CBD, Newmarket, Ponsonby, and more, Regus offers flexible office rentals tailored to your needs.\n...\n- ### 155 Fanshawe Street\n...\nRegus 155 Fanshawe Street·1010\nNear Victoria Park, Auckland's central business district, close to major transport links and waterfront.\n- ..."
+            },
+            {
+              "title": "Mount Eden Coworking Space | Dominion Road - Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/dominion\/",
+              "date": "2026-11-15 00:00:00 +00:00",
+              "snippet": "Mount Eden Coworking Space | Dominion Road | Thinkspace\n373 Dominion Road, Mount Eden\n# Thinkspace Dominion Coworking Space in Mount Eden\nSuburban tranquillity in Mount Eden with free onsite parking\n...\nLocated on Dominion Road in Mount Eden, our coworking space offers the\nperfect blend of suburban ..."
+            },
+            {
+              "title": "Coworking Space Morningside | Inner-West | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/morningside\/",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "Coworking Space Morningside | Inner-West | Thinkspace\nNow Open\n14 McDonald Street, Morningside\n# Thinkspace Morningside Coworking Space in Morningside\nA 600m² light-filled workspace in Auckland's inner-west, open-plan\ndesks, private office suites, meeting rooms and free street parking.\n...\nThinkspac..."
+            },
+            {
+              "title": "Coworking, Hot Desks, Meeting Rooms & Offices in Ponsonby | The Workshop",
+              "url": "https:\/\/www.theworkshopauckland.co.nz\/locations\/the-workshop-ponsonby-shared-space\/",
+              "date": "2026-11-19 00:00:00 +00:00",
+              "snippet": "Coworking, Hot Desks, Meeting Rooms & Offices in Ponsonby | The Workshop\n#### The Workshop - Ponsonby\nHomeLocationsPonsonby\n#### 37D CRUMMER RD, PONSONBY​\n## The Workshop Ponsonby\n...\nBookable onsite carparks, plus free all-day parking a short walk away near Grey Lynn park.\n...\nBookable onsite carpa..."
+            },
+            {
+              "title": "Coworking Space in Auckland | Hot Desking - Regus",
+              "url": "https:\/\/www.regus.com\/en-us\/new-zealand\/auckland\/coworking",
+              "date": "2026-11-27 00:00:00 +00:00",
+              "snippet": "Coworking Space in Auckland | Regus\n...\n- ### 155 Fanshawe Street\nExcellent15 Google reviews4.9 out of 5\nRegus 155 Fanshawe Street·1010\nNear Victoria Park, Auckland's central business district, close to major transport links and waterfront.\n- Te Waihorotiu · 13 min walk\n- Business Lounge\n- On-site P..."
+            },
+            {
+              "title": "For lease 17 Great South Road, Epsom - realestate.co.nz",
+              "url": "https:\/\/www.realestate.co.nz\/43174289\/commercial\/lease\/17-great-south-road-epsom",
+              "date": "2026-11-29 00:00:00 +00:00",
+              "snippet": "For lease 17 Great South Road, Epsom - realestate.co.nz\n...\n## 17 Great South Road, Epsom\n...\nAvailable now is a tidy 73.50sqm office together with two onsite car parks, and shared bathroom and kitchen facilities on the same floor.\nThe building is superbly located at the southern end of Broadway wit..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

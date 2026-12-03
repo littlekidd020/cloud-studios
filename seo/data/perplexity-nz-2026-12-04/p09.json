@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "3.8805 sec.",
+  "cost": 0.006016,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032104-2171-0612-0000-5da8ed9cf82d",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.8573 sec.",
+      "cost": 0.006016,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "Is Cloud Studios in Epsom, Auckland a good place to rent an office? What do they offer?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 29,
+          "output_tokens": 387,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005416,
+          "datetime": "2026-12-03 21:04:49 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "Cloud Studios appears to be a good fit if you need a **small, ready-to-use office in Epsom** without committing to a conventional commercial lease. It is an independently owned serviced-office provider at **Level 2, 109 Great South Road**, aimed mainly at teams of **two to four people**.[1]\n\n## What they offer\n\n- Fully furnished private office suites.[1]\n- Several office configurations for small teams and professionals.[1]\n- Flexible, open-term arrangements rather than long-term lease commitments.[1]\n- Meeting-room access.[1]\n- High-speed internet.[1]\n- Outgoings included, reducing additional operational costs.[1]\n- Ready-to-move-in workspace suitable for startups, consultants, trade businesses and small professional teams.[1]\n- Viewings by appointment.[1]\n\nA workspace listing shows private offices for teams of up to eight and an indicative price of about **NZ$662 per desk per month**, although the actual cost may vary by room, term and inclusions.[4]\n\n## Is it a good choice?\n\n**Likely yes, if you value:**\n\n- Low setup effort.\n- Short or flexible commitments.\n- A private office rather than an open-plan coworking desk.\n- Predictable costs.\n- A central Auckland location outside the CBD.\n\n**Check carefully before signing:**\n\n- Whether parking is included or available nearby.\n- Access hours, especially evenings and weekends.\n- Meeting-room booking limits and fees.\n- Internet speed, furniture, storage and signage arrangements.\n- GST, deposits, notice periods and any extra service charges.\n- Noise levels and whether the space suits client-facing work.\n\nThe available public information is largely provider-supplied, and Cloud Studios appears to be a relatively new, small operator, so an in-person viewing and written confirmation of all inclusions would be advisable.[1][2]",
+                  "annotations": [
+                    {
+                      "title": "Cloud Studios | real estate",
+                      "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Jay Dai | LinkedIn",
+                      "url": "https:\/\/www.linkedin.com\/in\/jay-dai",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking\/Hot Desk for Rent in Auckland, North shore city",
+                      "url": "https:\/\/www.office-hub.com\/nz\/areas\/coworking-space-in-auckland-north-shore-city-new-zealand-a33Qg000004GFNPIA4",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Flexible Office Space for Rent in Auckland | Avg. NZ$646 per Desk\/Month",
+                      "url": "https:\/\/www.office-hub.com\/nz\/areas\/flexible-office-space-in-auckland-new-zealand-a33Qg000004FwiwIAC",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "A guide to the best coworking spaces in Auckland, New Zealand",
+                      "url": "https:\/\/www.wisemove.co.nz\/post\/a-guide-to-the-best-coworking-spaces-in-auckland-new-zealand",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Epsom Commercial properties for lease",
+                      "url": "https:\/\/www.trademe.co.nz\/a\/property\/commercial\/lease\/auckland\/auckland-city\/epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Office Premises for Lease - Epsom, Auckland City - Real Estate NZ",
+                      "url": "https:\/\/www.realestate.co.nz\/commercial\/lease\/auckland\/auckland-city\/epsom\/office-premises",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Office space for rent in Auckland",
+                      "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/office-space",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Epsom Commercial Properties for Lease - realestate.co.nz",
+                      "url": "https:\/\/www.realestate.co.nz\/commercial\/lease\/auckland\/auckland-city\/epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Commercial For Lease by Negotiation: Level Ground Floor 233 Green Lane West, Epsom, Auckland | Bayleys",
+                      "url": "https:\/\/www.bayleys.co.nz\/listings\/commercial\/auckland\/auckland\/level-ground-floor-233-green-lane-west-epsom-1699377",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Cloud Studios | real estate",
+              "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+              "date": "2026-11-24 00:00:00 +00:00",
+              "snippet": "**Cloud Studios**\n**real estate**\nPrivately Held · Founded 2026 · 1-10 employees · 5 followers\nellerslie, auckland, new zealand\n### About\ncloud studios is an independently owned serviced office and managed workspace located in epsom, auckland.\nwe provide fully furnished private office suites for sma..."
+            },
+            {
+              "title": "Jay Dai | LinkedIn",
+              "url": "https:\/\/www.linkedin.com\/in\/jay-dai",
+              "date": "2026-11-05 00:00:00 +00:00",
+              "snippet": "I’m Jay Dai, founder of Cloud Studios, a serviced office and flexible workspace in Epsom, Auckland.\n...\nToday, I run Cloud Studios end-to-end — from workspace setup and day-to-day operations to client viewings, pricing structures, and tenant experience.\nThe space is designed for small teams, startup..."
+            },
+            {
+              "title": "Coworking\/Hot Desk for Rent in Auckland, North shore city",
+              "url": "https:\/\/www.office-hub.com\/nz\/areas\/coworking-space-in-auckland-north-shore-city-new-zealand-a33Qg000004GFNPIA4",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "Coworking\/Hot Desk for Rent in Auckland, North shore city | Avg. NZ$651 per Desk\/Month\n...\nDiscover and book coworking spaces, serviced offices, and flexible workspaces across more than 180+ cities, all in just a few clicks.\n...\n### 109 Great South Road, Auckland\nCoworking\/Hot Desk (1)+1 more\nCowork..."
+            },
+            {
+              "title": "Flexible Office Space for Rent in Auckland | Avg. NZ$646 per Desk\/Month",
+              "url": "https:\/\/www.office-hub.com\/nz\/areas\/flexible-office-space-in-auckland-new-zealand-a33Qg000004FwiwIAC",
+              "date": "2026-12-02 00:00:00 +00:00",
+              "snippet": "Flexible Office Space for Rent in Auckland | Avg. NZ$646 per Desk\/Month\n...\n# Flexible Office Space for Rent in Auckland\n41 Flexible Office Spaces Available in Auckland | Average Price: NZ$646 per Desk\/Month\nShowing 1 - 30 of 41 Flexible office spaces in AucklandSort by: Distance (Nearest to Furthes..."
+            },
+            {
+              "title": "A guide to the best coworking spaces in Auckland, New Zealand",
+              "url": "https:\/\/www.wisemove.co.nz\/post\/a-guide-to-the-best-coworking-spaces-in-auckland-new-zealand",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "# A guide to the best coworking spaces in Auckland, New Zealand\n...\nHere are the best coworking spaces in Auckland worth checking out.\n...\nHere are some of the best coworking spaces in Auckland and what they have to offer.\n- GRID AKL\n- The Workshop\n- Thinkspace\n- Icehouse Ventures Co-Working Space\n-..."
+            },
+            {
+              "title": "Epsom Commercial properties for lease",
+              "url": "https:\/\/www.trademe.co.nz\/a\/property\/commercial\/lease\/auckland\/auckland-city\/epsom",
+              "date": "2026-10-15 00:00:00 +00:00",
+              "snippet": "Epsom Commercial properties for lease | Trade Me Property\n...\n6. Auckland City\n...\n# Epsom Commercial properties for lease\n### Showing 136 results\n...\nListed Fri, 2 Oct\nFULL FLOOR EPSOM OFFICE WITH EXISTING FITOUTEpsom, Auckland City\n- 511 m^2^\n...\nPRIME EPSOM SHOWROOM WITH AMPLE PARKINGEpsom, Auckl..."
+            },
+            {
+              "title": "Office Premises for Lease - Epsom, Auckland City - Real Estate NZ",
+              "url": "https:\/\/www.realestate.co.nz\/commercial\/lease\/auckland\/auckland-city\/epsom\/office-premises",
+              "date": "2026-09-22 00:00:00 +00:00",
+              "snippet": "Epsom Office Premises for Lease - realestate.co.nz\nEpsom, Auckland City\nOffice Premises\nPrice\n...\n# 122 results in Epsom, Auckland City Office Premises for Lease\n...\n### Spacious Epsom office\n#### 19 Mauranui Avenue, Epsom\n300m^2^\nOffice Premises\nNegotiation\n...\n### Flexible office options in prime ..."
+            },
+            {
+              "title": "Office space for rent in Auckland",
+              "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/office-space",
+              "date": "2026-11-27 00:00:00 +00:00",
+              "snippet": "Office Space in Auckland | Regus\n...\n# Office space for rent in Auckland\n11Locations\n- Private office space in Auckland\nFind the perfect office space in Auckland, New Zealand.\nWith locations in the bustling CBD, Newmarket, Ponsonby, and more, Regus offers flexible office rentals tailored to your nee..."
+            },
+            {
+              "title": "Epsom Commercial Properties for Lease - realestate.co.nz",
+              "url": "https:\/\/www.realestate.co.nz\/commercial\/lease\/auckland\/auckland-city\/epsom",
+              "date": "2026-10-16 00:00:00 +00:00",
+              "snippet": "Epsom Commercial Properties for Lease - realestate.co.nz\nEpsom, Auckland City\n# 131 results in Epsom, Auckland City Commercial Properties for Lease\n...\n### Spacious Epsom office\n#### 19 Mauranui Avenue, Epsom\n300m^2^\nOffice Premises\nNegotiation\n...\n### Flexible office options in prime Epsom Location..."
+            },
+            {
+              "title": "Commercial For Lease by Negotiation: Level Ground Floor 233 Green Lane West, Epsom, Auckland | Bayleys",
+              "url": "https:\/\/www.bayleys.co.nz\/listings\/commercial\/auckland\/auckland\/level-ground-floor-233-green-lane-west-epsom-1699377",
+              "date": "2025-09-09 00:00:00 +00:00",
+              "snippet": "Positioned on the ground floor, this 260sqm office offers a practical layout ideal for a range of business types.\nWith access to shared kitchen\/dining facilities, storage, and a central location within the Alexandra Park precinct, this space delivers convenience and functionality in equal measure.\nA..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

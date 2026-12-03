@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "3.7611 sec.",
+  "cost": 0.005968,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032105-2171-0612-0000-38c29a61919d",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.6025 sec.",
+      "cost": 0.005968,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "Should I rent a desk at Spaces Newmarket or look at smaller coworking spaces in Epsom instead?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 29,
+          "output_tokens": 339,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005368,
+          "datetime": "2026-12-03 21:05:32 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "If you’re based in **Auckland**, look at smaller coworking spaces in **Epsom first**—the search results appear to have confused Auckland’s Newmarket with Newmarket, Canada, so they don’t verify Spaces Newmarket’s local pricing or availability.\n\nChoose **Spaces Newmarket** if you value:\n\n- A polished, professionally managed workspace\n- A larger business community and networking opportunities\n- Consistent amenities, meeting rooms, reception services and 24\/7 access\n- A fixed dedicated desk rather than hot-desking; Spaces says dedicated desks include a permanent spot, 24\/7 access and lockable storage.[4]\n\nChoose an **Epsom independent space** if you value:\n\n- Lower cost and shorter commitments\n- A quieter, more local atmosphere\n- A small team or solo setup where you do not need extensive facilities\n- Flexibility to negotiate extras such as meeting-room credits, parking or mail handling\n\nThe practical decision is to compare **total monthly cost**, not just the desk rate: GST, meeting-room charges, parking, printing, access hours, coffee, storage, notice period and setup fees. Epsom listings show that smaller flexible offices can vary significantly in price, and published prices may require confirmation directly with the operator.[8]\n\n**Recommendation:** shortlist two Epsom spaces and Spaces Newmarket, then take a trial day at each. Rent Spaces Newmarket if its premium is modest—roughly no more than 15–20% above the best Epsom option—and you will use its meeting rooms, networking or longer access hours. Otherwise, choose the smaller Epsom space and keep the savings.",
+                  "annotations": [
+                    {
+                      "title": "Coworking spaces in Epsom",
+                      "url": "https:\/\/workin.space\/en\/united-kingdom\/epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Global House Ashley Ave, Epsom KT18 5AD Coworking for Lease",
+                      "url": "https:\/\/www.loopnet.ca\/Listing\/Ashley-Ave-Epsom\/43393319\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Spaces in Ewell",
+                      "url": "https:\/\/www.spacesworks.com\/en\/gb\/ewell",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Dedicated Coworking Desk| Your Own 24\/7 Workspace in 4,000 ...",
+                      "url": "https:\/\/www.spacesworks.com\/en\/coworking\/dedicated-cowork",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Ashley Avenue",
+                      "url": "https:\/\/www.spacesworks.com\/en\/gb\/11848",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "4 Coworking Spaces & Flexible Workspaces in Epsom",
+                      "url": "https:\/\/www.loopnet.co.uk\/search\/coworking-space\/epsom-sry--united-kingdom\/for-rent\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking space in Ewell",
+                      "url": "https:\/\/www.spacesworks.com\/en\/gb\/ewell\/coworking",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Office Space for Rent in Epsom",
+                      "url": "https:\/\/www.squarefoot.com\/office-space\/united-kingdom\/epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Serviced Workspaces in the County of Surrey",
+                      "url": "https:\/\/www.spacesworks.com\/en\/gb\/surrey",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Spaces in Newmarket",
+                      "url": "https:\/\/www.spacesworks.com\/en\/ca\/newmarket",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Coworking spaces in Epsom",
+              "url": "https:\/\/workin.space\/en\/united-kingdom\/epsom",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "Coworking in Epsom: Turnkey Office Rental\n...\n# Coworking spaces in Epsom\n...\n## 4 spaces in Epsom and 22 within 10 km : By the day or for several months: coworking, meeting rooms, private offices and managed offices.\n...\n### City Skyline\nView →\nEpsom Ashley Avenue\n### Your Office People Epsom\nEpsom..."
+            },
+            {
+              "title": "Global House Ashley Ave, Epsom KT18 5AD Coworking for Lease",
+              "url": "https:\/\/www.loopnet.ca\/Listing\/Ashley-Ave-Epsom\/43393319\/",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "Ashley Ave, Epsom, KT18 5AD - Global House | LoopNet Canada\n...\n# Global House Ashley Ave, Epsom KT18 5AD Coworking for Lease\nCoworking for Lease 7 Spaces Available 1 - 108 People Built 1981\n...\n- Ashley Avenue gives your business a ready-to-use workspace at Ashley Avenue, 1 in Epsom, with flexible ..."
+            },
+            {
+              "title": "Spaces in Ewell",
+              "url": "https:\/\/www.spacesworks.com\/en\/gb\/ewell",
+              "date": "2026-10-25 00:00:00 +00:00",
+              "snippet": "Serviced Workspaces in Ewell | Spaces\n# Spaces in Ewell\n...\nLocated in the vibrant town of Ewell, Spaces offers an array of serviced offices, coworking spaces, and meeting rooms tailored for innovators and game changers.\nWith easy access to London and a supportive business community, our dynamic wor..."
+            },
+            {
+              "title": "Dedicated Coworking Desk| Your Own 24\/7 Workspace in 4,000 ...",
+              "url": "https:\/\/www.spacesworks.com\/en\/coworking\/dedicated-cowork",
+              "date": "2026-11-19 00:00:00 +00:00",
+              "snippet": "Dedicated Coworking Desk| Your Own 24\/7 Workspace in 4,000+ Locations | Spaces\n...\n# Dedicated desk\nAt Spaces, our Dedicated Desk solution blends community, creativity, and consistency—giving you your fixed spot in a vibrant shared workspace, complete with 24\/7 access and lockable storage.\n...\n## Pr..."
+            },
+            {
+              "title": "Ashley Avenue",
+              "url": "https:\/\/www.spacesworks.com\/en\/gb\/11848",
+              "date": "2026-10-26 00:00:00 +00:00",
+              "snippet": "Office Space, Coworking & Meeting Rooms at Ashley Avenue (KT18 5AD) | Spaces\n...\n# Ashley Avenue\nAshley Avenue places you in central Epsom, moments from Epsom railway station, Ashley Centre and the Town Hall.\nChoose offices with a polished, design-led feel, or coworking that keeps your day flexible...."
+            },
+            {
+              "title": "4 Coworking Spaces & Flexible Workspaces in Epsom",
+              "url": "https:\/\/www.loopnet.co.uk\/search\/coworking-space\/epsom-sry--united-kingdom\/for-rent\/",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "Coworking & Flexible WorkSpace to Rent in Epsom\n# 4 Coworking Spaces & Flexible Workspaces in Epsom\n- Global House\nAshley Ave, Epsom KT18 5AD\nCo-working · £800.00 - £73,333 pcm\n120 - 22,000 sq ft · 1 - 108 People\n...\n- Argent House\n175 Hook Rise S, Surbiton KT6 7LD\nCo-working · Price Upon Request\n11..."
+            },
+            {
+              "title": "Coworking space in Ewell",
+              "url": "https:\/\/www.spacesworks.com\/en\/gb\/ewell\/coworking",
+              "date": "2026-10-27 00:00:00 +00:00",
+              "snippet": "Creative Coworking Spaces in Ewell | Spaces\n# Coworking space in Ewell\n...\nWhether you're looking for a **coworking day pass**, monthly coworking, or **workspace rental** options, we've got you covered.\n...\nWith our **shared office space for rent**, you can reserve your spot in the heart of Ewell's ..."
+            },
+            {
+              "title": "Office Space for Rent in Epsom",
+              "url": "https:\/\/www.squarefoot.com\/office-space\/united-kingdom\/epsom",
+              "date": "2026-12-03 00:00:00 +00:00",
+              "snippet": "Office Space Epsom: 3 Rentals from £200\/desk\n# Office Space for Rent in Epsom\nOffice space in Epsom starts at £200 per desk per month among the 3 of 3 flexible offices, coworking desks and turnkey suites here that publish a price.\n...\n**3** spaces listed\n...\nAdelphi Court, 1 - 3 East Street - LRP\nEp..."
+            },
+            {
+              "title": "Serviced Workspaces in the County of Surrey",
+              "url": "https:\/\/www.spacesworks.com\/en\/gb\/surrey",
+              "date": "2026-02-09 00:00:00 +00:00",
+              "snippet": "Spaces offers dynamic serviced offices, coworking spaces, and meeting rooms in the vibrant county of Surrey.\n...\n**Epsom** presents a unique mix of retail and commercial spaces with excellent transport links, making it a prime location for businesses.\n...\nDo you have coworking desks in the County of..."
+            },
+            {
+              "title": "Spaces in Newmarket",
+              "url": "https:\/\/www.spacesworks.com\/en\/ca\/newmarket",
+              "date": "2026-11-28 00:00:00 +00:00",
+              "snippet": "Serviced Workspaces in Newmarket | Spaces\n# Spaces in Newmarket\n2Locations\n...\nSpaces offers serviced offices, coworking spaces, and meeting rooms in Newmarket, a vibrant town in Canada.\n...\nIf you're seeking **office space for rent**, Historic Downtown Newmarket offers numerous options tailored to ..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

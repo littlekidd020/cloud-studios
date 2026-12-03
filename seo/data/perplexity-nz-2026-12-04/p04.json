@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "3.9881 sec.",
+  "cost": 0.006101,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032104-2171-0612-0000-9b732b63a2e5",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.9826 sec.",
+      "cost": 0.006101,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "I'm running a training workshop for 15 people in Auckland. Where can I hire a room with a big screen by the day, ideally with parking?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 38,
+          "output_tokens": 463,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005501,
+          "datetime": "2026-12-03 21:04:07 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "For a 15-person workshop, these Auckland venues are strong matches for a full-day room, large screen and parking:\n\n| Venue | Why it fits | Indicative full-day cost |\n|---|---|---:|\n| **EMA Business Hub, Grafton** | Rooms seating 16–20 at tables, built-in **84-inch screens**, Wi‑Fi, whiteboard and AV; onsite parking for a small fee. | From **NZ$400 + GST**[1] |\n| **Independent Living, Royal Oak** | Seats up to 50, **Smart TV screen**, electronic whiteboard, Wi‑Fi and free nearby parking; close to motorways and the airport. | **NZ$500 + GST**[2] |\n| **I-CAR NZ Training Academy, near Auckland Airport** | Classroom for up to 25, plenty of free onsite parking; interactive smart screen available. | **NZ$450 + GST**, plus screen hire[3] |\n| **Mount Richmond Hotel, Otahuhu** | Specifically offers training rooms, projectors\/screens, Wi‑Fi and onsite parking; its daily delegate package has a 15-person minimum. | Request a quote[4] |\n| **Auckland Rose Park Hotel, Parnell** | Conference-room hire includes projector and screen, with 76 free onsite parking spaces. | Request a quote[5] |\n| **Maritime Room, Viaduct** | Suitable for 10–20-person workshops, with a large screen\/projector, Wi‑Fi and nearby parking. | Request a quote[6] |\n| **Regus Auckland centres** | Flexible full-day booking, training-room layouts, screens\/projectors and some locations with onsite parking. | From **NZ$29\/hour**[7] |\n\n**Best value:** EMA Business Hub or Independent Living.  \n**Best for plentiful free parking:** I-CAR or Rose Park Hotel.  \n**Best central\/CBD option:** Maritime Room or EMA Grafton.\n\nWhen requesting a quote, specify **15 people, classroom or U-shape layout, full day, large screen with HDMI\/USB-C compatibility, Wi‑Fi, catering, and parking availability**. Prices and parking arrangements should be confirmed directly before booking.",
+                  "annotations": [
+                    {
+                      "title": "Conferences",
+                      "url": "https:\/\/www.aucklandroseparkhotel.co.nz\/conferences",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Conferences - Mount Richmond Hotel",
+                      "url": "https:\/\/mountrichmondhotel.co.nz\/conferences\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Workshop Event Space Venue Auckland | Workshop Room Hire",
+                      "url": "https:\/\/maritimeroom.co.nz\/meetings\/workshops\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Venue Hire: Host Your Event in Style at EMA Auckland Central",
+                      "url": "https:\/\/ema.co.nz\/services\/facilities\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Meeting Rooms in Auckland City Centre | voco™ Auckland City Centre",
+                      "url": "https:\/\/auckland.vocohotels.com\/meeting-rooms\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Auckland",
+                      "url": "https:\/\/nzvenues.co.nz\/file\/venue\/1239\/1LSAuMgLcC30yThimgNagEhMeAuAfZMe8ukq892K.pdf",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Meeting Rooms in Auckland | Regus",
+                      "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/meeting-rooms",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Accessible Conference and Boardroom Facilities in Auckland",
+                      "url": "https:\/\/ilsnz.org\/pages\/conference-and-boardroom-facilities-for-hire",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Auckland Meeting Room for Hire: CDB Business Meeting ...",
+                      "url": "https:\/\/maritimeroom.co.nz\/meetings\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Venue Hire - I-CAR New Zealand",
+                      "url": "https:\/\/i-car.co.nz\/about\/venue-hire\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Conferences",
+              "url": "https:\/\/www.aucklandroseparkhotel.co.nz\/conferences",
+              "date": "2026-11-27 00:00:00 +00:00",
+              "snippet": "Auckland Conference Venue | Host Your Event at Rose Park Hotel\n# Auckland Conference Venue Hire\nCentrally located in the heart of Auckland City, and with 76 FREE onsite parking spaces, we offer the perfect conference venue for your next event.\n...\nFree on-site car parking\nLocated in Parnell, just mi..."
+            },
+            {
+              "title": "Conferences - Mount Richmond Hotel",
+              "url": "https:\/\/mountrichmondhotel.co.nz\/conferences\/",
+              "date": "2026-11-09 00:00:00 +00:00",
+              "snippet": "Conferences - Mount Richmond HotelConferences - Mount Richmond Hotel\n...\n# Conferences\n### AUCKLAND CONFERENCE, MEETING & COURSE VENUE\n...\nOffering a range of rooms and seating layouts for hire with capacity from 10 to 160, our experienced conference team will plan the best setup for the specific re..."
+            },
+            {
+              "title": "Workshop Event Space Venue Auckland | Workshop Room Hire",
+              "url": "https:\/\/maritimeroom.co.nz\/meetings\/workshops\/",
+              "date": "2026-06-24 00:00:00 +00:00",
+              "snippet": "## Workshop Space in Auckland with Waterfront Focus\nLocated on Princes Wharf within the New Zealand Maritime Museum, The Maritime Room is a flexible workshop venue where teams come to learn, create, and collaborate.\n...\nWhether you need one room or a suite of breakouts, our team makes workshop room ..."
+            },
+            {
+              "title": "Venue Hire: Host Your Event in Style at EMA Auckland Central",
+              "url": "https:\/\/ema.co.nz\/services\/facilities\/",
+              "date": "2025-11-16 00:00:00 +00:00",
+              "snippet": "# Facilities and venue hire\n## What our venues offer\nWe have venues, facilities and a studio available for hire in Auckland.\n...\nWe also have full and half-day options available, along with onsite parking for a small fee.\n...\n#### EMA Business Hub - 145 Khyber Pass Road, Grafton, Auckland\n|Room|Dime..."
+            },
+            {
+              "title": "Meeting Rooms in Auckland City Centre | voco™ Auckland City Centre",
+              "url": "https:\/\/auckland.vocohotels.com\/meeting-rooms\/",
+              "date": "2026-10-10 00:00:00 +00:00",
+              "snippet": "Meeting Rooms in Auckland City Centre | voco™ Auckland City Centre\n...\nSet amid the action in Auckland’s epicentre, voco™ Auckland City Centre is ideally located for your next conference, meeting or event.\n...\nvoco™ Auckland City Centre houses five flexible meeting rooms that can also be combined to..."
+            },
+            {
+              "title": "Auckland",
+              "url": "https:\/\/nzvenues.co.nz\/file\/venue\/1239\/1LSAuMgLcC30yThimgNagEhMeAuAfZMe8ukq892K.pdf",
+              "date": "2025-01-25 00:00:00 +00:00",
+              "snippet": "Welcome to our Auckland Conference Centre.\n...\nOur Auckland Conference Centre offers versatile and stylish facilities ideally suited to hosting your next business event.\nWhether a high-profile boardroom meeting, training or learning delivery or a large seminar, we pride ourselves on being able to de..."
+            },
+            {
+              "title": "Meeting Rooms in Auckland | Regus",
+              "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/meeting-rooms",
+              "date": "2026-11-24 00:00:00 +00:00",
+              "snippet": "- Rent meeting rooms and boardrooms in Auckland\n...\nReserve meeting spaces by the hour, half-day, or full-day, perfectly tailored to your schedule.\n...\n- On-site Parking\n...\nPay as you go\n...\n- ### Training rooms\nPrices from NZ$ 29\nPer hour\n...\nYou can rent meeting rooms by the hour, half-day, or fu..."
+            },
+            {
+              "title": "Accessible Conference and Boardroom Facilities in Auckland",
+              "url": "https:\/\/ilsnz.org\/pages\/conference-and-boardroom-facilities-for-hire",
+              "date": "2026-10-16 00:00:00 +00:00",
+              "snippet": "Accessible Conference and Boardroom Facilities in Auckland — Independent Living\n...\n# Conference and Boardroom Facilities for Hire\n...\n## Are you looking for accessible conference facilities in central Auckland, close to Auckland Airport and motorway systems?\nOverlooking One Tree Hill, Independent L..."
+            },
+            {
+              "title": "Auckland Meeting Room for Hire: CDB Business Meeting ...",
+              "url": "https:\/\/maritimeroom.co.nz\/meetings\/",
+              "date": "2026-09-09 00:00:00 +00:00",
+              "snippet": "Host your next meeting, strategy session, or workshop in our exclusive oceanside boardroom in the Auckland CBD, where up to 20 guests can enjoy exceptional service in a stunning and highly productive environment.\n...\n**Typical duration:** Half-day to full-day sessions, with flexible scheduling.\n...\n..."
+            },
+            {
+              "title": "Venue Hire - I-CAR New Zealand",
+              "url": "https:\/\/i-car.co.nz\/about\/venue-hire\/",
+              "date": "2026-10-26 00:00:00 +00:00",
+              "snippet": "Venue Hire | I-CAR New Zealand\n...\n## I-CAR NZ Training Academy is the perfect venue for your next meeting or work seminar; just 10 minutes from Auckland Airport.\nWe have two great function spaces available.\nThe Classroom is an open and spacious room that is perfect for up to 25 people.\n...\nPlenty o..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "4.1816 sec.",
+  "cost": 0.006111,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032103-2171-0612-0000-01fddedccf49",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "4.1682 sec.",
+      "cost": 0.006111,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "Which serviced offices in Auckland suit a 2-3 person team that wants a private lockable office on flexible terms?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 31,
+          "output_tokens": 480,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005511,
+          "datetime": "2026-12-03 21:03:18 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "For a **2–3 person team needing a lockable private office on flexible terms**, these Auckland options stand out:\n\n| Provider | Best-fit locations | Indicative price | Flexible-term details |\n|---|---|---:|---|\n| **Thinkspace** | Grafton, Botany Junction, Parnell, Ponsonby, Morningside | 2-person: **$1,500\/month + GST**; 3-person: **$1,800\/month + GST** | Furnished, lockable offices with 24\/7 access; month-to-month with no long lock-in.[1][2][3] |\n| **The Crate** | Albany–Rosedale, North Shore | 2-person: about **$1,575\/month**; 3-person: about **$2,500\/month** | Secure, fully fitted private suites for teams of 2–12, with flexible terms and shared amenities.[4][5] |\n| **Regus** | CBD, Newmarket, Ponsonby, North Shore and other Auckland locations | North Shore examples: 2-person **$1,387\/month**; 3-person **$2,080\/month** | Serviced private offices for 2–5 people; terms can range from one month to longer commitments, with utilities, cleaning and maintenance included.[6][7] |\n| **Precinct Flex** | Auckland locations; availability varies | Price on enquiry | Lockable, move-in-ready private offices with 24\/7 access, flexible terms and customisable sizes.[8] |\n\n**Best overall value:** Thinkspace, particularly if the team wants a straightforward 2- or 3-person room and genuinely month-to-month terms. Its published pricing is also the clearest.\n\n**Best for the North Shore:** The Crate in Albany–Rosedale offers fitted private suites, parking and shared facilities; Regus at Constellation Drive is another option with published small-office pricing.\n\n**Best for location choice and larger serviced-office infrastructure:** Regus has the broadest Auckland network and supports short-term access, but pricing and availability vary substantially by building.\n\nBefore signing, confirm whether the quoted price includes GST, internet, meeting-room credits, printing, after-hours access, mail handling and a minimum notice period.",
+                  "annotations": [
+                    {
+                      "title": "Private Office Suites Botany - Auckland - Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/botany\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Private Office Coworking Space Auckland | Small & Short Term",
+                      "url": "https:\/\/thinkspace.nz\/private-offices\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Pricing | Coworking & Office Space Auckland - Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/pricing\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "28 Constellation Drive, Auckland, 632 - Office For Lease ...",
+                      "url": "https:\/\/www.office-hub.com\/nz\/properties\/28-constellation-drive-auckland-auckland-a0v1N00000JlzokQAB",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "The Crate – Fully Fitted Office Suites on Auckland’s North Shore",
+                      "url": "https:\/\/thecrate.co.nz\/locations\/auckland-north-shore\/private-office-suites",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Private Offices NZ | Secure & Flexible Office Spaces",
+                      "url": "https:\/\/precinctflex.co.nz\/workspace-solutions\/private-offices",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "61 Constellation Drive, Auckland, North Shore City 630",
+                      "url": "https:\/\/www.office-hub.com\/nz\/properties\/61-constellation-drive-auckland-north-shore-city-a0v1N00000Jlza2QAB",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Office Space for Rent at The Crate",
+                      "url": "https:\/\/www.office-hub.com\/nz\/buildings\/the-crate-auckland-a363m000001SvjTAAS",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Serviced Office Space in Auckland | Offices for Rent",
+                      "url": "https:\/\/www.regus.com\/en-gb\/new-zealand\/auckland",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Private Office Suites Botany - Auckland - Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/botany\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Private Office Suites & Coworking Botany | Thinkspace\n1. Botany\n277 Te Irirangi Drive, Flat Bush, Auckland\n# Thinkspace Botany Private Office Suites in Botany Junction\nPremium private office suites & coworking in East Auckland\n...\n## About Botany\nThinkspace Botany is at 277 Te Irirangi Drive in Bota..."
+            },
+            {
+              "title": "Private Office Coworking Space Auckland | Small & Short Term",
+              "url": "https:\/\/thinkspace.nz\/private-offices\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Private & Serviced Offices Auckland | Thinkspace\n1. Private offices\n# Your own private office in Auckland Private office space inside a shared coworking space\nLockable, furnished offices for teams of 1 to 30, from $900 per month\nplus GST.\nSmall and flexible office space on short-term,\nmonth-to-month..."
+            },
+            {
+              "title": "Pricing | Coworking & Office Space Auckland - Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/pricing\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Pricing | Coworking & Office Space Auckland | Thinkspace\n...\nDedicated desks, private offices and meeting rooms across Auckland.\nAll prices exclude GST and are month-to-month with\nno long lock-in.\n...\n## Private offices\nLockable, furnished private offices for teams of 1 to 30, available at\nGrafton, ..."
+            },
+            {
+              "title": "28 Constellation Drive, Auckland, 632 - Office For Lease ...",
+              "url": "https:\/\/www.office-hub.com\/nz\/properties\/28-constellation-drive-auckland-auckland-a0v1N00000JlzokQAB",
+              "date": "2026-11-07 00:00:00 +00:00",
+              "snippet": "28 Constellation Drive, Auckland, 632 - Office For Lease | Office Hub\n...\n# The Crate\n...\n## 28 Constellation Drive Auckland 632, New Zealand\n...\nThe Crate at 28 Constellation Drive in Auckland is the perfect place to find a workspace for any business.\nOffering five private listings with flexible pl..."
+            },
+            {
+              "title": "The Crate – Fully Fitted Office Suites on Auckland’s North Shore",
+              "url": "https:\/\/thecrate.co.nz\/locations\/auckland-north-shore\/private-office-suites",
+              "date": "2026-11-30 00:00:00 +00:00",
+              "snippet": "The Crate – Fully Fitted Office Suites on Auckland’s North Shore\n...\n# Private office suites on Auckland's North Shore for growing teams\n...\nAt The Crate Albany–Rosedale, our fully fitted private office suites give you a secure space without the hassle of starting from scratch.\n...\n## Move into a fu..."
+            },
+            {
+              "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "A brand new premium location in Botany Junction offering private office suites with flexible configurations for 1-4 people.\n...\nPrivate offices are $900, $1,500, $1,800 and $2,400\/month\n+ GST for 1, 2, 3 and 4 people.\n...\nThinkspace Onehunga offers a versatile meeting room accommodating 2-10 people...."
+            },
+            {
+              "title": "Private Offices NZ | Secure & Flexible Office Spaces",
+              "url": "https:\/\/precinctflex.co.nz\/workspace-solutions\/private-offices",
+              "date": "2026-10-08 00:00:00 +00:00",
+              "snippet": "Private Offices NZ | Secure & Flexible Office Spaces\n...\nWhatever the size of your team, Precinct Flex’s private offices in Auckland and Wellington are move-in ready.\n...\n- 24\/7 Access\n- Lockable Private Office\n...\nWith our flexible terms, customisable office sizes, and multiple locations, you don’t..."
+            },
+            {
+              "title": "61 Constellation Drive, Auckland, North Shore City 630",
+              "url": "https:\/\/www.office-hub.com\/nz\/properties\/61-constellation-drive-auckland-north-shore-city-a0v1N00000Jlza2QAB",
+              "date": "2026-11-07 00:00:00 +00:00",
+              "snippet": "61 Constellation Drive, Auckland, North Shore City 630 - Office For Lease | Office Hub\n...\n# Candida Building 4\n## Regus\n## 61 Constellation Drive Auckland North Shore City 630, New Zealand\n...\nRegus New Zealand Management Limited at 61 Constellation Drive, Auckland provides a wide range of office o..."
+            },
+            {
+              "title": "Office Space for Rent at The Crate",
+              "url": "https:\/\/www.office-hub.com\/nz\/buildings\/the-crate-auckland-a363m000001SvjTAAS",
+              "date": "2026-11-07 00:00:00 +00:00",
+              "snippet": "# Offices For Lease in The Crate\n## The Crate\n## 28 Constellation Drive, Auckland, 632, New Zealand\n...\nThe Crate has 2 private offices and 1 coworking space available to rent in 28 Constellation Drive, Auckland, 632, New Zealand as at 7 November 2026.\nThey have offices ranging in size from 1 to 4 p..."
+            },
+            {
+              "title": "Serviced Office Space in Auckland | Offices for Rent",
+              "url": "https:\/\/www.regus.com\/en-gb\/new-zealand\/auckland",
+              "date": "2026-11-27 00:00:00 +00:00",
+              "snippet": "# Office space for rent in Auckland\n11Locations\n- Private office space in Auckland\nFind the perfect office space in Auckland, New Zealand.\nWith locations in the bustling CBD, Newmarket, Ponsonby, and more, Regus offers flexible office rentals tailored to your needs.\nWhether you require a serviced of..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

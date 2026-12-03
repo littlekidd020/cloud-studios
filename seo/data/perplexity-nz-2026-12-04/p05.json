@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "2.4404 sec.",
+  "cost": 0.00582,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032104-2171-0612-0000-9500f93cb41f",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "2.4342 sec.",
+      "cost": 0.00582,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "How much does it cost to hire a small meeting room by the hour near Newmarket, Auckland?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 27,
+          "output_tokens": 193,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.00522,
+          "datetime": "2026-12-03 21:04:12 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "A small meeting room near Newmarket generally costs **about NZ$39–$60 per hour**, before GST:\n\n- **Spaces\/Regus, 110 Carlton Gore Road:** from **$39\/hour** for a meeting room near Newmarket.[4]\n- **SpacetoCo, Epsom\/Newmarket area:** from **$25\/hour**.[5]\n- **Westfield Newmarket The Lounge:** **$60\/hour + GST**, with a **two-hour minimum**—about **$138 including GST for the minimum booking**.[1]\n- **Thinkspace:** small rooms start at **$40\/hour + GST**, though the listed locations are nearby rather than directly in Newmarket.[6]\n\nFor a private room for 2–6 people, budget approximately **$50–$70 per hour including GST**, and check whether there is a minimum booking, cleaning fee, or equipment surcharge.",
+                  "annotations": [
+                    {
+                      "title": "Westfield Newmarket Service | The Lounge",
+                      "url": "https:\/\/www.westfield.co.nz\/newmarket\/service\/72mtZCQgzqdCGxndTUcSjC\/the-lounge",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Meeting rooms for rent in Auckland - 50+ rooms from 84 NZD\/day",
+                      "url": "https:\/\/book.workin.space\/en\/new-zealand\/auckland\/meeting-room",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Meeting room rental in Auckland",
+                      "url": "https:\/\/www.spacesworks.com\/en\/nz\/auckland\/meeting-rooms",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Meeting Rooms in Auckland | Regus",
+                      "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/meeting-rooms",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Book Affordable meeting room for hire in Newmarket",
+                      "url": "https:\/\/www.spacetoco.com\/space\/epsom-auckland-affordable-community-venue-hire-in-newmarket-with-free-parking-and-wifi",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Meeting rooms in Auckland coworking spaces - Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/meeting\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Conference & Meeting Rooms | Best Western Newmarket",
+                      "url": "https:\/\/www.bestwesternnewmarket.co.nz\/conference\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Rent Event Spaces in Auckland NZ | Unique Venues for Hire",
+                      "url": "https:\/\/giggster.com\/find\/auckland--nz\/event",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Meeting Rooms in Auckland",
+                      "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/auckland\/meeting-rooms",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Westfield Newmarket Service | The Lounge",
+              "url": "https:\/\/www.westfield.co.nz\/newmarket\/service\/72mtZCQgzqdCGxndTUcSjC\/the-lounge",
+              "date": "2025-04-18 00:00:00 +00:00",
+              "snippet": "# The Lounge\n## Luxury defined, introducing The Lounge.\nLocated in the heart of Westfield Newmarket, near Archie Brothers.\nThe Lounge is a boutique meeting space with features such as a comfortable lounge area, smart TV and a kitchenette giving you the flexibility to host a range of events such as p..."
+            },
+            {
+              "title": "Meeting rooms for rent in Auckland - 50+ rooms from 84 NZD\/day",
+              "url": "https:\/\/book.workin.space\/en\/new-zealand\/auckland\/meeting-room",
+              "date": "2026-11-30 00:00:00 +00:00",
+              "snippet": "**Meeting room in Auckland: prices by duration (NZD, excluding tax)**\n|Duration|Offers|Spaces|Minimum|Median|Average|Maximum|\n|--|--|--|--|--|--|--|\n|Per day|53|11|$87|$339|$439|$2,322|\n|Per half day|53|11|$50|$193|$258|$1,324|\n|Per hour|53|11|$16|$61|$79|$416|\n...\n|Capacity|Rooms|Hour (median)|Half..."
+            },
+            {
+              "title": "Meeting room rental in Auckland",
+              "url": "https:\/\/www.spacesworks.com\/en\/nz\/auckland\/meeting-rooms",
+              "date": "2026-11-19 00:00:00 +00:00",
+              "snippet": "# Meeting room rental in Auckland\nPrices from\nNZ$ 29Per hour\n11Locations\n...\nFrom intimate boardrooms to spacious conference venues, Spaces offers a range of options across the city's vibrant commercial hubs like the CBD, Newmarket, and Ponsonby.\n...\n## Ponsonby\n## Newmarket\n...\n## Meeting rooms\nPri..."
+            },
+            {
+              "title": "Meeting Rooms in Auckland | Regus",
+              "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/meeting-rooms",
+              "date": "2026-11-24 00:00:00 +00:00",
+              "snippet": "- Rent meeting rooms and boardrooms in Auckland\nPrices from\nNZ$ 29\nPer hour\n...\nWhether you require a small meeting room for an interview or a large conference room for a seminar, Regus offers flexible options across Auckland's key commercial districts, ensuring convenience and professionalism.\n...\n..."
+            },
+            {
+              "title": "Book Affordable meeting room for hire in Newmarket",
+              "url": "https:\/\/www.spacetoco.com\/space\/epsom-auckland-affordable-community-venue-hire-in-newmarket-with-free-parking-and-wifi",
+              "date": "2026-11-14 00:00:00 +00:00",
+              "snippet": "Book Affordable meeting room for hire in Newmarket | SpacetoCo\n## Auckland Table Tennis Association\nFrom $25.00\/hr\n- Spaces>\n...\n- Auckland Table Tennis Association>\n# Affordable meeting room for hire in Newmarket\n99A Gillies Avenue, Epsom, Auckland\n...\n## Extra items and charges\n### Optional items\n..."
+            },
+            {
+              "title": "Meeting rooms in Auckland coworking spaces - Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/meeting\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Meeting Room Hire Auckland from $40\/hour | Thinkspace\n...\n# Meeting rooms in Auckland coworking spaces\nHire a meeting room or boardroom by the hour or the day, in a\nworking coworking space rather than an empty serviced office.\nSmall\nmeeting room hire starts at $40 an hour and runs up to boardrooms\nf..."
+            },
+            {
+              "title": "Conference & Meeting Rooms | Best Western Newmarket",
+              "url": "https:\/\/www.bestwesternnewmarket.co.nz\/conference\/",
+              "date": "2026-10-21 00:00:00 +00:00",
+              "snippet": "Conference & Meeting Rooms | Best Western Newmarket\n# BEST WESTERN NEWMARKET INN & SUITES\nMulti-Function Conference Hall \/ Modern Business\nThe conference hall, renovated at the end of 2024, is located in one of Auckland's most prestigious areas with convenient transport links.\n...\n## Conference Book..."
+            },
+            {
+              "title": "Rent Event Spaces in Auckland NZ | Unique Venues for Hire",
+              "url": "https:\/\/giggster.com\/find\/auckland--nz\/event",
+              "date": "2026-11-29 00:00:00 +00:00",
+              "snippet": "Users on platform\n...\nLocations in Auckland, NZ\n- $286 NZD \/hr\nAverage cost\n## Top Event spaces in Auckland, NZ\nAny capacity 1 - 5 people 6 - 15 people 16 - 30 people 31 - 45 people 46 - 60 people 60+ people\n...\n30 guests\n...\n- SuperHost\nPremium Shoot Location, Event and Meeting Space\nNew\n5.0 (3)\n60..."
+            },
+            {
+              "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Can I book a meeting room without a membership?\n+\nYes.\nMeeting rooms need no membership, and they can be booked by the hour or the day.\n...\nThinkspace Morningside offers a 12-person Mini Boardroom ($60\/hour or $420\/day + GST) and a 6-person meeting room in Auckland's inner-west, with AV-ready screen..."
+            },
+            {
+              "title": "Meeting Rooms in Auckland",
+              "url": "https:\/\/www.regus.com\/en\/nz\/auckland\/auckland\/meeting-rooms",
+              "date": "2026-09-08 00:00:00 +00:00",
+              "snippet": "# Meeting rooms in Auckland\n11Locations\nPrices from\nNZ$ 29\nPer hour\n...\nWhether you require a small meeting room for an interview or a large conference room for a seminar, Regus offers flexible options across Auckland's key commercial districts, ensuring convenience and professionalism.\n...\n## Newma..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

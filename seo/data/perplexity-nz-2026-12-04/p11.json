@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "2.0459 sec.",
+  "cost": 0.005692,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032105-2171-0612-0000-cad2a6eda5db",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "1.9435 sec.",
+      "cost": 0.005692,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "How much does Cloud Studios in Epsom charge for a dedicated desk and for meeting room hire?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 27,
+          "output_tokens": 65,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005092,
+          "datetime": "2026-12-03 21:05:24 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "Cloud Studios in Epsom does not appear to publish prices online for either a **dedicated desk** or **meeting-room hire**. Its available listing confirms that it offers serviced workspaces and meeting-room access, but gives no rates.[1]\n\nYou’ll need to contact Cloud Studios directly for current NZD pricing.",
+                  "annotations": [
+                    {
+                      "title": "Cloud Studios | real estate",
+                      "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking spaces in Epsom",
+                      "url": "https:\/\/workin.space\/en\/united-kingdom\/epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking spaces in Kingston upon Thames",
+                      "url": "https:\/\/workin.space\/en\/united-kingdom\/kingston-upon-thames",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Linda Scott Service Charged At Description Unit 2025\/26 ...",
+                      "url": "https:\/\/democracy.epsom-ewell.gov.uk\/documents\/s39266\/FEES%20AND%20CHARGES%20202627%20Appendix%201.pdf",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Service: Playhouse",
+                      "url": "https:\/\/democracy.epsom-ewell.gov.uk\/documents\/s30097\/Fees%20and%20Charges%20202425%20Appendix%201.pdf",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Office Space for Rent in Epsom",
+                      "url": "https:\/\/www.squarefoot.com\/office-space\/united-kingdom\/epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "36 Best Content Houses for Hire in Epsom, England",
+                      "url": "https:\/\/www.peerspace.com\/uk\/venues\/gb\/epsom--england\/content-house",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Booking Form - 23LR Workspace & Studios",
+                      "url": "https:\/\/www.23lr.co.uk\/shared-workspace\/index",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "How Much Does Coworking Space Cost? Your Essential UK Price ...",
+                      "url": "https:\/\/wezoo.com\/insights\/how-much-does-coworking-space-cost",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "[PDF] Service: Venues",
+                      "url": "https:\/\/democracy.epsom-ewell.gov.uk\/documents\/s5345\/Supplementary%20Fees%20Charges%20Annexe%201.pdf",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Cloud Studios | real estate",
+              "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+              "date": "2026-11-24 00:00:00 +00:00",
+              "snippet": "**Cloud Studios**\n...\n### About\ncloud studios is an independently owned serviced office and managed workspace located in epsom, auckland.\n...\nour offices are designed for teams of 2–4 people, offering ready-to-move-in\nworkspaces with flexible, open-term arrangements and no long-term lease commitment..."
+            },
+            {
+              "title": "Coworking spaces in Epsom",
+              "url": "https:\/\/workin.space\/en\/united-kingdom\/epsom",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "### Your Office People Epsom\nEpsom Reigate Road\nCoworking desk\nfrom £750 \/month \/person\n### Spaces London, Sutton Point\nView →\nSutton (6 km)\nPrivate office\nfrom £438 \/month\nCoworking desk\nfrom £189 \/month \/person\nMeeting room\nfrom £202 \/day\n...\nMeeting room\nfrom £197 \/day\n...\nHow much does one desk ..."
+            },
+            {
+              "title": "Coworking spaces in Kingston upon Thames",
+              "url": "https:\/\/workin.space\/en\/united-kingdom\/kingston-upon-thames",
+              "date": "2026-12-03 00:00:00 +00:00",
+              "snippet": "from £255 \/month \/person\nCoworking desk\n...\n### Mainyard Studios - Wimbledon\nView →\nMitcham Wimbledon (7.8 km)\nPrivate office\nfrom £680 \/month\nCoworking desk\nfrom £200 \/month \/person\nMeeting room\nfrom £160 \/day\n...\n### Spaces Epsom, Ashley Avenue\nView →\nEpsom Epsom Town Centre (9.3 km)\nPrivate offic..."
+            },
+            {
+              "title": "Linda Scott Service Charged At Description Unit 2025\/26 ...",
+              "url": "https:\/\/democracy.epsom-ewell.gov.uk\/documents\/s39266\/FEES%20AND%20CHARGES%20202627%20Appendix%201.pdf",
+              "date": "2026-02-08 00:00:00 +00:00",
+              "snippet": "Auditorium - 23:00 to 10:00 per hour\n422.00\n450.00\n6.6%\nHire Community Rate\nAuditorium  - 10:00 to 23:00\nper hour\n99.00\n105.00\n6.1%\nAuditorium - 23:00 to 10:00 per hour\n...\nHire Standard Rate\n...\nPer performance\/rehearsal\n...\nPer performance\/rehearsal\n...\n6.0%\nFollow Spot Operator\nPer hour\n27.50\n27...."
+            },
+            {
+              "title": "Service: Playhouse",
+              "url": "https:\/\/democracy.epsom-ewell.gov.uk\/documents\/s30097\/Fees%20and%20Charges%20202425%20Appendix%201.pdf",
+              "date": "2026-10-31 00:00:00 +00:00",
+              "snippet": "**Hire Commercial Rate**\nAuditorium - 10:00 to 23:00 per hour 187.50 198.75 6.0%\nAuditorium - 23:00 to 10:00 per hour 375.00 397.50 6.0%\n...\nMyers Studio - Monday to Sunday 10:00 to 23:00 per hour 34.00 36.25 6.6%\n...\nTechnical Equipment Package Per performance\/rehearsal 41.50 44.00 6.0%\nTechnical M..."
+            },
+            {
+              "title": "Office Space for Rent in Epsom",
+              "url": "https:\/\/www.squarefoot.com\/office-space\/united-kingdom\/epsom",
+              "date": "2026-12-03 00:00:00 +00:00",
+              "snippet": "Office Space Epsom: 3 Rentals from £200\/desk\n# Office Space for Rent in Epsom\nOffice space in Epsom starts at £200 per desk per month among the 3 of 3 flexible offices, coworking desks and turnkey suites here that publish a price.\n...\n**£200** from, per desk \/ month\n...\n## Spaces across the price ra..."
+            },
+            {
+              "title": "36 Best Content Houses for Hire in Epsom, England",
+              "url": "https:\/\/www.peerspace.com\/uk\/venues\/gb\/epsom--england\/content-house",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "We also have spaces for meetings and events.\n...\n## Hire by the hour\nOnly pay for what you need.\nPay by the hour for your TikTok house location without worrying about hidden fees or overtime.\n...\nExplore all of our content houses in Epsom.\n...\n£60\n\/hr\n2 hr min\n...\n£30\n...\nWhether you're planning a p..."
+            },
+            {
+              "title": "Booking Form - 23LR Workspace & Studios",
+              "url": "https:\/\/www.23lr.co.uk\/shared-workspace\/index",
+              "date": "2026-11-10 00:00:00 +00:00",
+              "snippet": "# Booking Form\n- Dedicated Desk | Always 1 day a week - £100\n- Dedicated Desk | Always 2 days a week - £150\n- Dedicated Desk | Always 3 days a week - £200\n- Dedicated Desk | Always 4 days a week - £250\n- Dedicated Desk | Always 5 days a week - £275\n- 23LR Studios - £475 p\/m\n- Meeting Room 1-12 peopl..."
+            },
+            {
+              "title": "How Much Does Coworking Space Cost? Your Essential UK Price ...",
+              "url": "https:\/\/wezoo.com\/insights\/how-much-does-coworking-space-cost",
+              "date": "2026-11-29 00:00:00 +00:00",
+              "snippet": "How Much Does Coworking Space Cost?\n...\n# How Much Does Coworking Space Cost? Your Essential UK Price Guide (2026)\nIn the UK, a hot desk runs from about £10 to £131 a day, and the typical desk sits at £36 a day including VAT.\n...\n## How much does coworking space cost in the UK?\nA single hot desk for..."
+            },
+            {
+              "title": "[PDF] Service: Venues",
+              "url": "https:\/\/democracy.epsom-ewell.gov.uk\/documents\/s5345\/Supplementary%20Fees%20Charges%20Annexe%201.pdf",
+              "date": "2026-03-13 00:00:00 +00:00",
+              "snippet": "Service Manager: Andrew Lunt\nService\nCharged At\nDescription\nUnit\n2016\/17\n2017\/18\n% Change\nPlayhouse\nHire Community Rate\nAuditorium  - Monday to Saturday 10:00 to 23:00\nper hour\n£70.00\n£72.00\n2.86%\n...\nMyers Studio - Monday to Sunday 10:00 to 18:00 per hour\n£26.50\n£27.50\n...\nHire Standard Rate\nMyers ..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "3.9020 sec.",
+  "cost": 0.006131,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032104-2171-0612-0000-8e7bc2efc71f",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.8477 sec.",
+      "cost": 0.006131,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "What are the best coworking spaces in Auckland for focused, quiet work rather than a busy social vibe?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 28,
+          "output_tokens": 503,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005531,
+          "datetime": "2026-12-03 21:04:42 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "For **quiet, focused work in Auckland**, the strongest options are **Textile Lofts, Thinkspace, Flex at Mosaic, and The Workshop**. Choose a private office or dedicated desk if uninterrupted concentration matters more than coworking community.\n\n- **Textile Lofts — best boutique option:** A smaller, design-led space in a heritage building, described as quieter and less high-traffic than larger coworking hubs. It has meeting rooms and phone pods, while keeping community activity relatively balanced.[5][8]\n- **Thinkspace Downtown — best central option:** Located near Britomart, with acoustic panels, designated quiet zones, natural light, and meeting rooms that keep calls away from the main workspace. It is not silent—the space has ambient music—but it is designed to feel lively without being loud.[1][2]\n- **Flex at Mosaic — best for deep-work flexibility:** Offers quiet pockets for administration and deep work alongside collaborative areas, plus private offices for maximum privacy. A good fit if you want a polished environment without committing to a conventional office.[4]\n- **The Workshop Avondale — best suburban option:** Its positioning combines productivity with a relaxed, less corporate atmosphere; Avondale may also be preferable if avoiding CBD foot traffic is important.[6][8]\n- **WOTSO Te Tōangaroa — best for long hours:** Offers private offices, meeting rooms, and 24\/7 access. It is professional and focused, although the surrounding environment has a more social, lively feel than Textile Lofts or a private-office setup.[3]\n- **The Crate — best for phone calls:** It has private meeting rooms and one- to two-person booths suited to focused individual work and calls.[7]\n\n**Best overall shortlist:**\n\n1. **Textile Lofts** if you want a calm, boutique atmosphere.\n2. **Thinkspace Downtown** if you need a central location and quiet zones.\n3. **Flex at Mosaic** if you want the option of quiet open desks or a private office.\n4. **The Workshop Avondale** if you prefer a relaxed suburban base.\n\nFor the quietest experience, ask about a **dedicated desk, private office, or desk away from kitchens, lounges, and event areas**. Spaces such as **The Coh** are less suitable for this preference because community dinners and events are a central part of the offering.[5]",
+                  "annotations": [
+                    {
+                      "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Thinkspace Downtown Coworking Space in Auckland CBD",
+                      "url": "https:\/\/thinkspace.nz\/downtown\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Space Te Tōangaroa | Convenient 24\/7 Access - WOTSO",
+                      "url": "https:\/\/wotso.com\/locations\/north-island\/auckland\/te-toangaroa\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Flex at Mosaic: Midtown Auckland's Premium Workplace",
+                      "url": "https:\/\/flexatmosaic.com\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Spaces in Auckland (2026): Day Pass Prices",
+                      "url": "https:\/\/getnomadr.com\/cities\/auckland\/coworking_work_friendly_spaces",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Auckland Coworking and Office Spaces | The Workshop",
+                      "url": "https:\/\/www.theworkshopauckland.co.nz\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "10 Best coworking spaces in Auckland, New Zealand - Surf Office",
+                      "url": "https:\/\/www.surfoffice.com\/coworking\/auckland",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "A guide to the best coworking spaces in Auckland, New Zealand",
+                      "url": "https:\/\/www.wisemove.co.nz\/post\/a-guide-to-the-best-coworking-spaces-in-auckland-new-zealand",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "any place to take a meeting 3x\/week at 7am?",
+                      "url": "https:\/\/www.reddit.com\/r\/auckland\/comments\/1s80et8\/any_place_to_take_a_meeting_3xweek_at_7am\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "The 15 best coworking spaces in New Zealand",
+                      "url": "https:\/\/employmenthero.com\/nz\/blog\/best-coworking-spaces-new-zealand\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Coworking & Shared Office Space Auckland | Thinkspace\n...\nPremium coworking spaces across Auckland - CBD, Grafton, Parnell, Ponsonby,\nMount Eden, Onehunga, Botany, and Morningside\n...\nThinkspace Parnell has three professional meeting rooms: a 12-person boardroom and two intimate 4-person rooms, cate..."
+            },
+            {
+              "title": "Thinkspace Downtown Coworking Space in Auckland CBD",
+              "url": "https:\/\/thinkspace.nz\/downtown\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Coworking Space Auckland CBD | Thinkspace Downtown\n1. Downtown\n...\n# Thinkspace Downtown Coworking Space in Auckland CBD\n...\n## About Downtown\nThinkspace Downtown is a coworking space at 136 Customs Street West in the Auckland CBD, two minutes from Britomart and close to Commercial Bay and the water..."
+            },
+            {
+              "title": "Coworking Space Te Tōangaroa | Convenient 24\/7 Access - WOTSO",
+              "url": "https:\/\/wotso.com\/locations\/north-island\/auckland\/te-toangaroa\/",
+              "date": "2026-11-20 00:00:00 +00:00",
+              "snippet": "Welcome to WOTSO Coworking Café\n## Coworking Space te tōangaroa\nWOTSO Te Tōangaroa is a coworking space Te Tōangaroa businesses and individuals use for flexible desks, private offices and meeting rooms at 8 Mahuhu Crescent Auckland, right in the heart of Auckland.\n...\n## What Our Members Say\nThe spa..."
+            },
+            {
+              "title": "Flex at Mosaic: Midtown Auckland's Premium Workplace",
+              "url": "https:\/\/flexatmosaic.com\/",
+              "date": "2026-11-10 00:00:00 +00:00",
+              "snippet": "Midtown Auckland's Premium Workplace | Flex at Mosaic\n...\n## Private Offices\n## Unlock a more considered way of working with Mosaic’s private offices in Midtown Auckland. Designed for professionals and growing teams, our flexible office spaces combine privacy with the benefits of a fully serviced wo..."
+            },
+            {
+              "title": "Coworking Spaces in Auckland (2026): Day Pass Prices",
+              "url": "https:\/\/getnomadr.com\/cities\/auckland\/coworking_work_friendly_spaces",
+              "date": "2026-12-03 00:00:00 +00:00",
+              "snippet": "- **What are the best coworking spaces in Auckland?**\nCoworking spaces listed for Auckland include BizDojo (Britomart), GridAKL and Textile Lofts (as of November 2026).\n...\n- The Coh markets itself on community (weekly shared dinners, cinema room) rather than serious desk-based productivity — if you..."
+            },
+            {
+              "title": "Auckland Coworking and Office Spaces | The Workshop",
+              "url": "https:\/\/www.theworkshopauckland.co.nz\/",
+              "date": "2026-11-15 00:00:00 +00:00",
+              "snippet": "Auckland Coworking and Office Spaces | The Workshop\nPonsonby & Avondale, Auckland\n# Connected shared spaces in Auckland\nHot desks, dedicated desks and private offices.\nBuilt for productivity, grounded in real connection.\n...\nRated #1 coworking space in Auckland\n...\n### The Workshop Avondale\n...\n### ..."
+            },
+            {
+              "title": "10 Best coworking spaces in Auckland, New Zealand - Surf Office",
+              "url": "https:\/\/www.surfoffice.com\/coworking\/auckland",
+              "date": "2026-11-06 00:00:00 +00:00",
+              "snippet": "10 Best coworking spaces in Auckland, New Zealand | Surf Office\n# THE 10 BEST COWORKING SPACES IN AUCKLAND\n...\n### ‍ The Workshop Ponsonby\n***Rating 10\/10***  *|* *37D Crummer Road, Grey Lynn, Auckland 1021, New Zealand*  *|* *Website*\n‍**+** Comfortable and spacious, The Workshop Ponsonby is a well..."
+            },
+            {
+              "title": "A guide to the best coworking spaces in Auckland, New Zealand",
+              "url": "https:\/\/www.wisemove.co.nz\/post\/a-guide-to-the-best-coworking-spaces-in-auckland-new-zealand",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "# A guide to the best coworking spaces in Auckland, New Zealand\n...\nHere are the best coworking spaces in Auckland worth checking out.\n...\n## The Workshop\nThe Workshop is a great option if you want a coworking space that feels friendly, practical, and a little less corporate.\n...\nIt’s the kind of se..."
+            },
+            {
+              "title": "any place to take a meeting 3x\/week at 7am?",
+              "url": "https:\/\/www.reddit.com\/r\/auckland\/comments\/1s80et8\/any_place_to_take_a_meeting_3xweek_at_7am\/",
+              "date": "2026-08-15 00:00:00 +00:00",
+              "snippet": "Sinclair House is a co-working facility located on the edge of the CBD and offers 24\/7 access.\nAlternatively, you might want to consider Regus, which has various locations, as well as The Workshop, Textile Lofts, or Grid.\n...\nI highly suggest checking out this location as well.\nIt has plenty of smal..."
+            },
+            {
+              "title": "The 15 best coworking spaces in New Zealand",
+              "url": "https:\/\/employmenthero.com\/nz\/blog\/best-coworking-spaces-new-zealand\/",
+              "date": "2026-11-09 00:00:00 +00:00",
+              "snippet": "The 15 best coworking spaces in New Zealand\n...\n## Best coworking spaces in Auckland\n### 1. The Workshop\n*Image credit: The Workshop*\nThe Workshop in Auckland is a light and bright coworking space open during the weekdays, with ultra speedy wi-fi, optional lunches and morning tea and Friday afternoo..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "3.6644 sec.",
+  "cost": 0.005963,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032104-2171-0612-0000-b4838aa80e9a",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "3.6578 sec.",
+      "cost": 0.005963,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "I'm an accountant working from home in Auckland. Is there somewhere near Epsom where I can get a business address and also rent a room to meet clients?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 40,
+          "output_tokens": 323,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005363,
+          "datetime": "2026-12-03 21:04:36 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "Yes. The closest apparent match is **Cloud Studios at Level 2, 109 Great South Road, Epsom**. It offers serviced office suites, meeting-room access, internet, and flexible terms, making it worth asking whether they provide a **registered\/business mailing address or virtual-office service** as well as bookable client rooms.[1]\n\nOther nearby options:\n\n- **Epsom Community Centre, 202 Gillies Avenue:** offers several meeting rooms with tables, chairs and audiovisual equipment. This appears suitable for occasional client meetings, but it does **not** advertise a business-address service, so you would need to arrange that separately.[5]\n- **Existing fitted offices on Manukau Road:** commercial listings at **123 Manukau Road** include private offices and meeting rooms, but these appear to be conventional larger leases rather than a small-business virtual-office package.[8]\n- **17 Great South Road:** offers office space with three offices\/meeting rooms and parking, though again it appears to be a full tenancy rather than casual room hire.[10]\n\nWhen contacting Cloud Studios, ask specifically:\n\n- Can you use the address as your public business address?\n- Is mail accepted and forwarded or held for collection?\n- Are meeting rooms bookable by the hour?\n- Is reception or client greeting included?\n- What are the hourly room rates, membership fees and GST treatment?\n- Is parking available for clients?\n\nFor an accountant working from home, Cloud Studios looks like the most practical first enquiry because it potentially combines the address and meeting-room requirements in one location.[1]",
+                  "annotations": [
+                    {
+                      "title": "Cloud Studios | real estate",
+                      "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "2-8 Manukau Road, Epsom - Offices for Lease | Barfoot ...",
+                      "url": "https:\/\/www.barfoot.co.nz\/property\/commercial\/auckland-city\/epsom\/office\/4103033",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "For lease 17 Great South Road, Epsom - realestate.co.nz",
+                      "url": "https:\/\/www.realestate.co.nz\/43174289\/commercial\/lease\/17-great-south-road-epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Mt Eden 1 bed Unit Home Office Water Included !",
+                      "url": "https:\/\/www.oneroof.co.nz\/property\/auckland\/mount-eden\/717a-mount-eden-road\/nrH7u",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Affordable Venue Hire in Epsom Auckland | Meetings & ...",
+                      "url": "https:\/\/www.epsom-community-centre.org.nz\/venue-hire",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "2 Onslow Avenue, Epsom, Auckland - Bayleys",
+                      "url": "https:\/\/www.bayleys.co.nz\/listings\/commercial\/auckland\/auckland\/2-onslow-avenue-epsom-1697871",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Epsom Community Centre - Venue Hire in Central Auckland",
+                      "url": "https:\/\/ourauckland.aucklandcouncil.govt.nz\/pages\/community-venues\/epsom-community-centre\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "For lease 123 Manukau Road, Epsom - realestate.co.nz",
+                      "url": "https:\/\/www.realestate.co.nz\/43024355\/commercial\/lease\/123-manukau-road-epsom",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Epsom - Offices for Lease | Barfoot & Thompson - 4084335",
+                      "url": "https:\/\/www.barfoot.co.nz\/property\/commercial\/auckland-city\/epsom\/office\/4084335",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Modern and Efficient Newmarket Office",
+                      "url": "https:\/\/www.oneroof.co.nz\/property\/auckland\/epsom\/17-great-south-road\/oKLSj",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Cloud Studios | real estate",
+              "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+              "date": "2026-11-24 00:00:00 +00:00",
+              "snippet": "**Cloud Studios**\n...\n### About\ncloud studios is an independently owned serviced office and managed workspace located in epsom, auckland.\nwe provide fully furnished private office suites for small teams and professionals, with a focus on a quiet, practical daytime working environment.\nour offices ar..."
+            },
+            {
+              "title": "2-8 Manukau Road, Epsom - Offices for Lease | Barfoot ...",
+              "url": "https:\/\/www.barfoot.co.nz\/property\/commercial\/auckland-city\/epsom\/office\/4103033",
+              "date": "2026-09-28 00:00:00 +00:00",
+              "snippet": "2-8 Manukau Road, Epsom - Offices for Lease | Barfoot & Thompson - 4103033\n# EXCELLENT EPSOM OFFICE WITH 12 PARKS\n...\nThis 511m² office tenancy in the heart of Epsom is available now.\nCurrently occupied by an accounting firm, the space features several glass-partitioned offices and meeting rooms.\nTh..."
+            },
+            {
+              "title": "For lease 17 Great South Road, Epsom - realestate.co.nz",
+              "url": "https:\/\/www.realestate.co.nz\/43174289\/commercial\/lease\/17-great-south-road-epsom",
+              "date": "2026-11-29 00:00:00 +00:00",
+              "snippet": "For lease 17 Great South Road, Epsom - realestate.co.nz\n...\n- Epsom\n- 17 Great South Road, Epsom\n...\n# Functional open-plan office in a great location\n## 17 Great South Road, Epsom\nOffice Premises\n...\n### Property description\nAvailable now is a tidy 73.50sqm office together with two onsite car parks..."
+            },
+            {
+              "title": "Mt Eden 1 bed Unit Home Office Water Included !",
+              "url": "https:\/\/www.oneroof.co.nz\/property\/auckland\/mount-eden\/717a-mount-eden-road\/nrH7u",
+              "date": "2026-12-01 00:00:00 +00:00",
+              "snippet": "717A Mount Eden Road | Mount Eden | Auckland City | Houses for Rent - OneRoof\n- 717A Mount Eden Road\n...\n# 717A Mount Eden Road, Mount Eden, Auckland City\n$520, per week\n...\nMt Eden 1 bed Unit Home Office Water Included !\nMt⁠ Eden​ 1 bedroom⁠ Home​ Office⁠ Water⁠ Included​ !\nPrime⁠ Mt⁠ Eden⁠ Road⁠ L..."
+            },
+            {
+              "title": "Affordable Venue Hire in Epsom Auckland | Meetings & ...",
+              "url": "https:\/\/www.epsom-community-centre.org.nz\/venue-hire",
+              "date": "2026-10-28 00:00:00 +00:00",
+              "snippet": "Affordable Venue Hire in Epsom Auckland | Meetings & Events — Epsom Community Centre\n# Epsom community centre venue hire\n## book a space\nEpsom Community Centre has a range of affordable, versatile rooms available for hire.\nWhether you’re planning a workshop, celebration, or gathering, our welcoming ..."
+            },
+            {
+              "title": "2 Onslow Avenue, Epsom, Auckland - Bayleys",
+              "url": "https:\/\/www.bayleys.co.nz\/listings\/commercial\/auckland\/auckland\/2-onslow-avenue-epsom-1697871",
+              "date": "2026-10-11 00:00:00 +00:00",
+              "snippet": "Commercial For Lease by Negotiation: 2 Onslow Avenue, Epsom, Auckland | Bayleys\n#### Prime Office Space in Epsom\n2 Onslow Avenue, Epsom, Auckland\n...\n# 2 Onslow Avenue , Epsom, Auckland\n...\n## Prime Office Space in Epsom\nDiscover your next business location at 2 Onslow Avenue, a modern and well-pres..."
+            },
+            {
+              "title": "Epsom Community Centre - Venue Hire in Central Auckland",
+              "url": "https:\/\/ourauckland.aucklandcouncil.govt.nz\/pages\/community-venues\/epsom-community-centre\/",
+              "date": "2026-02-23 00:00:00 +00:00",
+              "snippet": "## About Epsom Community Centre\nEpsom Community Centre is based in the iconic stone buildings on Gillies Avenue in the heart of Epsom.\n...\n### Venue hire\nEpsom Community Centre has four well equipped rooms available for hire with capacity of up to 80 people.\nThe centre is a great location to host me..."
+            },
+            {
+              "title": "For lease 123 Manukau Road, Epsom - realestate.co.nz",
+              "url": "https:\/\/www.realestate.co.nz\/43024355\/commercial\/lease\/123-manukau-road-epsom",
+              "date": "2026-11-14 00:00:00 +00:00",
+              "snippet": "For lease 123 Manukau Road, Epsom - realestate.co.nz\n...\n# Flexible office options in prime Epsom Location\n## 123 Manukau Road, Epsom\nOffice Premises\n...\nPositioned on sought-after Manukau Road, this versatile office offering provides a range of tenancy options suited to a variety of business needs...."
+            },
+            {
+              "title": "Epsom - Offices for Lease | Barfoot & Thompson - 4084335",
+              "url": "https:\/\/www.barfoot.co.nz\/property\/commercial\/auckland-city\/epsom\/office\/4084335",
+              "date": "2026-09-28 00:00:00 +00:00",
+              "snippet": "Epsom - Offices for Lease | Barfoot & Thompson - 4084335\n# MODERN FITTED-OUT OFFICE\nProperty listing ID: 4084335\n- **Floor area**\n277m²\n- **Price \/ method**\nFor Lease POA Plus GST\nThis 277m² level 1 office is available now.\nKEY FEATURES: • Open plan with six offices\/meeting rooms • Modern kitchen wi..."
+            },
+            {
+              "title": "Modern and Efficient Newmarket Office",
+              "url": "https:\/\/www.oneroof.co.nz\/property\/auckland\/epsom\/17-great-south-road\/oKLSj",
+              "date": "2026-11-29 00:00:00 +00:00",
+              "snippet": "17 Great South Road | Epsom | Auckland City | Commercial Property For Lease - OneRoof\n- 17 Great South Road\n...\n# 17 Great South Road, Epsom, Auckland City\nPrice by Negotiation\n...\nModern and Efficient Newmarket Office\nAvailable⁠ now​ is​ a​ 111sqm⁠ office​ located​ on⁠ level⁠ one,⁠ boasting​ an​ ex..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

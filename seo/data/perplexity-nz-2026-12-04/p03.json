@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "4.4468 sec.",
+  "cost": 0.006147,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032103-2171-0612-0000-d6fe00dbfc71",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "4.4330 sec.",
+      "cost": 0.006147,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "I need a dedicated desk in Auckland for about 3 days a week. What are the cheapest decent options and what do they cost?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 34,
+          "output_tokens": 513,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005547,
+          "datetime": "2026-12-03 21:03:52 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "For **about three days a week**, the cheapest decent Auckland options are:\n\n| Option | Cost | Approx. monthly cost incl. GST | Best for |\n|---|---:|---:|---|\n| **The Crate, Rosedale – Flexi 3** | From **$50\/week** | **$250–$265\/month** | Cheapest flexible option on the North Shore |\n| **Generator \/ Precinct Flex – 12 days\/month** | **$559\/month + GST** | **$642\/month** | Professional workspace with 3 days\/week access |\n| **The Workshop – 10-day pack** | **$312\/month + GST** | **$359\/month** | Cheapest if 10 days\/month is enough; Ponsonby or Avondale |\n| **Thinkspace, Onehunga – dedicated desk** | **$400\/month + GST** | **$460\/month** | A genuinely permanent desk with 24\/7 access |\n| **WOTSO – monthly desk** | From **$400\/month** | About **$460\/month** | Flexible month-to-month membership |\n\nThe **best value overall is likely The Crate’s Flexi 3 plan** if Rosedale works geographically: it advertises one-to-three-day plans from $50 per week, while dedicated desks start at $165 per week and include 24\/7 access, meeting rooms and coffee.[1]\n\nIf you specifically need **your own permanent desk**, choose **Thinkspace Onehunga** at $400\/month plus GST—about $460\/month including GST. It is month-to-month and substantially cheaper than Thinkspace’s other Auckland locations, which are generally $600\/month plus GST.[2][3]\n\nFor a more polished central-city option, **Precinct Flex\/Generator’s 12-day plan** costs $559\/month plus GST, or roughly $642 including GST. It provides bookable hot desks for three days per week, but it is not the same as having a permanently reserved desk.[4]\n\n**Recommendation:**  \n- **Cheapest:** The Crate Flexi 3, if North Shore is convenient.  \n- **Cheapest actual dedicated desk:** Thinkspace Onehunga, approximately **$460\/month including GST**.  \n- **Best central\/professional flexible option:** The Workshop’s 10-day pack at approximately **$359\/month including GST**, though it provides hot-desk access rather than a fixed desk.[5]",
+                  "annotations": [
+                    {
+                      "title": "Shared Office Space Auckland: Compare Locations | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/coworking-space-auckland\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking costs in Auckland: what operators publish, product by product",
+                      "url": "https:\/\/bestcoworkings.com\/blog\/new-zealand\/auckland\/coworking-costs",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Space in Auckland | Hot Desking - Regus",
+                      "url": "https:\/\/www.regus.com\/en-us\/new-zealand\/auckland\/coworking",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Pricing | Coworking & Office Space Auckland - Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/pricing\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking",
+                      "url": "https:\/\/precinctflex.co.nz\/workspace-solutions\/coworking",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Hot Desks in Auckland: Current Prices (2026) · BestCoworkings",
+                      "url": "https:\/\/bestcoworkings.com\/blog\/new-zealand\/auckland\/hot-desk",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Hot Desks & Workstations in Albany-Rosedale",
+                      "url": "https:\/\/thecrate.co.nz\/locations\/auckland-north-shore\/hot-desks-dedicated-workstations",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking day pass in Auckland - 10+ spaces from 79 NZD\/day",
+                      "url": "https:\/\/book.workin.space\/en\/new-zealand\/auckland\/day-pass",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+                      "url": "https:\/\/thinkspace.nz\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Space & Hot Desks in Auckland",
+                      "url": "https:\/\/nearu.io\/new-zealand\/auckland\/desks",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Shared Office Space Auckland: Compare Locations | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/coworking-space-auckland\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Shared Office Space Auckland: Compare Locations | Thinkspace\n1. Coworking space Auckland\n...\nShared office and coworking across Auckland on flexible month-to-month memberships.\n...\n## Dedicated desk pricing\nFigures exclude GST.\n...\n|Location|Desk from|Notes|\n|--|--|--|\n|Morningside|$600\/month + GST|..."
+            },
+            {
+              "title": "Coworking costs in Auckland: what operators publish, product by product",
+              "url": "https:\/\/bestcoworkings.com\/blog\/new-zealand\/auckland\/coworking-costs",
+              "date": "2026-11-17 00:00:00 +00:00",
+              "snippet": "Published Auckland prices from The Workshop, WOTSO and Generator checked on 29 October 2026 - day desks from 39 NZD, day passes at 66 NZD and monthly desks from 400 NZD - plus the GST and commitment terms behind the headline.\n...\nThe Workshop sells a bookable hot desk at 39 NZD per day plus GST for ..."
+            },
+            {
+              "title": "Coworking Space in Auckland | Hot Desking - Regus",
+              "url": "https:\/\/www.regus.com\/en-us\/new-zealand\/auckland\/coworking",
+              "date": "2026-11-27 00:00:00 +00:00",
+              "snippet": "Dedicated coworking desk\nFromNZ$21\/ day^*^\n...\nDedicated coworking desk\nFromNZ$19\/ day^*^\n...\nDedicated coworking desk\nFromNZ$20\/ day^*^\n...\nDedicated coworking desk\nFromNZ$22\/ day^*^\n...\nDedicated coworking desk\nFromNZ$15\/ day^*^\n...\nDedicated coworking desk\nFromNZ$18\/ day^*^\n...\nFromNZ$15\/ day^*^\n..."
+            },
+            {
+              "title": "Pricing | Coworking & Office Space Auckland - Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/pricing\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Pricing | Coworking & Office Space Auckland | Thinkspace\n...\nAll prices exclude GST and are month-to-month with\n...\nYour own permanent desk with a lockable drawer and 24\/7 access at\nyour home location, plus meeting rooms at every location.\nFrom $400 to $600 per month plus\nGST, depending on location...."
+            },
+            {
+              "title": "Coworking",
+              "url": "https:\/\/precinctflex.co.nz\/workspace-solutions\/coworking",
+              "date": "2026-11-29 00:00:00 +00:00",
+              "snippet": "If you need flexible coworking in Auckland or Wellington - from a hot desk one day a week to a dedicated desk to call your own - Precinct Flex coworking memberships are designed to work around you.\n...\n|### Resident A Resident Membership is ideal for small teams who want a dedicated space within our..."
+            },
+            {
+              "title": "Hot Desks in Auckland: Current Prices (2026) · BestCoworkings",
+              "url": "https:\/\/bestcoworkings.com\/blog\/new-zealand\/auckland\/hot-desk",
+              "date": "2026-11-25 00:00:00 +00:00",
+              "snippet": "## The Workshop (Ponsonby and Avondale)\nThe Workshop runs two Auckland locations - 37D Crummer Rd in Ponsonby and 1790 Great North Rd in Avondale - with bookable hot desks weekdays 8:30am-5pm:\n- Standard hot desk: NZ$39 per day plus GST, including a full-HD external monitor and bookable meeting room..."
+            },
+            {
+              "title": "Hot Desks & Workstations in Albany-Rosedale",
+              "url": "https:\/\/thecrate.co.nz\/locations\/auckland-north-shore\/hot-desks-dedicated-workstations",
+              "date": "2026-09-19 00:00:00 +00:00",
+              "snippet": "The Crate – Hot Desks & Workstations in Albany-Rosedale\n...\n##### The Crate Flexi Club\n...\nFROM\n##### $80\/m\n...\n##### Dedicated Desks\nReserve your own dedicated desk at The Crate North Shore in Rosedale, with 24\/7 access, meeting rooms, coffee and community.\nFROM\n##### $165\/wk\n1\n...\nFROM\n##### $165\/..."
+            },
+            {
+              "title": "Coworking day pass in Auckland - 10+ spaces from 79 NZD\/day",
+              "url": "https:\/\/book.workin.space\/en\/new-zealand\/auckland\/day-pass",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "11 coworking day passes bookable online in Auckland, from NZ$76 per day excl. tax: a desk for the day, paid online, confirmed in 2 minutes.\n...\nIn Auckland, a day of coworking costs a median of $86, ranging from $76 to $110 depending on the space.\n...\n## The 8 cheapest coworking day passes in Auckla..."
+            },
+            {
+              "title": "Coworking & Shared Office Space Auckland | Thinkspace",
+              "url": "https:\/\/thinkspace.nz\/",
+              "date": "2026-11-26 00:00:00 +00:00",
+              "snippet": "Dedicated desks from $400\/month + GST, private offices available\n...\nNew Zealand, with flexible workspace across Auckland.\nDedicated desks range from\n$400 to $600 per month plus GST depending on location, and every\nmembership is month-to-month with no long lock-in contract.\n...\n$600\/month\n...\n$400\/m..."
+            },
+            {
+              "title": "Coworking Space & Hot Desks in Auckland",
+              "url": "https:\/\/nearu.io\/new-zealand\/auckland\/desks",
+              "date": "2026-11-30 00:00:00 +00:00",
+              "snippet": "From\nNZ$7 \/ hour\nUp to\nNZ$59 \/ hour\n...\nBrowse 16 desks in Auckland, from NZ$7 per hour, ranging from 5 to 8 seats.\nThey sit across 14 venues, priced between NZ$7 and NZ$59 per hour.\n...\n### 50 Albert St\nSpaces · Auckland\nfrom NZ$59.91 \/ hr 1 desk\n...\n### 125 Queen Street\nRegus · Auckland\nfrom NZ$59..."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

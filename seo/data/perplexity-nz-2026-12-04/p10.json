@@ -1,0 +1,192 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "2.3411 sec.",
+  "cost": 0.005667,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12032105-2171-0612-0000-1c25441fda23",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "2.0895 sec.",
+      "cost": 0.005667,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "ai_optimization",
+        "perplexity",
+        "llm_responses",
+        "live"
+      ],
+      "data": {
+        "api": "ai_optimization",
+        "function": "llm_responses",
+        "se": "perplexity",
+        "user_prompt": "What is the address and phone number of Cloud Studios coworking in Epsom, Auckland?",
+        "model_name": "sonar",
+        "web_search_country_iso_code": "NZ",
+        "max_output_tokens": 1000
+      },
+      "result": [
+        {
+          "model_name": "sonar",
+          "input_tokens": 26,
+          "output_tokens": 41,
+          "reasoning_tokens": 0,
+          "web_search": true,
+          "money_spent": 0.005067,
+          "datetime": "2026-12-03 21:05:16 +00:00",
+          "items": [
+            {
+              "type": "message",
+              "sections": [
+                {
+                  "type": "text",
+                  "text": "Cloud Studios is located at **Level 2, 109 Great South Road, Epsom, Auckland 1051**.[1]\n\nA public phone number was not listed in the available results.",
+                  "annotations": [
+                    {
+                      "title": "Cloud Studios | real estate",
+                      "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Jay Dai | LinkedIn",
+                      "url": "https:\/\/www.linkedin.com\/in\/jay-dai",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Flexible Office Space for Rent in Auckland | Avg. NZ$646 per Desk\/Month",
+                      "url": "https:\/\/www.office-hub.com\/nz\/areas\/flexible-office-space-in-auckland-new-zealand-a33Qg000004FwiwIAC",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Log in to myAUCKLAND",
+                      "url": "https:\/\/onlineservices.aucklandcouncil.govt.nz\/councilonline\/addToBooking\/220233",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Epsom Chamber of Commerce",
+                      "url": "https:\/\/www.chamberofcommerce.co.nz\/business-directory\/auckland\/epsom\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking spaces in Auckland: free CSV list of 19 (Nov 2026)",
+                      "url": "https:\/\/getalistof.com\/lists\/coworking-spaces\/auckland-nz\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "auckland-nz.xlsx",
+                      "url": "https:\/\/getalistof.com\/data\/lists\/coworking-spaces\/auckland-nz.xlsx",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "auckland-nz.geojson",
+                      "url": "https:\/\/getalistof.com\/data\/lists\/coworking-spaces\/auckland-nz.geojson",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Contact Us",
+                      "url": "https:\/\/www.crockers.co.nz\/contact\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    },
+                    {
+                      "title": "Coworking Spaces in Auckland - WOTSO",
+                      "url": "https:\/\/wotso.com\/locations\/north-island\/auckland\/",
+                      "start_index": null,
+                      "end_index": null,
+                      "text": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "fan_out_queries": null,
+          "search_results": [
+            {
+              "title": "Cloud Studios | real estate",
+              "url": "https:\/\/www.linkedin.com\/company\/cloud-studios-nz",
+              "date": "2026-11-24 00:00:00 +00:00",
+              "snippet": "ellerslie, auckland, new zealand\n### About\ncloud studios is an independently owned serviced office and managed workspace located in epsom, auckland.\n...\n### Locations\n- Level 2, 109 Great South Road, Epsom, Auckland, 1051, NZ, Epsom, Auckland, New Zealand (HQ)"
+            },
+            {
+              "title": "Jay Dai | LinkedIn",
+              "url": "https:\/\/www.linkedin.com\/in\/jay-dai",
+              "date": "2026-11-05 00:00:00 +00:00",
+              "snippet": "**Jay Dai**\n**Founder**\n**Founder at Cloud Studios**\nAuckland, Auckland, New Zealand\n...\n### About\nI’m Jay Dai, founder of Cloud Studios, a serviced office and flexible workspace in Epsom, Auckland."
+            },
+            {
+              "title": "Flexible Office Space for Rent in Auckland | Avg. NZ$646 per Desk\/Month",
+              "url": "https:\/\/www.office-hub.com\/nz\/areas\/flexible-office-space-in-auckland-new-zealand-a33Qg000004FwiwIAC",
+              "date": "2026-12-02 00:00:00 +00:00",
+              "snippet": "Learn The Industry\n- 09 887 0644\n1. Auckland\n# Flexible Office Space for Rent in Auckland\n41 Flexible Office Spaces Available in Auckland | Average Price: NZ$646 per Desk\/Month\nShowing 1 - 30 of 41 Flexible office spaces in AucklandSort by: Distance (Nearest to Furthest)\n5 Offices\nServiced Office\nCl..."
+            },
+            {
+              "title": "Log in to myAUCKLAND",
+              "url": "https:\/\/onlineservices.aucklandcouncil.govt.nz\/councilonline\/addToBooking\/220233",
+              "date": "2026-11-30 00:00:00 +00:00",
+              "snippet": "Cookie Notice\nThis website only uses essential cookies to improve functionality and performance.\n...\nDon't show this again"
+            },
+            {
+              "title": "Epsom Chamber of Commerce",
+              "url": "https:\/\/www.chamberofcommerce.co.nz\/business-directory\/auckland\/epsom\/",
+              "date": "2026-12-02 00:00:00 +00:00",
+              "snippet": "# Epsom Chamber of Commerce\n## Businesses In Epsom, AUK\n...\n##### Cloud 9 Accountants Ltd\n###### Accountant\n270 Broadway\nEpsom, AUK 1023\n(649) 631-7452\n...\n( 4 Reviews )\n...\n- ##### Studiobrows\n60 Ellerton Rd\nEpsom, AUK 1024\n( 0 Reviews )\n- ##### Lahood Window Furnishings - Auckland\n...\n- ##### Olio..."
+            },
+            {
+              "title": "Coworking spaces in Auckland: free CSV list of 19 (Nov 2026)",
+              "url": "https:\/\/getalistof.com\/lists\/coworking-spaces\/auckland-nz\/",
+              "date": "2026-11-18 00:00:00 +00:00",
+              "snippet": "# Coworking spaces in Auckland: list of 19 free CSV\n## How many coworking spaces are in Auckland?\n84% of the records list a website and 11% a phone number; 3 named coworking spaces have no website on the public record.\nExamples on the list: 12 Madden Street (GridAKL), B:Hive, Click Studios (Building..."
+            },
+            {
+              "title": "auckland-nz.xlsx",
+              "url": "https:\/\/getalistof.com\/data\/lists\/coworking-spaces\/auckland-nz.xlsx",
+              "date": "2026-11-18 00:00:00 +00:00",
+              "snippet": "====================\nSheet: List\n====================\nname,brand,street_address,postcode,nearest_area,latitude,longitude,website,website_listed,website_is_social_page,phone,phone_listed,email_listed,opening_hours_listed,social_listed,chain,detail,record_last_edited,not_edited_in_4_years,known_venue,..."
+            },
+            {
+              "title": "auckland-nz.geojson",
+              "url": "https:\/\/getalistof.com\/data\/lists\/coworking-spaces\/auckland-nz.geojson",
+              "date": "2026-11-18 00:00:00 +00:00",
+              "snippet": "{\"type\":\"FeatureCollection\",\"name\":\"Coworking spaces in Auckland\",\"licence\":\"Data (c) OpenStreetMap contributors, ODbL 1.0 (https:\/\/opendatacommons.org\/licenses\/odbl\/1-0\/). Derived database by getalistof.com, also ODbL 1.0.\",\n\"extract\":\"2026-11-11\",\n\"features\":[{\"type\":\"Feature\",\"geometry\":{\"type\":\"..."
+            },
+            {
+              "title": "Contact Us",
+              "url": "https:\/\/www.crockers.co.nz\/contact\/",
+              "date": "2026-10-24 00:00:00 +00:00",
+              "snippet": "Tenancy Services NZ | Contact | Crockers\n# Contact\n...\n## How can we help?\n### Street address\n525 Manukau Road, Epsom, Auckland 1023\n### Postal address\n...\n### Telephone\n09 630 8890\n...\n### Media Inquiries\nFor non-emergency matters, please contact your Crockers contact point directly by email or on ..."
+            },
+            {
+              "title": "Coworking Spaces in Auckland - WOTSO",
+              "url": "https:\/\/wotso.com\/locations\/north-island\/auckland\/",
+              "date": "2026-11-19 00:00:00 +00:00",
+              "snippet": "Coworking Spaces in Auckland - WOTSO\n##### Due to a global Microsoft outage, we may be a little slower than usual to respond to enquiries. For anything urgent, call 1800 4 WOTSO (AU) or 0800 4 WOTSO (NZ).\n...\nBelmont\n158 Lake Road, Belmont, Auckland 0622"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

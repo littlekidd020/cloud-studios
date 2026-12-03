@@ -13,5 +13,7 @@
 | "On-site parking is a practical advantage" | chatgpt (p12) | 2026-12-04 | overstated from "on-site parking by arrangement" | site wording is right ("free street parking nearby; on-site by arrangement"); watch only | — | — | no |
 | Location "Greenlane / Remuera" | gemini (p08) | 2026-12-04 | model memory (no sources cited) | site, schema and GBP all say Epsom; watch | — | — | no |
 | "24/7 secure keycard access"; room "seats 24 chair-only" | gemini (p09) | 2026-12-04 | model memory (no sources cited) | site says open 8 am–2 am seven days; room 12 boardroom / 20+ presentation. Check no listing says 24/7 | — | — | no |
+| "about NZ$662 per desk per month" | perplexity api (p09) | 2026-12-04 | office-hub.com listing | add to the Office Hub correction pending with Jay | — | — | no |
+| "A public phone number was not listed"; "does not appear to publish prices online" | perplexity api (p10, p11) | 2026-12-04 | Perplexity relied on LinkedIn only; cloudstudios.co.nz never cited in 12 answers | put phone and prices on the LinkedIn company page; site already publishes both | — | — | no |
 
 "Resolved" = the engine says it right on the same frozen prompt after a re-crawl, not just that a page changed.
