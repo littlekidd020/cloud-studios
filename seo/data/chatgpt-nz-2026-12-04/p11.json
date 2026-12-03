@@ -1,0 +1,314 @@
+{
+  "output": {
+    "answer": "Cloud Studios in Epsom, Auckland, publishes the following prices\\:\n\n## Cloud Studios pricing\n\n**Dedicated desk**\n\n# \\$300\n\n\\+ GST / month\n\nPart-time membership (a few days per week)\n\n---\n\n# \\$430\n\n\\+ GST / month\n\nFull-time membership (every weekday)\n\n---\n\n**Meeting room hire**\n\n| Hire period | Price (excl. GST) |\n|--------|--------|\n| Hourly | \\$60 |\n| Half-day (up to 4 hours) | \\$200 |\n| Full-day (up to 8 hours) | \\$360 |\n\n\nSources: Cloud Studios' [dedicated desk pricing](https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com) and [official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\\. Meeting room rates are also listed on [Sharedspace](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com)\\.\n\n**Location\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051.\n\n**Contact\\:** 09 218 8670\nEmail: admin\\@cloudstudios.co.nz\nWebsite: [Cloud Studios](https://cloudstudios.co.nz/)\n\nThe published prices were checked on 1 September 2026 for dedicated desks. I'd recommend confirming current availability and pricing directly with Cloud Studios before booking.",
+    "markdown": "Cloud Studios in Epsom, Auckland, publishes the following prices\\:\n\n## Cloud Studios pricing\n\n**Dedicated desk**\n\n# \\$300\n\n\\+ GST / month\n\nPart-time membership (a few days per week)\n\n---\n\n# \\$430\n\n\\+ GST / month\n\nFull-time membership (every weekday)\n\n---\n\n**Meeting room hire**\n\n| Hire period | Price (excl. GST) |\n|--------|--------|\n| Hourly | \\$60 |\n| Half-day (up to 4 hours) | \\$200 |\n| Full-day (up to 8 hours) | \\$360 |\n\n\nSources: Cloud Studios' [dedicated desk pricing](https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com) and [official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\\. Meeting room rates are also listed on [Sharedspace](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com)\\.\n\n**Location\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051.\n\n**Contact\\:** 09 218 8670\nEmail: admin\\@cloudstudios.co.nz\nWebsite: [Cloud Studios](https://cloudstudios.co.nz/)\n\nThe published prices were checked on 1 September 2026 for dedicated desks. I'd recommend confirming current availability and pricing directly with Cloud Studios before booking.",
+    "sources": [
+      {
+        "type": "chat_gpt_source",
+        "title": "dedicated desk pricing",
+        "snippet": null,
+        "domain": "cloudstudios.co.nz",
+        "url": "https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": null,
+        "publication_date": null,
+        "markdown": "[dedicated desk pricing](https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com)"
+      },
+      {
+        "type": "chat_gpt_source",
+        "title": "official website",
+        "snippet": null,
+        "domain": "cloudstudios.co.nz",
+        "url": "https://cloudstudios.co.nz/?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": null,
+        "publication_date": null,
+        "markdown": "[official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)"
+      },
+      {
+        "type": "chat_gpt_source",
+        "title": "Sharedspace",
+        "snippet": null,
+        "domain": "www.sharedspace.co.nz",
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": null,
+        "publication_date": null,
+        "markdown": "[Sharedspace](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com)"
+      },
+      {
+        "type": "chat_gpt_source",
+        "title": "Cloud Studios",
+        "snippet": null,
+        "domain": "cloudstudios.co.nz",
+        "url": "https://cloudstudios.co.nz/",
+        "thumbnail": null,
+        "source_name": null,
+        "publication_date": null,
+        "markdown": "[Cloud Studios](https://cloudstudios.co.nz/)"
+      }
+    ]
+  },
+  "raw": {
+    "version": "0.1.20261117",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "20.0513 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "12032000-2171-0629-0000-fecea27bc693",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "17.2148 sec.",
+        "cost": 0.004,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "ai_optimization",
+          "chat_gpt",
+          "llm_scraper",
+          "live",
+          "advanced"
+        ],
+        "data": {
+          "api": "ai_optimization",
+          "function": "live",
+          "se": "chat_gpt",
+          "keyword": "How much does Cloud Studios in Epsom charge for a dedicated desk and for meeting room hire?",
+          "location_code": 2554,
+          "language_code": "en",
+          "force_web_search": true,
+          "device": "desktop",
+          "os": "windows"
+        },
+        "result": [
+          {
+            "keyword": "How much does Cloud Studios in Epsom charge for a dedicated desk and for meeting room hire?",
+            "location_code": 2554,
+            "language_code": "en",
+            "model": "gpt-6",
+            "check_url": "https://chatgpt.com/?prompt=How%20much%20does%20Cloud%20Studios%20in%20Epsom%20charge%20for%20a%20dedicated%20desk%20and%20for%20meeting%20room%20hire%3F&hints=search",
+            "datetime": "2026-12-03 20:00:50 +00:00",
+            "markdown": "Cloud Studios in Epsom, Auckland, publishes the following prices\\:\n\n## Cloud Studios pricing\n\n**Dedicated desk**\n\n# \\$300\n\n\\+ GST / month\n\nPart-time membership (a few days per week)\n\n---\n\n# \\$430\n\n\\+ GST / month\n\nFull-time membership (every weekday)\n\n---\n\n**Meeting room hire**\n\n| Hire period | Price (excl. GST) |\n|--------|--------|\n| Hourly | \\$60 |\n| Half-day (up to 4 hours) | \\$200 |\n| Full-day (up to 8 hours) | \\$360 |\n\n\nSources: Cloud Studios' [dedicated desk pricing](https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com) and [official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\\. Meeting room rates are also listed on [Sharedspace](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com)\\.\n\n**Location\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051.\n\n**Contact\\:** 09 218 8670\nEmail: admin\\@cloudstudios.co.nz\nWebsite: [Cloud Studios](https://cloudstudios.co.nz/)\n\nThe published prices were checked on 1 September 2026 for dedicated desks. I'd recommend confirming current availability and pricing directly with Cloud Studios before booking.",
+            "search_results": [
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com",
+                "domain": "cloudstudios.co.nz",
+                "title": "Cloud Studios Epsom",
+                "description": "Your own desk, every day  DEDICATED DESKS IN EPSOM  Your own reserved workstation in a professional coworking environment, with part-time and full-time options.  From $300 + GST / monthBook a desk to...",
+                "breadcrumb": "cloudstudios.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://cloudstudios.co.nz/?utm_source=chatgpt.com",
+                "domain": "cloudstudios.co.nz",
+                "title": "Cloud Studios | Serviced Offices & Coworking Epsom",
+                "description": "Epsom · Near Newmarket 36.8844° S, 174.7862° E  Premium serviced offices & dedicated desks  SPACE TO FOCUS. Room to grow.  A calm, characterful workspace in Epsom. Private offices, dedicated desks, m...",
+                "breadcrumb": "cloudstudios.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com",
+                "domain": "www.sharedspace.co.nz",
+                "title": "Meeting and Training Rooms",
+                "description": "6. ### Level 2, 109 Great South Road  MEETING AND TRAINING ROOMS  CLOUD STUDIOS  SORRY, THIS SPACE IS CURRENTLY NOT AVAILABLE ON SHAREDSPACE.  LEVEL 2, 109 GREAT SOUTH ROAD  Epsom - Auckland City  $3...",
+                "breadcrumb": "sharedspace.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket?utm_source=chatgpt.com",
+                "domain": "sharedspace.co.nz",
+                "title": "Cloud Studios -Serviced Office Near Newmarket",
+                "description": "CLOUD STUDIOS -SERVICED OFFICE NEAR NEWMARKET  FLEXIBLE PRIVATE OFFICES IN EPSOM FOR SMALL PROFESSIONAL TEAMS.  SORRY, THIS SPACE IS CURRENTLY NOT AVAILABLE ON SHAREDSPACE.  109 GREAT SOUTH ROAD  Eps...",
+                "breadcrumb": "sharedspace.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket?utm_source=chatgpt.com",
+                "domain": "www.sharedspace.co.nz",
+                "title": "Cloud Studios -Serviced Office Near Newmarket",
+                "description": "6. ### 109 Great South Road  Image: Cloud Studios -Serviced Office Near Newmarket image 0  OFFICE SPACE  /  PRIVATE OFFICE  CLOUD STUDIOS -SERVICED OFFICE NEAR NEWMARKET  FLEXIBLE PRIVATE OFFICES IN...",
+                "breadcrumb": "sharedspace.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://bestcoworkings.com/coworking/new-zealand/auckland/cloud-studios-auckland?utm_source=chatgpt.com",
+                "domain": "bestcoworkings.com",
+                "title": "Cloud Studios, Auckland · BestCoworkings",
+                "description": "Auckland, New Zealand  CLOUD STUDIOS  From $180 / month  BC BestCoworkings Cloud Studios  Coworking space in Auckland, New Zealand. Offers dedicated desk; private office; virtual office / mailing add...",
+                "breadcrumb": "bestcoworkings.com"
+              }
+            ],
+            "sources": [
+              {
+                "type": "chat_gpt_source",
+                "title": "dedicated desk pricing",
+                "snippet": null,
+                "domain": "cloudstudios.co.nz",
+                "url": "https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": null,
+                "publication_date": null,
+                "markdown": "[dedicated desk pricing](https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com)"
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "official website",
+                "snippet": null,
+                "domain": "cloudstudios.co.nz",
+                "url": "https://cloudstudios.co.nz/?utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": null,
+                "publication_date": null,
+                "markdown": "[official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)"
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "Sharedspace",
+                "snippet": null,
+                "domain": "www.sharedspace.co.nz",
+                "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": null,
+                "publication_date": null,
+                "markdown": "[Sharedspace](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com)"
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "Cloud Studios",
+                "snippet": null,
+                "domain": "cloudstudios.co.nz",
+                "url": "https://cloudstudios.co.nz/",
+                "thumbnail": null,
+                "source_name": null,
+                "publication_date": null,
+                "markdown": "[Cloud Studios](https://cloudstudios.co.nz/)"
+              }
+            ],
+            "fan_out_queries": [
+              "Cloud Studios Epsom dedicated desk price meeting room hire 2026"
+            ],
+            "brand_entities": null,
+            "se_results_count": 0,
+            "item_types": [
+              "chat_gpt_text",
+              "chat_gpt_table"
+            ],
+            "items_count": 3,
+            "items": [
+              {
+                "type": "chat_gpt_text",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "markdown": "Cloud Studios in Epsom, Auckland, publishes the following prices\\:\n\n## Cloud Studios pricing\n\n**Dedicated desk**\n\n# \\$300\n\n\\+ GST / month\n\nPart-time membership (a few days per week)\n\n---\n\n# \\$430\n\n\\+ GST / month\n\nFull-time membership (every weekday)\n\n---\n\n**Meeting room hire**\n\n",
+                "sources": null,
+                "brand_entities": null
+              },
+              {
+                "type": "chat_gpt_table",
+                "rank_group": 1,
+                "rank_absolute": 2,
+                "text": null,
+                "markdown": "| Hire period | Price (excl. GST) |\n|--------|--------|\n| Hourly | \\$60 |\n| Half-day (up to 4 hours) | \\$200 |\n| Full-day (up to 8 hours) | \\$360 |\n\n",
+                "table": {
+                  "table_header": [
+                    "Hire period",
+                    "Price (excl. GST)"
+                  ],
+                  "table_content": [
+                    [
+                      "Hourly",
+                      "\\$60"
+                    ],
+                    [
+                      "Half-day (up to 4 hours)",
+                      "\\$200"
+                    ],
+                    [
+                      "Full-day (up to 8 hours)",
+                      "\\$360"
+                    ]
+                  ]
+                },
+                "brand_entities": null
+              },
+              {
+                "type": "chat_gpt_text",
+                "rank_group": 2,
+                "rank_absolute": 3,
+                "markdown": "\nSources: Cloud Studios' [dedicated desk pricing](https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com) and [official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\\. Meeting room rates are also listed on [Sharedspace](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com)\\.\n\n**Location\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051.\n\n**Contact\\:** 09 218 8670\nEmail: admin\\@cloudstudios.co.nz\nWebsite: [Cloud Studios](https://cloudstudios.co.nz/)\n\nThe published prices were checked on 1 September 2026 for dedicated desks. I'd recommend confirming current availability and pricing directly with Cloud Studios before booking.",
+                "sources": [
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "dedicated desk pricing",
+                    "snippet": null,
+                    "domain": "cloudstudios.co.nz",
+                    "url": "https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": null,
+                    "publication_date": null,
+                    "markdown": "[dedicated desk pricing](https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com)"
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "official website",
+                    "snippet": null,
+                    "domain": "cloudstudios.co.nz",
+                    "url": "https://cloudstudios.co.nz/?utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": null,
+                    "publication_date": null,
+                    "markdown": "[official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)"
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Sharedspace",
+                    "snippet": null,
+                    "domain": "www.sharedspace.co.nz",
+                    "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": null,
+                    "publication_date": null,
+                    "markdown": "[Sharedspace](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778&utm_source=chatgpt.com)"
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Cloud Studios",
+                    "snippet": null,
+                    "domain": "cloudstudios.co.nz",
+                    "url": "https://cloudstudios.co.nz/",
+                    "thumbnail": null,
+                    "source_name": null,
+                    "publication_date": null,
+                    "markdown": "[Cloud Studios](https://cloudstudios.co.nz/)"
+                  }
+                ],
+                "brand_entities": null
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "_treg": {
+    "served_by": "dataforseo.x.ai-optimization-chat-gpt-llm-scraper-live-advanced",
+    "provider": "dataforseo",
+    "tier": "platform",
+    "outcome": "hit",
+    "tried": [
+      {
+        "endpoint_id": "dataforseo.x.ai-optimization-chat-gpt-llm-scraper-live-advanced",
+        "provider": "dataforseo",
+        "outcome": "hit",
+        "status": 200,
+        "charged_micro": 4000
+      }
+    ],
+    "charged_micro": 4000
+  }
+}

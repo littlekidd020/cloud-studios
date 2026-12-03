@@ -1,0 +1,391 @@
+{
+  "output": {
+    "answer": "**Cloud Studios – Epsom, Auckland**\n\n\n\n**Cloud Studios**\n\n(Verified business listing)\n\nCoworking space · Epsom\n\n- **Address\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand.\n- **Phone\\:** \\+64 9 218 8670\n- **Email\\:** admin\\@cloudstudios.co.nz\n- **Website\\:** [cloudstudios.co.nz](https://cloudstudios.co.nz/)\n\n**Map location**\n\n\n\nSources: [cloudstudios.co.nz](https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com)[cloudstudios.co.nz](https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com)[www.google.com](https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en&utm_source=chatgpt.com)\n\nThese contact details are also published on Cloud Studios' official website.",
+    "markdown": "**Cloud Studios – Epsom, Auckland**\n\n\n\n**Cloud Studios**\n\n(Verified business listing)\n\nCoworking space · Epsom\n\n- **Address\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand.\n- **Phone\\:** \\+64 9 218 8670\n- **Email\\:** admin\\@cloudstudios.co.nz\n- **Website\\:** [cloudstudios.co.nz](https://cloudstudios.co.nz/)\n\n**Map location**\n\n\n\nSources: [cloudstudios.co.nz](https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com)[cloudstudios.co.nz](https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com)[www.google.com](https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en&utm_source=chatgpt.com)\n\nThese contact details are also published on Cloud Studios' official website.",
+    "sources": [
+      {
+        "type": "chat_gpt_source",
+        "title": "cloudstudios.co.nz",
+        "snippet": null,
+        "domain": "cloudstudios.co.nz",
+        "url": "https://cloudstudios.co.nz/",
+        "thumbnail": null,
+        "source_name": null,
+        "publication_date": null,
+        "markdown": "[cloudstudios.co.nz](https://cloudstudios.co.nz/)"
+      },
+      {
+        "type": "chat_gpt_source",
+        "title": "Cloud Studios Epsom",
+        "snippet": null,
+        "domain": "cloudstudios.co.nz",
+        "url": "https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "Cloud Studios",
+        "publication_date": null,
+        "markdown": null
+      },
+      {
+        "type": "chat_gpt_source",
+        "title": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket)",
+        "snippet": null,
+        "domain": "cloudstudios.co.nz",
+        "url": "https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "Cloud Studios",
+        "publication_date": null,
+        "markdown": null
+      },
+      {
+        "type": "chat_gpt_source",
+        "title": "Cloud Studios",
+        "snippet": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+        "domain": "www.google.com",
+        "url": "https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en&utm_source=chatgpt.com",
+        "thumbnail": null,
+        "source_name": "google.com",
+        "publication_date": null,
+        "markdown": null
+      }
+    ]
+  },
+  "raw": {
+    "version": "0.1.20261117",
+    "status_code": 20000,
+    "status_message": "Ok.",
+    "time": "17.5832 sec.",
+    "cost": 0.004,
+    "tasks_count": 1,
+    "tasks_error": 0,
+    "tasks": [
+      {
+        "id": "12032000-2171-0629-0000-25afb847a13e",
+        "status_code": 20000,
+        "status_message": "Ok.",
+        "time": "15.7091 sec.",
+        "cost": 0.004,
+        "result_count": 1,
+        "path": [
+          "v3",
+          "ai_optimization",
+          "chat_gpt",
+          "llm_scraper",
+          "live",
+          "advanced"
+        ],
+        "data": {
+          "api": "ai_optimization",
+          "function": "live",
+          "se": "chat_gpt",
+          "keyword": "What is the address and phone number of Cloud Studios coworking in Epsom, Auckland?",
+          "location_code": 2554,
+          "language_code": "en",
+          "force_web_search": true,
+          "device": "desktop",
+          "os": "windows"
+        },
+        "result": [
+          {
+            "keyword": "What is the address and phone number of Cloud Studios coworking in Epsom, Auckland?",
+            "location_code": 2554,
+            "language_code": "en",
+            "model": "gpt-6",
+            "check_url": "https://chatgpt.com/?prompt=What%20is%20the%20address%20and%20phone%20number%20of%20Cloud%20Studios%20coworking%20in%20Epsom%2C%20Auckland%3F&hints=search",
+            "datetime": "2026-12-03 20:00:20 +00:00",
+            "markdown": "**Cloud Studios – Epsom, Auckland**\n\n\n\n**Cloud Studios**\n\n(Verified business listing)\n\nCoworking space · Epsom\n\n- **Address\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand.\n- **Phone\\:** \\+64 9 218 8670\n- **Email\\:** admin\\@cloudstudios.co.nz\n- **Website\\:** [cloudstudios.co.nz](https://cloudstudios.co.nz/)\n\n**Map location**\n\n\n\nSources: [cloudstudios.co.nz](https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com)[cloudstudios.co.nz](https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com)[www.google.com](https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en&utm_source=chatgpt.com)\n\nThese contact details are also published on Cloud Studios' official website.",
+            "search_results": [
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com",
+                "domain": "cloudstudios.co.nz",
+                "title": "Cloud Studios Epsom",
+                "description": "Contact Cloud Studios  LET’S START A conversation.  Tell us what you need and the team will point you towards the right option.  Image: Cloud Studios exterior  Prefer to contact the team directly?  C...",
+                "breadcrumb": "cloudstudios.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://cloudstudios.co.nz/?utm_source=chatgpt.com",
+                "domain": "cloudstudios.co.nz",
+                "title": "Cloud Studios | Serviced Offices & Coworking Epsom",
+                "description": "Epsom · Near Newmarket 36.8844° S, 174.7862° E  Premium serviced offices & dedicated desks  SPACE TO FOCUS. Room to grow.  A calm, characterful workspace in Epsom. Private offices, dedicated desks, m...",
+                "breadcrumb": "cloudstudios.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com",
+                "domain": "cloudstudios.co.nz",
+                "title": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket) | Cloud Studios",
+                "description": "Phone 09-218 8670 Email admin@cloudstudios.co.nz  Address Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand   Thanks for your request — it’s been successfully submitted.  We’ll be in to...",
+                "breadcrumb": "cloudstudios.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://cloudstudios.co.nz/dedicated-desks/?utm_source=chatgpt.com",
+                "domain": "cloudstudios.co.nz",
+                "title": "Cloud Studios Epsom",
+                "description": "Your own desk, every day  DEDICATED DESKS IN EPSOM  Your own reserved workstation in a professional coworking environment, with part-time and full-time options.  From $300 + GST / monthBook a desk to...",
+                "breadcrumb": "cloudstudios.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://cloudstudios.co.nz/experiences/?utm_source=chatgpt.com",
+                "domain": "cloudstudios.co.nz",
+                "title": "Cloud Studios Epsom",
+                "description": "After-hours at Cloud Studios  EXPERIENCES  A professional setting for thoughtful training, private sessions, workshops and presentations.  Epsom, AucklandDiscuss an experience  TRAINING & WORKSHOPS...",
+                "breadcrumb": "cloudstudios.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://bestcoworkings.com/coworking/new-zealand/auckland/cloud-studios-auckland?utm_source=chatgpt.com",
+                "domain": "bestcoworkings.com",
+                "title": "Cloud Studios, Auckland · BestCoworkings",
+                "description": "Auckland, New Zealand  CLOUD STUDIOS  From $180 / month  BC BestCoworkings Cloud Studios  Coworking space in Auckland, New Zealand. Offers dedicated desk; private office; virtual office / mailing add...",
+                "breadcrumb": "bestcoworkings.com"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://localnewzealand.net/b/cloud-studios-auckland?utm_source=chatgpt.com",
+                "domain": "localnewzealand.net",
+                "title": "Cloud Studios Reviews – Staffing in Auckland | Local New Zealand",
+                "description": "CLOUD STUDIOS  Staffing & Business Services in Auckland  ★★★★★ 5.0 (35)  📞 Call 09 218 8670  Category  | Staffing & Business Services · Business center, Office space rental agency Address  | 109 Grea...",
+                "breadcrumb": "localnewzealand.net"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://www.companyhub.nz/companyDetails.cfm?nzbn=9429031691062&utm_source=chatgpt.com",
+                "domain": "www.companyhub.nz",
+                "title": "LUNAR PALACE LIMITED (NZBN: 9429031691062) - company information - Company Hub",
+                "description": "LUNAR PALACE LIMITED  IMPORTANT INFORMATION  Company number:  | 2392608 NZBN:  | 9429031691062 Status:  | Registered Date registered:  | January 21, 2010 Entity type:  | NZ Limited Company Constituti...",
+                "breadcrumb": "companyhub.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://nz.linkedin.com/company/cloud-studios-nz?utm_source=chatgpt.com",
+                "domain": "nz.linkedin.com",
+                "title": "Cloud Studios | LinkedIn",
+                "description": "Image: Cloud Studios’ cover photo  CLOUD STUDIOS  REAL ESTATE  SERVICED OFFICES AND FLEXIBLE WORKSPACES FOR SMALL TEAMS IN EPSOM, AUCKLAND  ABOUT US  Cloud Studios is an independently owned serviced...",
+                "breadcrumb": "linkedin.com"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://www.yellow.co.nz/auckland/serviced-offices?utm_source=chatgpt.com",
+                "domain": "www.yellow.co.nz",
+                "title": "Best 22 Serviced Offices in Auckland | Yellow.co.nz",
+                "description": "SERVICED OFFICES IN AUCKLAND  Map View  Image: About Search ResultsAbout Search Results  About Search Results  Our business search websites help you find the right local businesses to meet your speci...",
+                "breadcrumb": "yellow.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://www.yellow.co.nz/grey-lynn/serviced-offices?utm_source=chatgpt.com",
+                "domain": "www.yellow.co.nz",
+                "title": "Best 21 Serviced Offices in Grey Lynn | Yellow.co.nz",
+                "description": "THE WORKSHOP AUCKLAND  Serviced Offices  Servicing: Auckland Region, Bay Of Plenty, Canterbury Region, Gisborne Region, Hawkes Bay, Manawatu Region, Marlborough Region, Nelson Region, Northland, Otag...",
+                "breadcrumb": "yellow.co.nz"
+              },
+              {
+                "type": "chatgpt_search_result",
+                "url": "https://www.yellow.co.nz/auckland-region/serviced-offices?utm_source=chatgpt.com",
+                "domain": "www.yellow.co.nz",
+                "title": "Best 23 Serviced Offices in Auckland Region | Yellow.co.nz",
+                "description": "MCUBED OFFICES LTD  Serviced Offices  23 Edwin Street, Mount Eden, Auckland 1024  From Business: mCubed Offices Ltd operates in New Zealand. They were established in 2013, service Auckland Region, and...",
+                "breadcrumb": "yellow.co.nz"
+              }
+            ],
+            "sources": [
+              {
+                "type": "chat_gpt_source",
+                "title": "cloudstudios.co.nz",
+                "snippet": null,
+                "domain": "cloudstudios.co.nz",
+                "url": "https://cloudstudios.co.nz/",
+                "thumbnail": null,
+                "source_name": null,
+                "publication_date": null,
+                "markdown": "[cloudstudios.co.nz](https://cloudstudios.co.nz/)"
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "Cloud Studios Epsom",
+                "snippet": null,
+                "domain": "cloudstudios.co.nz",
+                "url": "https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": "Cloud Studios",
+                "publication_date": null,
+                "markdown": null
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket)",
+                "snippet": null,
+                "domain": "cloudstudios.co.nz",
+                "url": "https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": "Cloud Studios",
+                "publication_date": null,
+                "markdown": null
+              },
+              {
+                "type": "chat_gpt_source",
+                "title": "Cloud Studios",
+                "snippet": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+                "domain": "www.google.com",
+                "url": "https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en&utm_source=chatgpt.com",
+                "thumbnail": null,
+                "source_name": "google.com",
+                "publication_date": null,
+                "markdown": null
+              }
+            ],
+            "fan_out_queries": [
+              "Cloud Studios coworking Epsom Auckland address phone number"
+            ],
+            "brand_entities": [
+              {
+                "type": "chat_gpt_brand_entity",
+                "title": "Cloud Studios",
+                "category": "local_business",
+                "markdown": "Cloud Studios",
+                "urls": null
+              }
+            ],
+            "se_results_count": 0,
+            "item_types": [
+              "chat_gpt_text",
+              "chat_gpt_images",
+              "chat_gpt_local_businesses"
+            ],
+            "items_count": 5,
+            "items": [
+              {
+                "type": "chat_gpt_text",
+                "rank_group": 1,
+                "rank_absolute": 1,
+                "markdown": "**Cloud Studios – Epsom, Auckland**\n\n",
+                "sources": null,
+                "brand_entities": null
+              },
+              {
+                "type": "chat_gpt_images",
+                "rank_group": 1,
+                "rank_absolute": 2,
+                "markdown": null,
+                "items": null
+              },
+              {
+                "type": "chat_gpt_text",
+                "rank_group": 2,
+                "rank_absolute": 3,
+                "markdown": "\n\n**Cloud Studios**\n\n(Verified business listing)\n\nCoworking space · Epsom\n\n- **Address\\:** Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand.\n- **Phone\\:** \\+64 9 218 8670\n- **Email\\:** admin\\@cloudstudios.co.nz\n- **Website\\:** [cloudstudios.co.nz](https://cloudstudios.co.nz/)\n\n**Map location**\n\n",
+                "sources": [
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "cloudstudios.co.nz",
+                    "snippet": null,
+                    "domain": "cloudstudios.co.nz",
+                    "url": "https://cloudstudios.co.nz/",
+                    "thumbnail": null,
+                    "source_name": null,
+                    "publication_date": null,
+                    "markdown": "[cloudstudios.co.nz](https://cloudstudios.co.nz/)"
+                  }
+                ],
+                "brand_entities": [
+                  {
+                    "type": "chat_gpt_brand_entity",
+                    "title": "Cloud Studios",
+                    "category": "local_business",
+                    "markdown": "Cloud Studios",
+                    "urls": null
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_local_businesses",
+                "rank_group": 1,
+                "rank_absolute": 4,
+                "markdown": null,
+                "items": [
+                  {
+                    "type": "chat_gpt_local_businesses_element",
+                    "title": "Cloud Studios",
+                    "description": "Coworking space",
+                    "address": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+                    "phone": "+64 9 218 8670",
+                    "reviews_count": 35,
+                    "url": "https://cloudstudios.co.nz/",
+                    "domain": "cloudstudios.co.nz",
+                    "rating": {
+                      "rating_type": "Max5",
+                      "value": 5,
+                      "votes_count": 35,
+                      "rating_max": 5
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "chat_gpt_text",
+                "rank_group": 3,
+                "rank_absolute": 5,
+                "markdown": "\n\nSources: [cloudstudios.co.nz](https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com)[cloudstudios.co.nz](https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com)[www.google.com](https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en&utm_source=chatgpt.com)\n\nThese contact details are also published on Cloud Studios' official website.",
+                "sources": [
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Cloud Studios Epsom",
+                    "snippet": null,
+                    "domain": "cloudstudios.co.nz",
+                    "url": "https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": "Cloud Studios",
+                    "publication_date": null,
+                    "markdown": null
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket)",
+                    "snippet": null,
+                    "domain": "cloudstudios.co.nz",
+                    "url": "https://cloudstudios.co.nz/book-a-tour?utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": "Cloud Studios",
+                    "publication_date": null,
+                    "markdown": null
+                  },
+                  {
+                    "type": "chat_gpt_source",
+                    "title": "Cloud Studios",
+                    "snippet": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+                    "domain": "www.google.com",
+                    "url": "https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en&utm_source=chatgpt.com",
+                    "thumbnail": null,
+                    "source_name": "google.com",
+                    "publication_date": null,
+                    "markdown": null
+                  }
+                ],
+                "brand_entities": null
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "_treg": {
+    "served_by": "dataforseo.x.ai-optimization-chat-gpt-llm-scraper-live-advanced",
+    "provider": "dataforseo",
+    "tier": "platform",
+    "outcome": "hit",
+    "tried": [
+      {
+        "endpoint_id": "dataforseo.x.ai-optimization-chat-gpt-llm-scraper-live-advanced",
+        "provider": "dataforseo",
+        "outcome": "hit",
+        "status": 200,
+        "charged_micro": 4000
+      }
+    ],
+    "charged_micro": 4000
+  }
+}
