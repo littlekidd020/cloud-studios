@@ -1,0 +1,74 @@
+{
+  "task": {
+    "id": "cc6832da-5758-4731-86f5-74992440aca1",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:45.527Z",
+    "latencyMs": 19330,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "Cloud Studios is located at:\n\nAddress: Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand.\nPhone: 09 218 8670\nInternational phone: +64 9 218 8670\nEmail: admin@cloudstudios.co.nz\nWebsite: Cloud Studios Official Website\n\nThey offer coworking desks, private offices and meeting-room facilities.\n\nGet directions and contact details",
+    "sources": [
+      {
+        "position": 1,
+        "label": "Cloud Studios | Serviced Offices & Coworking Epsom",
+        "url": "https://cloudstudios.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/contact/",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "",
+        "url": "mailto:admin@cloudstudios.co.nz",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Cloud Studios"
+      }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "**Cloud Studios** is located at:\n\n- **Address:** Level 2, 109 Great South Road, Epsom, Auckland 1051, New Zealand.\n- **Phone:** 09 218 8670\n- **International phone:** +64 9 218 8670\n- **Email:** admin@cloudstudios.co.nz\n- **Website:** [Cloud Studios Official Website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\n\nThey offer coworking desks, private offices and meeting-room facilities.\n\n[Get directions and contact details](https://cloudstudios.co.nz/contact/?utm_source=chatgpt.com)",
+    "citationPills": [
+      {
+        "url": "https://cloudstudios.co.nz/",
+        "label": "Cloud Studios | Serviced Offices & Coworking Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://cloudstudios.co.nz/contact/",
+        "label": "Cloud Studios Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "mailto:admin@cloudstudios.co.nz",
+        "label": "",
+        "domain": "",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      }
+    ]
+  }
+}

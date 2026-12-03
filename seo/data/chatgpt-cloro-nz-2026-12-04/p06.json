@@ -1,0 +1,770 @@
+{
+  "task": {
+    "id": "62a66855-f1b8-4ebb-ac93-5e2d38ed0e12",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:39.360Z",
+    "latencyMs": 42400,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "For a small business in Auckland, I'd look for a virtual office that provides three essentials:\n\nA genuine Auckland street address that you can use on your website, invoices and business correspondence.\n\nReliable mail handling – receiving letters and courier parcels, notifying you when they arrive, and forwarding or scanning them.\n\nFlexibility – ideally a month-to-month arrangement without paying for office space you don't need.\n\nThere are several good options in Auckland, ranging from budget-friendly business addresses to premium CBD locations.\n\nBest virtual office options in Auckland\n\n1. FootPrint – Britomart / CBD\n\nGood overall option\n\nFrom NZ$100/month\n\nProfessional Auckland CBD business address.\n\nMail handling and forwarding.\n\nVirtual receptionist services.\n\nMeeting rooms available.\n\nBest for a small business wanting a central, professional image without a full office.\n\nPrice advertised by provider; confirm GST and forwarding charges.\n\nFootPrint virtual office details\n\n2. The Crate Albany – North Shore\n\nGood value\n\nFrom NZ$29/week\n\nProfessional Constellation Drive address.\n\nMail and parcel handling.\n\nWeekly mail handling with forwarding, scanning or collection options.\n\nNotifications when mail and parcels arrive.\n\nMeeting rooms and reception facilities.\n\nParticularly attractive if your customers or business operations are on the North Shore.\n\nThe Crate pricing and business plan\n\n3. Servcorp – 139 Quay Street, CBD\n\nPremium option\n\nNZ$151/month\n\nPrestigious waterfront CBD address.\n\nMail and courier management.\n\nReception and office support facilities.\n\nMore comprehensive virtual office package at $279/month, including a local phone number and dedicated receptionist.\n\nA good choice if you want your business to project an established corporate image.\n\nServcorp Auckland packages and pricing\n\n4. CPSO – Central Park Serviced Offices – Greenlane / Ellerslie\n\nNZ$98/month + GST\n\nProfessional business address.\n\nPostal address services.\n\nRegistered office address.\n\nMail and courier management.\n\nDiscounted boardroom hire.\n\nWorth considering if you prefer a business address outside the CBD.\n\nNote: the provider lists mail collection through Greenlane Post Office, so clarify the collection and forwarding arrangements.\n\nCPSO virtual office services\n\n5. Regus – 155 Fanshawe Street, CBD\n\nFrom NZ$4/day\n\nProfessional CBD address.\n\nMail collection and forwarding options.\n\nOptional telephone answering.\n\nMeeting rooms and coworking facilities.\n\nOther Auckland locations available.\n\nA good option if you might eventually need occasional office access or want a recognisable international business centre.\n\nPricing varies by package and location; mail forwarding may cost extra.\n\nRegus Auckland virtual offices\n\n6. Private Box – Hobson Street, CBD\n\nRequest current pricing\n\nAuckland CBD street address.\n\nVirtual mailbox and mail receiving.\n\nCourier parcel acceptance.\n\nMail pickup and digital mailroom options.\n\nAdditional virtual office and business administration services.\n\nWorth investigating if mail management is more important than having meeting rooms or coworking access.\n\nPrivate Box website\n\nWhere they're located\n\nPrice comparison\n\nProvider\n\nAdvertised price\n\nThe Crate\n\n$29/week\n\nCPSO\n\n$98/month + GST\n\nFootPrint\n\n$100/month\n\nServcorp address package\n\n$151/month\n\nRegus\n\nFrom $4/day\n\nPrivate Box\n\nQuote required\n\nPrices are advertised figures found during research, not guaranteed quotes. Check setup fees, GST, contract terms and mail forwarding costs.\n\nImportant things to check before signing up\n\nOne thing I'd be particularly careful about in New Zealand is the distinction between a business mailing address and a registered office address.\n\nIf you intend to use the address for Companies Office registration, confirm that the provider explicitly permits this and meets the applicable New Zealand company registration requirements.\n\nI'd also ask each provider:\n\nIs mail scanned and emailed, or do you have to collect it?\n\nAre courier parcels accepted?\n\nHow much does mail forwarding cost?\n\nCan you use the address on your website, invoices and Google Business Profile?\n\nIs there a minimum contract period?\n\nAre there additional setup or administration fees?\n\nMy recommendation\n\nFor a small business that primarily needs a professional address and reliable mail handling, I'd narrow the shortlist to:\n\nFootPrint: My first choice for a straightforward CBD presence.\n\nThe Crate: My first choice if value for money and parcel handling are priorities.\n\nCPSO: Worth considering for a registered office address at a relatively straightforward monthly price.\n\nServcorp: Best if you want a more premium corporate image.\n\nOne question that would help me narrow this down:\n\nDo you specifically need the address to be your company's registered office with the NZ Companies Office, or do you just need a professional street address for your website, invoices and receiving business mail?\n\nThat distinction can make quite a difference to which provider I'd recommend.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "FootPrint virtual office details",
+        "url": "https://footprint.org.nz/services/virtual-office-services/",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "The Crate pricing and business plan",
+        "url": "https://thecrate.co.nz/locations/auckland-north-shore/plans-pricing/business-plan",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "Servcorp Auckland packages and pricing",
+        "url": "https://www.servcorp.co.nz/en/virtual-offices/prices-locations/auckland/139-quay-street/",
+        "footnote": false
+      },
+      {
+        "position": 4,
+        "label": "CPSO virtual office services",
+        "url": "https://cpso.co.nz/virtual-offices-auckland/",
+        "footnote": false
+      },
+      {
+        "position": 5,
+        "label": "Regus Auckland virtual offices",
+        "url": "https://www.regus.com/en/nz/auckland/virtual-offices",
+        "footnote": false
+      },
+      {
+        "position": 6,
+        "label": "Virtual Offices in Auckland & the Surrounding Area",
+        "url": "https://book.wezoo.com/new-zealand/auckland-region/auckland/virtual-offices",
+        "footnote": true
+      },
+      {
+        "position": 7,
+        "label": "Virtual Offices Across Auckland Region",
+        "url": "https://book.wezoo.com/new-zealand/auckland-region/virtual-offices",
+        "footnote": true
+      },
+      {
+        "position": 8,
+        "label": "Virtual Office Registration | Q Space",
+        "url": "https://qspace.co.nz/virtual-office-registration/",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "Virtual Office Auckland & Business Address — NZ$87 ($47)/mo",
+        "url": "https://virtualofficetoday.com/auckland/",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "CLOUD39",
+        "url": "https://www.cloud39.co.nz/virtual-office/",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "Pricing & Memberships | Join Flexible Workspace Solutions Today — CoastLab",
+        "url": "https://www.coastlab.co.nz/pricing-and-memberships",
+        "footnote": true
+      },
+      {
+        "position": 12,
+        "label": "Virtual Offices - MTM Office Rentals",
+        "url": "https://www.mtmofficerentals.co.nz/virtual-offices/",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "FootPrint"
+      },
+      {
+        "type": "local_business",
+        "name": "The Crate Albany"
+      },
+      {
+        "type": "local_business",
+        "name": "Servcorp"
+      },
+      {
+        "type": "local_business",
+        "name": "CPSO – Central Park Serviced Offices"
+      },
+      {
+        "type": "local_business",
+        "name": "Regus"
+      },
+      {
+        "type": "local_business",
+        "name": "Private Box"
+      }
+    ],
+    "map": [
+      {
+        "id": "ChIJFQ7ASXeayogRgd397rnykBw",
+        "provider": "bright-feed",
+        "name": "FOOTPRINT - powered by Argosy",
+        "position": 1,
+        "address": "Floor 2/23 Customs Street East, CBD, Auckland 1010, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8451641,
+        "longitude": 174.767564,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 10,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 21 221 7303",
+        "websiteUrl": "https://www.footprint.org.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id:ChIJFQ7ASXeayogRgd397rnykBw&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/8X3z8sMblWgBYPEjPEfAayL5jBJRgerECfntbxBfDgxRNIwTSFKUuErFOwsLT2f6fdKeBEs0vxrof40U8N6HkhaPPGOVApWl4TTgdS0Aa6XO4GrTR5Faj2-9viSI18ZD1yToMcDqbJPaeFFUobl43Yh2hM-2S4RiospDuehbtJ8z_sQ5jKaXPd9KOAZTli8WhO2SobOEkjYy-gSUQfo4Fg?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/tQV0Khpdurg7pieQquzVPU0_Ub_7rHTgPBQo-sB91osLw61d6vQV3EExMaUqo75SdxV1BzffT2XzmvOxarUFtRDJf39Tbf4bAetpzyLc5M7_nsS11EprA6s5vkK6cumuxDnByaU--OPL5Hph-L3t9u3WysRara25RJeBFLMY21G-rvSmKRyKzgUoe_cIf80TDjEi0d4ixSmGvg4fOC-Fp_DuxPyYV1ZBb-uBlYxSYVQ1iNpCekYWCxdVFMvXBXl6p5KK5IpIsI2xWIwsr0SebqbkSZ7GBhwiLbr-BjtvnTU"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "1700"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0830",
+          "end": "1700"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJlwNRD185DW0Rg7Z71okLHpY",
+        "provider": "bright-feed",
+        "name": "The Crate Albany",
+        "position": 2,
+        "address": "28 Constellation Drive, Rosedale, Auckland 0632, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.7476346,
+        "longitude": 174.7332362,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 322,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Corporate office",
+          "Office space rental agency",
+          "Parking lot",
+          "Virtual office rental"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 972 0626",
+        "websiteUrl": "https://thecrate.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJlwNRD185DW0Rg7Z71okLHpY&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/TOriau5gNl4zLzYOSp94wDqApE03IihhquL8aXN3YpRl5RsBiVog7jRqn6_7nz-rdkuX3YzeTGQH9TEsvHYUm8mZ9Ty6nisvwrStDeEe4N7LFLZZTfFMOM4o039vQwQ8f2xSwK61NzP6kS9MeEPW4fcgCgEfBa8mFWUOiL2dFExhCIQA_1xICJs7WA3RnCclEv2wr1jsbRa1rPrbF5uIPQ?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/c1isSKvuacr-AvsXRxrUBGizM23OzWnn0ooBYEFnWX7MbwwDKiL-TppHnC2Pc8eOxWtGeCVk3-aqQysFrID6kIsnvKw5Q7LW4IqqQuGKWx8RBXWlaDmDAqS_JJ7BzoG2cdUOC5uFJmQqSQYqqhd_QTsXM-OHme5btj0Dpu3lZiMUX_3ZdIOq3duYcXEKIY1nZXFYXH_GsGfwvqlK4QSEi1qE7GllTW4D2hoFLn0bZSzHwYL6qR8J9N03iPAlneXqRWKB1K4U7JDQxCF8OE7MPg_UBA5r44_sF7pxEbs7JjE"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "1700"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0830",
+          "end": "1700"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible parking lot",
+          "Wheelchair accessible restroom",
+          "Wheelchair accessible seating"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJyRV3oPlHDW0R3aCSdvGNV_g",
+        "provider": "bright-feed",
+        "name": "Servcorp Auckland",
+        "position": 3,
+        "address": "Level 8/139 Quay Street, Auckland CBD, Auckland 1010, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8423823,
+        "longitude": 174.7649253,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.7,
+        "reviewCount": 44,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Office space rental agency",
+          "Coworking space",
+          "Virtual office rental"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 363 2700",
+        "websiteUrl": "https://www.servcorp.co.nz/en/serviced-offices/locations/auckland/188-quay-street/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJyRV3oPlHDW0R3aCSdvGNV_g&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/tXcwR7Pe3GdZ6lZbMJxq65bYJZclBO45oOyORHa3iiILZUHEfYq7mAN9h4h7efHEJWKqRTNKiy0EJVeOtAM92TePLQLp1VfArBHSQobuVS7KFWaz69jWDxkTvHJd7_o24fDbqLFNmeWb8Rbb7WteBg_3Yicv8qVymYg4YHo6hl7Y02SyGrHy4Q0ROYc50gig0IadcfE4u9AXaWr4f1sQNw?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/4VG_O8aVj1tALRWtQK4bUHnT3PREEAbbajsDj1CFpsOHsAzLj4UZE2SIZhcwkXhQe-0ND9uLjYQqIT2mvrxNwV8muT9kAenVqtjxBaBkNpsQE1i8EN-KXuhVKGUh_HTmhrhiMf1i3cQ7J6-RDRn8N9D5wJneGdbFaYr4OzX6KPz96537JwrrAER3kE-R9-Z_5IVUbjz_iuuZ4IiBuDtVd_O24LaxXCnBtVuvSXkBWf_OeIpeGk7U--R7ZXABs7oeRx37-HK4QxOL7g6AmBWJqglftPUU29zbnVO-3kXV9Ro"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0845",
+            "end": "1715"
+          },
+          {
+            "day": 1,
+            "start": "0845",
+            "end": "1715"
+          },
+          {
+            "day": 4,
+            "start": "0845",
+            "end": "1715"
+          },
+          {
+            "day": 2,
+            "start": "0845",
+            "end": "1715"
+          },
+          {
+            "day": 3,
+            "start": "0845",
+            "end": "1715"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0845",
+          "end": "1715"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJhUhk3fxJDW0R1_ooIGh8LH0",
+        "provider": "bright-feed",
+        "name": "Shared Offices Auckland - CPSO",
+        "position": 4,
+        "address": "660/670 Great South Road, Ellerslie, Auckland 1051, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.9024279,
+        "longitude": 174.8076402,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.9,
+        "reviewCount": 8,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 274 761 009",
+        "websiteUrl": "https://cpso.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJhUhk3fxJDW0R1_ooIGh8LH0&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/RKW728GGwQOvlrKg4UmAgd6ZZips7foNc9Bdv33AdeErNshklU56wm56wvKrYu4ZhwWOqpBaYdUeGZQ4TXR8o2oaNZGIJBBQLMROIH42gs5Cyfk7aXLXsJfbgd3CdQiP1CmCqeHw8ECizfdC0i3rHahkbQUiNao3MyGj90N4wu3QgnYo0sypreKzKH23eyXh9dt1GDn8AjkA2GJEwrFuDA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/Dy2vsVaFoOOUyexFGbWp5acSEMashkkb8bGDHU5UJI5oyzQoGPur-Be9VkTADJbcnPjd22xUjycuVGhG3j0x1nL0b7s3hkR3IcVoVth2h10u1KigiY86QDF_16PD1JrJlvg8AHe5Q2Kn82zb083Gw_N2vLk4N7WTUxQHDx-_46MPgYUIi3tZDg2nvj-WLbD5GjNJ4obiWtI_n3U7DMNVtWgcFPMW6Ifr7aVp-Vk54YxtP1sQ0pJpWlgi106--YbP8_DsZG5LdA9P_fqGN9V5QWGpCDfGVkSY_PIw7UNjJfE"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "2000"
+          },
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "2000"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "2000"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "2000"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "2000"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "2000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0800",
+          "end": "2000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJ3d2_bI9HDW0R7lDFoQMkluA",
+        "provider": "bright-feed",
+        "name": "Regus - Auckland, 155 Fanshawe Street",
+        "position": 5,
+        "address": "155 Fanshawe Street, Auckland CBD, Auckland 1010, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8451686,
+        "longitude": 174.7546697,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.9,
+        "reviewCount": 16,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Office space rental agency",
+          "Business center",
+          "Coworking space",
+          "Virtual office rental"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 802 0402",
+        "websiteUrl": "https://www.regus.com/en/nz/5525?utm_source=google_uberall&utm_medium=places&utm_campaign=uberall&utm_content=uberall",
+        "providerUrl": "https://www.google.com/maps/place/Regus+-+Auckland,+155+Fanshawe+Street/@-36.8451686,174.7546697,17z/data=!3m1!4b1!4m6!3m5!1s0x6d0d478f6cbfdddd:0xe0962403a1c550ee!8m2!3d-36.8451686!4d174.7546697!16s%2Fg%2F11kl9ct75c?hl=en&entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/Q-7a1TmKqtuWuQTEs1Ed-JLSLMjnJrqhu9OBORAQ4fL-6G9mwm4dWNfZr6GF94q6AxMKSMwTd10wwY9F_pwAevEY9nCexlU5PDKur4kusQLVCIg_7Azfw3VeAJ2dVw5sh5a7GiiBa1msrZKX5KV3WuiSvu__DKkuPVQL4GU3CNsHpDgvPCTXduh4wLzvLO29uHWfgUeO_v2_eQmRgoXihw?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/n9B8gYhOW8xAXjPw3KGgIgrZPxqOhtQkOJ9dLe15aMYPVS_omGvmygIUGGQbZ1SdrvnWGDuk7NFa9EVo2iWFzD2TyNFNo4LYraKQM0V_Q3YpwKRY5uz7b5rFvTW4iZhH7CpaHUbmbp-L2-5pxsr9vnf_Tg46fzuCDOyIU5SgqP30N4kACwjQtJMALLS3hVYVyPFwtUVlt7bM5nPYxOcMomBfKOEUxgJkPJB32l-fOf4WCxI1PPsY8XuaqLgaS45xbVrag7cjrTJ_A870mvDtI05lp-MrauOph6JgYt5TeSw"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJldep-_tHDW0R2ZD4Sc8y8RE",
+        "provider": "bright-feed",
+        "name": "Private Box Limited",
+        "position": 6,
+        "address": "Ground Floor/26A Hobson Street, Auckland CBD, Auckland 1010, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8458089,
+        "longitude": 174.7628407,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.5,
+        "reviewCount": 8,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Mailbox rental service"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 800 122 335",
+        "websiteUrl": "https://www.privatebox.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/Private+Box+Limited/@-36.8458089,174.7628407,17z/data=!3m1!4b1!4m6!3m5!1s0x6d0d47fbfba9d795:0x11f132cf49f890d9!8m2!3d-36.8458089!4d174.7628407!16s%2Fg%2F1trc543k?hl=en&entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/pibXQ_NvmBGbn4Xa0Ch-4L_d1YGEXP1T1JwfXIPOX9lxFlIC1Ct5rjZzmkknldpMqMYo_xwHst3MsRKO0_zWE8QgSev0F_afGoDMyU3CQsIG7iHFKXSTMaLXfp2cM2jJgPcCZzb2d_K0se0Gdh7y2Di6NfO3-_R7sZkXwPl_E9Hg5PWzaXWiL9EmC3ndPyMvw9yKpBT0kWWQD0igmXDQgw?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/Cbkc85ePtsDL9pRfKV0u69Fy8EJkv54ETM9QWeUR1RSQr3KTW4f2nTjLOW2ToAi9mEqry2grSFyc2wppPQVzyh6t1dDPkWDgHOPBmCQwvYWCihgcmVlt9UuPAnKoN8Nl10TMBXQXlqDo43AHNsHpTgkFHeafHGT4PzK3Rrcdyl-y-Hawjlg8haDmewfCnxhg6oNxczjvwY12fdtLt2UaHgw4nnGZK8P19v0RG2zgrsmFms9k42Sn7zpWn4c6y0FlTlwSNDvvGLckbx3jM1_30Lvn-Hh9QXm9lpnb42PRnPk"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "1000",
+            "end": "1400"
+          },
+          {
+            "day": 1,
+            "start": "1000",
+            "end": "1400"
+          },
+          {
+            "day": 4,
+            "start": "1000",
+            "end": "1400"
+          },
+          {
+            "day": 2,
+            "start": "1000",
+            "end": "1400"
+          },
+          {
+            "day": 3,
+            "start": "1000",
+            "end": "1400"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "1000",
+          "end": "1400"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": null,
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "For a small business in Auckland, I'd look for a virtual office that provides three essentials:\n\n1. A genuine Auckland street address that you can use on your website, invoices and business correspondence.\n2. Reliable mail handling – receiving letters and courier parcels, notifying you when they arrive, and forwarding or scanning them.\n3. Flexibility – ideally a month-to-month arrangement without paying for office space you don't need.\n\nThere are several good options in Auckland, ranging from budget-friendly business addresses to premium CBD locations.\n\n## Best virtual office options in Auckland\n\n1. FootPrint – Britomart / CBD\n\nGood overall option\n\n## From NZ$100/month\n\n- Professional Auckland CBD business address.\n- Mail handling and forwarding.\n- Virtual receptionist services.\n- Meeting rooms available.\n\nBest for a small business wanting a central, professional image without a full office.\n\nPrice advertised by provider; confirm GST and forwarding charges.\n\n[FootPrint virtual office details](https://footprint.org.nz/services/virtual-office-services/?utm_source=chatgpt.com)\n\n2. The Crate Albany – North Shore\n\nGood value\n\n## From NZ$29/week\n\n- Professional Constellation Drive address.\n- Mail and parcel handling.\n- Weekly mail handling with forwarding, scanning or collection options.\n- Notifications when mail and parcels arrive.\n- Meeting rooms and reception facilities.\n\nParticularly attractive if your customers or business operations are on the North Shore.\n\n[The Crate pricing and business plan](https://thecrate.co.nz/locations/auckland-north-shore/plans-pricing/business-plan?utm_source=chatgpt.com)\n\n3. Servcorp – 139 Quay Street, CBD\n\nPremium option\n\n## NZ$151/month\n\n- Prestigious waterfront CBD address.\n- Mail and courier management.\n- Reception and office support facilities.\n- More comprehensive virtual office package at $279/month, including a local phone number and dedicated receptionist.\n\nA good choice if you want your business to project an established corporate image.\n\n[Servcorp Auckland packages and pricing](https://www.servcorp.co.nz/en/virtual-offices/prices-locations/auckland/139-quay-street/?utm_source=chatgpt.com)\n\n4. CPSO – Central Park Serviced Offices – Greenlane / Ellerslie\n\n## NZ$98/month + GST\n\n- Professional business address.\n- Postal address services.\n- Registered office address.\n- Mail and courier management.\n- Discounted boardroom hire.\n\nWorth considering if you prefer a business address outside the CBD.\n\nNote: the provider lists mail collection through Greenlane Post Office, so clarify the collection and forwarding arrangements.\n\n[CPSO virtual office services](https://cpso.co.nz/virtual-offices-auckland/?utm_source=chatgpt.com)\n\n5. Regus – 155 Fanshawe Street, CBD\n\n## From NZ$4/day\n\n- Professional CBD address.\n- Mail collection and forwarding options.\n- Optional telephone answering.\n- Meeting rooms and coworking facilities.\n- Other Auckland locations available.\n\nA good option if you might eventually need occasional office access or want a recognisable international business centre.\n\nPricing varies by package and location; mail forwarding may cost extra.\n\n[Regus Auckland virtual offices](https://www.regus.com/en/nz/auckland/virtual-offices?utm_source=chatgpt.com)\n\n6. Private Box – Hobson Street, CBD\n\n## Request current pricing\n\n- Auckland CBD street address.\n- Virtual mailbox and mail receiving.\n- Courier parcel acceptance.\n- Mail pickup and digital mailroom options.\n- Additional virtual office and business administration services.\n\nWorth investigating if mail management is more important than having meeting rooms or coworking access.\n\n[Private Box website](https://www.privatebox.co.nz/?utm_source=chatgpt.com)\n\n## Where they're located\n\n## Price comparison\n\n| Provider | Advertised price |\n| --- | --- |\n| The Crate | $29/week |\n| CPSO | $98/month + GST |\n| FootPrint | $100/month |\n| Servcorp address package | $151/month |\n| Regus | From $4/day |\n| Private Box | Quote required |\n\nPrices are advertised figures found during research, not guaranteed quotes. Check setup fees, GST, contract terms and mail forwarding costs.\n\n## Important things to check before signing up\n\nOne thing I'd be particularly careful about in New Zealand is the distinction between a business mailing address and a registered office address.\n\nIf you intend to use the address for Companies Office registration, confirm that the provider explicitly permits this and meets the applicable New Zealand company registration requirements.\n\nI'd also ask each provider:\n\n- Is mail scanned and emailed, or do you have to collect it?\n- Are courier parcels accepted?\n- How much does mail forwarding cost?\n- Can you use the address on your website, invoices and Google Business Profile?\n- Is there a minimum contract period?\n- Are there additional setup or administration fees?\n\n## My recommendation\n\nFor a small business that primarily needs a professional address and reliable mail handling, I'd narrow the shortlist to:\n\n- FootPrint: My first choice for a straightforward CBD presence.\n- The Crate: My first choice if value for money and parcel handling are priorities.\n- CPSO: Worth considering for a registered office address at a relatively straightforward monthly price.\n- Servcorp: Best if you want a more premium corporate image.\n\nOne question that would help me narrow this down:\n\nDo you specifically need the address to be your company's registered office with the NZ Companies Office, or do you just need a professional street address for your website, invoices and receiving business mail?\n\nThat distinction can make quite a difference to which provider I'd recommend.",
+    "citationPills": [
+      {
+        "url": "https://footprint.org.nz/services/virtual-office-services/",
+        "label": "FootPrint virtual office details",
+        "domain": "footprint.org.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://thecrate.co.nz/locations/auckland-north-shore/plans-pricing/business-plan",
+        "label": "The Crate pricing and business plan",
+        "domain": "thecrate.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "https://www.servcorp.co.nz/en/virtual-offices/prices-locations/auckland/139-quay-street/",
+        "label": "Servcorp Auckland packages and pricing",
+        "domain": "servcorp.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      },
+      {
+        "url": "https://cpso.co.nz/virtual-offices-auckland/",
+        "label": "CPSO virtual office services",
+        "domain": "cpso.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 4
+      },
+      {
+        "url": "https://www.regus.com/en/nz/auckland/virtual-offices",
+        "label": "Regus Auckland virtual offices",
+        "domain": "regus.com",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 5
+      },
+      {
+        "url": "https://book.wezoo.com/new-zealand/auckland-region/auckland/virtual-offices",
+        "label": "Virtual Offices in Auckland & the Surrounding Area",
+        "domain": "book.wezoo.com",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 6
+      },
+      {
+        "url": "https://book.wezoo.com/new-zealand/auckland-region/virtual-offices",
+        "label": "Virtual Offices Across Auckland Region",
+        "domain": "book.wezoo.com",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 7
+      },
+      {
+        "url": "https://qspace.co.nz/virtual-office-registration/",
+        "label": "Virtual Office Registration | Q Space",
+        "domain": "qspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 8
+      },
+      {
+        "url": "https://virtualofficetoday.com/auckland/",
+        "label": "Virtual Office Auckland & Business Address — NZ$87 ($47)/mo",
+        "domain": "virtualofficetoday.com",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 9
+      },
+      {
+        "url": "https://www.cloud39.co.nz/virtual-office/",
+        "label": "CLOUD39",
+        "domain": "cloud39.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 10
+      },
+      {
+        "url": "https://www.coastlab.co.nz/pricing-and-memberships",
+        "label": "Pricing & Memberships | Join Flexible Workspace Solutions Today — CoastLab",
+        "domain": "coastlab.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 10,
+        "position": 11
+      },
+      {
+        "url": "https://www.mtmofficerentals.co.nz/virtual-offices/",
+        "label": "Virtual Offices - MTM Office Rentals",
+        "domain": "mtmofficerentals.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 11,
+        "position": 12
+      }
+    ]
+  }
+}

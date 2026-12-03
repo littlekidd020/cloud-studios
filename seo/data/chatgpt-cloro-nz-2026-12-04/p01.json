@@ -1,0 +1,501 @@
+{
+  "task": {
+    "id": "11d2054e-05dd-4c0f-8bc1-b15b3f4dec18",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:02:07.715Z",
+    "latencyMs": 24181,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 7,
+    "creditsCharged": 7
+  },
+  "response": {
+    "model": null,
+    "text": "For a quiet coworking space around Newmarket, Epsom and central Auckland, I'd prioritise places with dedicated desks, a calmer working environment and reliable parking rather than busy, café-style coworking.\n\nI've found three particularly promising options.\n\nBest options\n\n1. Cloud Studios\n\nBest for quiet work\n\n109 Great South Road, Epsom\n\nSpecifically designed for calm, focused work.\n\nOn-site parking available by arrangement.\n\nDedicated desks from $300 + GST/month.\n\nPrivate offices and meeting rooms.\n\nPhone: 09 218 8670\n\nWebsite and enquiries\n\n2. Spaces – 110 Carlton Gore Road\n\nNewmarket / Grafton\n\nProfessional coworking environment.\n\nDay-desk options advertised from NZ$18/day.\n\nFlexible coworking and private offices.\n\nParking options need confirming before booking.\n\nView workspace and pricing\n\nExplore day-desk booking\n\n3. QB Studios – Newmarket\n\n2 Morgan Street, Newmarket\n\nBoutique, design-led workspace.\n\nPrivate studios and offices.\n\nGood option if you prefer a more professional studio atmosphere.\n\nConfirm parking availability and costs.\n\nPhone: 027 221 7480\n\nLocation map\n\nMy recommendation\n\nI'd start with Cloud Studios in Epsom. It seems the closest match to your request because quiet working is part of its core offering, and it has on-site parking.\n\nOne important distinction: Cloud Studios and QB Studios are more suited to dedicated workspace arrangements, while Spaces is worth investigating if you only need occasional desk access.\n\nOne question to narrow it down\n\nAre you looking for somewhere you can use just for a day at a time, or somewhere you can work regularly (2–5 days per week)?\n\nThat will help me narrow this down to places with the best combination of quietness, parking and value.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "Explore day-desk booking",
+        "url": "https://liquidspace.com/nz/auckland/auckland/spaces-110-carlton-gore-rd/day-desk",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "View workspace and pricing",
+        "url": "https://www.regus.com/en/nz/manukau-city/coworking",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "Coworking report WEB",
+        "url": "https://assets.sharedspace.co.nz/downloads/Sharedspace_Coworking_%20Report_Online_%202024.pdf#page=13",
+        "footnote": true
+      },
+      {
+        "position": 4,
+        "label": "Shared Office Space Newmarket • Broadway Burrows",
+        "url": "https://broadwayburrows.nz/",
+        "footnote": true
+      },
+      {
+        "position": 5,
+        "label": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket) | Cloud Studios",
+        "url": "https://cloudstudios.co.nz/book-a-tour",
+        "footnote": true
+      },
+      {
+        "position": 6,
+        "label": "Flexible Workspace | Co-Working Spaces Auckland CBD | FootPrint",
+        "url": "https://footprint.org.nz/",
+        "footnote": true
+      },
+      {
+        "position": 7,
+        "label": "Spaces, 110 Carlton Gore Rd, 1023 | Auckland | NearU",
+        "url": "https://nearu.io/listings/110-carlton-gore-rd-vchcds",
+        "footnote": true
+      },
+      {
+        "position": 8,
+        "label": "Sharedspace",
+        "url": "https://sharedspace.co.nz/spaces/detail/meeting-space/auckland/3924/heritage-meeting-space-epsom",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "Coworking & Shared Office Space Auckland | Thinkspace",
+        "url": "https://thinkspace.nz/",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "Grafton Office Space Auckland | 33 Boston Road | Thinkspace",
+        "url": "https://thinkspace.nz/grafton/",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "Car Parking – Workshop Space | Boardroom | Meeting Room | Newmarket | 1a George Street",
+        "url": "https://workshopspace.co.nz/parking-at-boardroom-at-business-action/",
+        "footnote": true
+      },
+      {
+        "position": 12,
+        "label": "109 Great South Road, Auckland, 1051 - Office For Lease | Office Hub",
+        "url": "https://www.office-hub.com/nz/properties/109-great-south-road-auckland-auckland-a0vQg00000aZfgHIAS?workspaceType=coworking-space",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Cloud Studios"
+      },
+      {
+        "type": "local_business",
+        "name": "Spaces – 110 Carlton Gore Road"
+      },
+      {
+        "type": "local_business",
+        "name": "QB Studios – Newmarket"
+      }
+    ],
+    "map": [
+      {
+        "id": "ChIJ5-zcQxZJDW0Rg-FxiSvi2cY",
+        "provider": "bright-feed",
+        "name": "Cloud Studios",
+        "position": 1,
+        "address": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8844193,
+        "longitude": 174.7862103,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 35,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 218 8670",
+        "websiteUrl": "https://cloudstudios.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/aBDLuuSXgdgUgkAqjHhz2dgb6XTV9YQI0NLJ92q9z93UIelkNNgVn9ffwVrtArMhq8akTV3M-qk3UOgCQ3tbS2eRIO6aHKShIkkQuTogOb8RIgdQfiMr4F0aTkp_itp_8EwSOl2PN9ytQGkZRKzrPwIq5RJro0h144v5ZOz8DQIKaHlsUGycJc_KGAYDZMgSj3k3zr2kX40FZj_hrSNVAA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/WtQPfNQjip8gVHJoTqAfFRF6TzDnqkIBDv3SQYTNJOMb_URJz5AUwuXDrKnsdQAcfnoEpCnW6kzJpK7SSh4nKjUEVzTQJ19Bk9-zR09N8vJgoztefXqxD0K5-xBzgU1TUw018OqVBQCKpEyq6rUj6lwga1ybk8pYOGOICgEUpK64XcRQ247Lg2td4WZ_CYW6OlbesZYjd5SsP7YEr_wfAY1uGk2Bkk9MRQwA9YuJ3jRbN8peq5toAUNUsiP8LM-oIz8idpOEY9wFaxtEa7a5cMlXVS2jTO7lSnXNgaDFfHA"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "0200"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0800",
+          "end": "0200"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJf4JGD1tJDW0RWO-30lzb1dM",
+        "provider": "bright-feed",
+        "name": "Spaces Carlton Gore Rd",
+        "position": 2,
+        "address": "110 Carlton Gore Road, Newmarket, Auckland 1023, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8651151,
+        "longitude": 174.7769416,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.9,
+        "reviewCount": 19,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center",
+          "Business to business service",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 800 555 703",
+        "websiteUrl": "https://www.spacesworks.com/en/nz/5984?utm_source=google_uberall&utm_medium=places&utm_campaign=uberall&utm_content=uberall",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJf4JGD1tJDW0RWO-30lzb1dM&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/0OwDv7VE0ANA_ly5hW65Wq-43qHut2z4u9ftxUvATw4jghcs8waZn2d6iTTgQ26PHuiLhAtS-_49uoCt-5MPmnV34G0EeuK0N6WgenWBJtSpvNnQrTjSxgKmeCvkaULL13T9bEXwUFooqzSnXPWwHk3ArPb9jVxN-dSxwq04-gdY9_i0nPoWtqyIK0rU2oWXAQ9m6nduf9kVHTCmLExTMA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/p-jXJsv2BQyrh5C5tyFhx9VAumjYUOC-Z8iVzyL5nxcJdtvqcTr3CuloVDanatBunBkH0G2YRWAv04qM08s-ulgCGoCisYIhgjb39OTFKOBLW_6OazHRlcWnKz9ifvmM3lmM3NKGYjHidWkCmnWULtjD9Yuh4f9GAx928eULTBcQMmijuD4dFV2LI31vugWWCrMGMGkvJeLRIZACGLXm4oUIONf9ap6Hjq9_m5emljgnqyYiTDPOb2ftNDvV2ilpImGXhpznB0fuN1a8LiJJT7wqIhsjXNfTzws9-3Sgrbk"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJxdIp5ENJDW0Rv3E485h30IE",
+        "provider": "bright-feed",
+        "name": "Qb Studios - Newmarket",
+        "position": 3,
+        "address": "2 Morgan Street, Newmarket, Auckland 1023, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8649001,
+        "longitude": 174.776392,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 1,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 27 221 7480",
+        "websiteUrl": "http://qbstudios.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJxdIp5ENJDW0Rv3E485h30IE&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/Lj333KVvxtDc7rhTgesqwq_OrYcCArfqJ5ELe1SHa2zORg-3Fn7BQYvPp4UPJcGVsgn_IeL18jOAajq3pdkgNbFQyEWTQHKhOJq2GTBKSvK-96vQwMFPKkP5pkxmXk6UivpvJY3rh1TGng8VQgpQFxAEfndNCaNq73A_i4g69CJnBJg0krDsHca6JxJeHVv213sQIABw5ptMe62rlp4pMA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/QqJZxRN6EMS9voZw6QeEApnyaYxmP0orW2SjTACNqRdC6N68-lrI5eexvWxEMYkK_veFvf7eU6Va6WhBAgLELhJ5VWbpkQVMlRnlAinwwDAjj2yJB8ifRmPUkDcDcne8r5CHaF6D65JiMt_RlRCeeAOyOpAvI6w0ptY3Hz37oS5m00Lg7SEBJDpTD9cvsQObfeIZRvWnT3EyeTYAoHF6FAZiAm7LfLAUKztFqSLBUxt7Rh6F_4D0X2KKb_NJbHpEBqjN-3kPQY6_oia2xmRcZWobfbuTtHgB7GidO-9XB18"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0900",
+            "end": "1700"
+          },
+          {
+            "day": 1,
+            "start": "0900",
+            "end": "1700"
+          },
+          {
+            "day": 4,
+            "start": "0900",
+            "end": "1700"
+          },
+          {
+            "day": 2,
+            "start": "0900",
+            "end": "1700"
+          },
+          {
+            "day": 3,
+            "start": "0900",
+            "end": "1700"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0900",
+          "end": "1700"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible parking lot"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "For a quiet coworking space around Newmarket, Epsom and central Auckland, I'd prioritise places with dedicated desks, a calmer working environment and reliable parking rather than busy, café-style coworking.\n\nI've found three particularly promising options.\n\n## Best options\n\n1. Cloud Studios\n\nBest for quiet work\n\n109 Great South Road, Epsom\n\n- Specifically designed for calm, focused work.\n- On-site parking available by arrangement.\n- Dedicated desks from $300 + GST/month.\n- Private offices and meeting rooms.\n\nPhone: 09 218 8670\n\n[Website and enquiries](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\n\n2. Spaces – 110 Carlton Gore Road\n\nNewmarket / Grafton\n\n- Professional coworking environment.\n- Day-desk options advertised from NZ$18/day.\n- Flexible coworking and private offices.\n- Parking options need confirming before booking.\n\n[View workspace and pricing](https://www.regus.com/en/nz/manukau-city/coworking?utm_source=chatgpt.com)\n\n[Explore day-desk booking](https://liquidspace.com/nz/auckland/auckland/spaces-110-carlton-gore-rd/day-desk?utm_source=chatgpt.com)\n\n3. QB Studios – Newmarket\n\n2 Morgan Street, Newmarket\n\n- Boutique, design-led workspace.\n- Private studios and offices.\n- Good option if you prefer a more professional studio atmosphere.\n- Confirm parking availability and costs.\n\nPhone: 027 221 7480\n\n## Location map\n\n## My recommendation\n\nI'd start with Cloud Studios in Epsom. It seems the closest match to your request because quiet working is part of its core offering, and it has on-site parking.\n\nOne important distinction: Cloud Studios and QB Studios are more suited to dedicated workspace arrangements, while Spaces is worth investigating if you only need occasional desk access.\n\n## One question to narrow it down\n\nAre you looking for somewhere you can use just for a day at a time, or somewhere you can work regularly (2–5 days per week)?\n\nThat will help me narrow this down to places with the best combination of quietness, parking and value.",
+    "searchQueries": [],
+    "mapSearchQueries": [],
+    "citationPills": [
+      {
+        "url": "https://liquidspace.com/nz/auckland/auckland/spaces-110-carlton-gore-rd/day-desk",
+        "label": "Explore day-desk booking",
+        "domain": "liquidspace.com",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://www.regus.com/en/nz/manukau-city/coworking",
+        "label": "View workspace and pricing",
+        "domain": "regus.com",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "https://assets.sharedspace.co.nz/downloads/Sharedspace_Coworking_%20Report_Online_%202024.pdf#page=13",
+        "label": "Coworking report WEB",
+        "domain": "assets.sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      },
+      {
+        "url": "https://broadwayburrows.nz/",
+        "label": "Shared Office Space Newmarket • Broadway Burrows",
+        "domain": "broadwayburrows.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 4
+      },
+      {
+        "url": "https://cloudstudios.co.nz/book-a-tour",
+        "label": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket) | Cloud Studios",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 5
+      },
+      {
+        "url": "https://footprint.org.nz/",
+        "label": "Flexible Workspace | Co-Working Spaces Auckland CBD | FootPrint",
+        "domain": "footprint.org.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 6
+      },
+      {
+        "url": "https://nearu.io/listings/110-carlton-gore-rd-vchcds",
+        "label": "Spaces, 110 Carlton Gore Rd, 1023 | Auckland | NearU",
+        "domain": "nearu.io",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 7
+      },
+      {
+        "url": "https://sharedspace.co.nz/spaces/detail/meeting-space/auckland/3924/heritage-meeting-space-epsom",
+        "label": "Sharedspace",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 8
+      },
+      {
+        "url": "https://thinkspace.nz/",
+        "label": "Coworking & Shared Office Space Auckland | Thinkspace",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 9
+      },
+      {
+        "url": "https://thinkspace.nz/grafton/",
+        "label": "Grafton Office Space Auckland | 33 Boston Road | Thinkspace",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 10
+      },
+      {
+        "url": "https://workshopspace.co.nz/parking-at-boardroom-at-business-action/",
+        "label": "Car Parking – Workshop Space | Boardroom | Meeting Room | Newmarket | 1a George Street",
+        "domain": "workshopspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 10,
+        "position": 11
+      },
+      {
+        "url": "https://www.office-hub.com/nz/properties/109-great-south-road-auckland-auckland-a0vQg00000aZfgHIAS?workspaceType=coworking-space",
+        "label": "109 Great South Road, Auckland, 1051 - Office For Lease | Office Hub",
+        "domain": "office-hub.com",
+        "type": "groupedWebpage",
+        "citationPillId": 11,
+        "position": 12
+      }
+    ]
+  }
+}

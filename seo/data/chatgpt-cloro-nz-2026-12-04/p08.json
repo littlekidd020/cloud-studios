@@ -1,0 +1,840 @@
+{
+  "task": {
+    "id": "fe07a7f5-9147-4cbb-97fb-fb09adcbf093",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:42.657Z",
+    "latencyMs": 40190,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "If your priority is quiet, concentration and getting a serious amount of work done, rather than networking, events and a buzzy startup atmosphere, I'd narrow Auckland's coworking options considerably.\n\nMy strongest picks are Textile Lofts, Cloud Studios and Sinclair House. I'd also consider Thinkspace, particularly if you want a more established coworking operator with designated quiet zones.\n\nBest Auckland coworking spaces for focused work\n\n1. Textile Lofts – Parnell\n\nBest overall for quiet coworking\n\nTextile Lofts\n\nBoutique, private-membership workspace.\n\nMore intimate than a large coworking operation.\n\nDedicated desks, private offices and meeting rooms.\n\nPhone pods for private calls.\n\nA design-conscious environment that feels professional rather than socially busy.\n\nWhy I'd choose it: It seems to offer the best balance of a calm working environment, professional facilities and a smaller community.\n\nLocation: 1 Kenwyn Street, Parnell.\n\n2. Cloud Studios – Epsom\n\nBest for deep concentration\n\nCloud Studios\n\nIndependent coworking and serviced-office space.\n\nParticularly strong reputation for being quiet and professional.\n\nSuitable for writing, research, consulting and uninterrupted laptop work.\n\nPrivate office options if you need greater separation.\n\nWhy I'd choose it: Its work-first atmosphere sounds much closer to a traditional professional office than a social coworking club.\n\nLocation: Level 2, 109 Great South Road, Epsom.\n\n3. Sinclair House – Eden Terrace\n\nSinclair House\n\nBoutique coworking environment.\n\nFlexible desk memberships and private studios.\n\nMeeting rooms and professional facilities.\n\nParticularly positive feedback about its peaceful, mellow atmosphere.\n\nWhy I'd choose it: A good middle ground if you want some company around you without being surrounded by constant social activity.\n\nOne consideration: private call facilities may be more limited at busy times.\n\nLocation: 3 Glenside Crescent, Eden Terrace.\n\n4. Thinkspace Downtown – Auckland CBD\n\nThinkspace Downtown\n\nDedicated workstations rather than relying entirely on hot-desking.\n\nAcoustic treatments and designated quiet zones.\n\nFibre internet, meeting rooms and ergonomic desks.\n\nNear Britomart and Commercial Bay.\n\nWhy I'd choose it: A good option if you want a polished, professional office environment with some separation between focused work and collaboration.\n\nThe atmosphere is still relatively energetic, so I'd ask to see the quiet zone before committing.\n\nLocation: 136 Customs Street West, CBD.\n\n5. O3 – Newmarket\n\nBest for genuinely quiet solo work\n\nO3\n\nMore of a dedicated study café than conventional coworking.\n\nLibrary-like atmosphere.\n\nDesigned around quiet individual work.\n\nGood for reading, writing, studying and laptop work.\n\nLess suited to calls and meetings.\n\nWhy I'd choose it: If you don't actually need an office membership and simply want somewhere peaceful to concentrate, this could be one of the best options.\n\nLocation: 104 Carlton Gore Road, Newmarket.\n\nMy comparison\n\nWorkspace\n\nQuiet-work suitability\n\nAtmosphere\n\nTextile Lofts\n\nExcellent\n\nBoutique, professional\n\nCloud Studios\n\nExcellent\n\nQuiet, office-like\n\nSinclair House\n\nVery good\n\nSmall, relaxed\n\nThinkspace Downtown\n\nGood\n\nModern, professional\n\nO3\n\nExcellent\n\nLibrary-like, informal\n\nMy recommendation\n\nI'd prioritise these three:\n\nTextile Lofts – best overall coworking experience if you want a quiet, attractive, professional environment.\n\nCloud Studios – best if uninterrupted concentration is your number-one priority.\n\nSinclair House – best if you want a little atmosphere without the hustle of a busy coworking community.\n\nOne thing I'd be careful about: many coworking spaces advertise themselves as quiet but have quite active social calendars, communal events and open-plan layouts. I'd arrange a trial day and visit during normal working hours before signing up.\n\nA question that would help narrow it down\n\nAre you looking for somewhere in Auckland CBD, or would you be happy with somewhere in Parnell, Newmarket, Epsom or the inner suburbs?\n\nThat would help me narrow this to the three quietest actual spaces, rather than simply the most popular coworking venues.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "",
+        "url": "http://www.textilelofts.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 2,
+        "label": "",
+        "url": "https://www.o3space.org/",
+        "footnote": true
+      },
+      {
+        "position": 3,
+        "label": "",
+        "url": "https://cloudstudios.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 4,
+        "label": "",
+        "url": "http://www.sinclairhouse.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 5,
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "footnote": true
+      },
+      {
+        "position": 6,
+        "label": "Downtown Coworking Space Auckland CBD | Thinkspace",
+        "url": "https://thinkspace.nz/downtown/",
+        "footnote": true
+      },
+      {
+        "position": 7,
+        "label": "Sinclair House - Symonds St",
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/10720/sinclair-house-symonds-st",
+        "footnote": true
+      },
+      {
+        "position": 8,
+        "label": "aireio: 10 Best Coworking Spaces in Auckland",
+        "url": "https://aireio.com/cities/new-zealand/auckland/best-coworking",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "Another Studio | Kingsland, Auckland",
+        "url": "https://anotherstudio.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "Coworking report WEB",
+        "url": "https://assets.sharedspace.co.nz/downloads/Sharedspace_Coworking_%20Report_Online_%202024.pdf#page=13",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "The Shelf | NZ Remote",
+        "url": "https://nzremote.com/cafes/the-shelf",
+        "footnote": true
+      },
+      {
+        "position": 12,
+        "label": "O3",
+        "url": "https://o3space.org/",
+        "footnote": true
+      },
+      {
+        "position": 13,
+        "label": "Palm Space - Co-working and Office Suites | spacebly",
+        "url": "https://spacebly.com/office/palm-space-co-working-and-office-suites",
+        "footnote": true
+      },
+      {
+        "position": 14,
+        "label": "Frequently Asked Questions | Thinkspace Coworking Auckland",
+        "url": "https://thinkspace.nz/faq/",
+        "footnote": true
+      },
+      {
+        "position": 15,
+        "label": "Morningside Coworking Space Auckland | Thinkspace",
+        "url": "https://thinkspace.nz/morningside/",
+        "footnote": true
+      },
+      {
+        "position": 16,
+        "label": "Aireio: 10 Best Coworking Spaces in Auckland",
+        "url": "https://www.aireio.com/cities/new-zealand/auckland/best-coworking",
+        "footnote": true
+      },
+      {
+        "position": 17,
+        "label": "Shared working space - AF",
+        "url": "https://www.alliance-francaise.co.nz/media/website_pages/resources-and-services/facilities-rental/Shared-working-space-AF-%281%29.pdf#page=2",
+        "footnote": true
+      },
+      {
+        "position": 18,
+        "label": "BizDojo, Auckland BizDojo - PLN",
+        "url": "https://www.plngroup.co.nz/bizdojo-pods",
+        "footnote": true
+      },
+      {
+        "position": 19,
+        "label": "any place to take a meeting 3x/week at 7am?",
+        "url": "https://www.reddit.com/r/auckland/comments/1s80et8/any_place_to_take_a_meeting_3xweek_at_7am/",
+        "footnote": true
+      },
+      {
+        "position": 20,
+        "label": "The Top Auckland Coworking Spaces",
+        "url": "https://www.sharedspace.co.nz/blog/760-top-16-auckland-coworking-spaces.html",
+        "footnote": true
+      },
+      {
+        "position": 21,
+        "label": "A Guide to Auckland's Coworking Scene",
+        "url": "https://www.sharedspace.co.nz/blog/863-a-guide-to-auckland-coworking.html",
+        "footnote": true
+      },
+      {
+        "position": 22,
+        "label": "A guide to the best coworking spaces in Auckland, NZ",
+        "url": "https://www.wisemove.co.nz/post/a-guide-to-the-best-coworking-spaces-in-auckland-new-zealand",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Textile Lofts"
+      },
+      {
+        "type": "local_business",
+        "name": "Cloud Studios"
+      },
+      {
+        "type": "local_business",
+        "name": "Sinclair House"
+      },
+      {
+        "type": "local_business",
+        "name": "Thinkspace Downtown"
+      },
+      {
+        "type": "local_business",
+        "name": "O3"
+      }
+    ],
+    "map": [
+      {
+        "id": "ChIJkYfECB5JDW0RL_qYYcYRgoo",
+        "provider": "bright-feed",
+        "name": "Textile Lofts",
+        "position": 1,
+        "address": "level 4/1 Kenwyn Street, Parnell, Auckland 1052, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.850563,
+        "longitude": 174.7827249,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.9,
+        "reviewCount": 52,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 218 4995",
+        "websiteUrl": "http://www.textilelofts.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJkYfECB5JDW0RL_qYYcYRgoo&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/7mG8QL5ohsAG4_F9hE7g_FfmhhWPBnl0he9At6isvonJXH7fIBBWOX04roa7teGHl3yG6qIN48d9Ng_TAXvrVHl3AZbmry0-muo7PU_8-f_yzU2WKKQ2uX43imiQKq6N4u7e1pwHNL9xgeC9F3OuySez5hatCbaR6iNeZOJ0QPYIAkVVFS10xzOQRPb7vqOmTedeHhvvUmFMxFiNvfSpqQ?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/LzQN0x0NAdvdAR8YpuZLgvaJsuD_TnWdDgTNukf4YotYjQL1JQLfNRf0DQ8WveaXZYpDwP6CYC7s9FBiI0h1JlhmSLfrDHM9nOa6HnPAd6WjxvFIpK1dhag85-TP1qgbU7O_hWpFog2lxM9aLrPxw4b6Ir-6spJiTW1VFOXQhYNYN37VGHVihTr3R3DGGkDbAZ7D1P0TcrcW5QrCX6mrfOWJtJekjBMDcOZML1RmXFCeTPN8lM-lpLzJWVeV9wIywCujHLqOrIDl8n3kRYU5DttDy062y4r1YWfsnrUlqrY"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJ5-zcQxZJDW0Rg-FxiSvi2cY",
+        "provider": "bright-feed",
+        "name": "Cloud Studios",
+        "position": 2,
+        "address": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8844193,
+        "longitude": 174.7862103,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 35,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 218 8670",
+        "websiteUrl": "https://cloudstudios.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/aBDLuuSXgdgUgkAqjHhz2dgb6XTV9YQI0NLJ92q9z93UIelkNNgVn9ffwVrtArMhq8akTV3M-qk3UOgCQ3tbS2eRIO6aHKShIkkQuTogOb8RIgdQfiMr4F0aTkp_itp_8EwSOl2PN9ytQGkZRKzrPwIq5RJro0h144v5ZOz8DQIKaHlsUGycJc_KGAYDZMgSj3k3zr2kX40FZj_hrSNVAA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/1SSjSLudCd5xUh-niBSU0w4NX3QLAA5ooFycc5SAI9XBNRHje3ihnh3Ww3o8leqJLMV4yHBiNl5f4Vk6AMsJodQ-HKCWqp_OkKY5ho3a0tB2lhGb46T29hBxRLvLdYgDLwgibx-mtRPMFYvjxJudGuy1X1IiaO5VOKb1N9zx0Jf01EJ7agj3OmEUn3wOXR1l-cmHg4Kld-C4yU4NaMG5KpI7n77XceLByzCjWtg6PsdUOWdkVxNgpqa48FwoUUSRUlxXDRgOtafiJHIOkHxovxRhw98xDGQ8Ur-9j7gJyBA"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "0200"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0800",
+          "end": "0200"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJER3OIddHDW0RXjsyJ_awgB0",
+        "provider": "bright-feed",
+        "name": "Sinclair House",
+        "position": 3,
+        "address": "3 Glenside Crescent, Eden Terrace, Auckland 1010, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8618007,
+        "longitude": 174.7624763,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 17,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": null,
+        "websiteUrl": "http://www.sinclairhouse.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/Sinclair+House/@-36.8618007,174.7624763,17z/data=!3m1!4b1!4m6!3m5!1s0x6d0d47d721ce1d11:0x1d80b0f627323b5e!8m2!3d-36.8618007!4d174.7624763!16s%2Fg%2F11rwx9dgmx?hl=en&entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/JMG7hwvt_jfuWENHwdsSYTm7EVHZmAL1ykQ0vzPCY-d5cr2xg0rySW4TD4Z_xxbaDE1QBEgdT7NV9dX-T84yWkszKFcnSvHnbQtBJzHKAKn6jArLMzYC0k5La-d2hMz8cOxzM0ZyHG9FmXu8DAcF3PT1w0VSpHvqsrwoW411CG62YxgHftuY8Qf-WmHZq8ad2Jm8qZuVmTSjl1bRksggzA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/Y2EbGV8dZdbDARCe9f4dnZU_Hwfw-XJEIzyWE9t4ig5PjAQX6ajp8KzF6gTjMcVOcya2WTinaXynDM60N4TAHE_X1KCsCq9ULM6tw7AsWjnIzNNS1BOW4EYYL_Jl8nCBXzPt3o-uC_oQmg-yg__D99aHv4sGPBIjd36TVIvnSXa3LKBFbZ5d0ekbUftD2Jde9H503RJAceJi9q6od-PsPknSLkcoZeyRX2TgLOFAzKPb_pBeaYun-itZbYAJrKZ5RDmFSAisGjAdoStu8M6suxTEHZke9ydBMY9eXlFfhbQ"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJTXLnx8JHDW0RYnlwu2v-IA4",
+        "provider": "bright-feed",
+        "name": "Thinkspace Downtown",
+        "position": 4,
+        "address": "Level 1/136 Customs Street West, Auckland CBD, Auckland 1010, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8443416,
+        "longitude": 174.7603462,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.6,
+        "reviewCount": 14,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 21 506 590",
+        "websiteUrl": "https://thinkspace.nz/downtown/?utm_source=google&utm_medium=organic&utm_campaign=gbp_downtown",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJTXLnx8JHDW0RYnlwu2v-IA4&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/oTue8fDlLsgTLhLMEq-oLBAvYnPTQAdxz9b8N651vPzfM9we9SjENHs1YbGUpjPfnMAr5kvus897su4Dv7qjksbD3kl2sSLHyepnIs-9KFaSvY1v7z5Ft5SJ8cee3-fSsayzsWSZk0g5PxUrJq9qkWBQOaw6d9IZR0WfVjvUeFGekGbIr9i4A1YTzJEsouen6qDTmB4BaWvLwGnFGGl_VA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/u7EARwHGcggVHhdHbahMtrthsy9L-Uk1r07-hBLbgSjHGfsobQxO3BqvuzbSl4nCDAaXQP6k6vrXxr0pwklMqQ28iiaB9M__gbZyOM9GBs6KbmOgZxA8bzddOjgAuliZYxHPo0z53ySafO9JbMArfEnoZLhT2vREy6Ykje-xnaQGwVhV5bTCmYXbGbifLZ-TQPmjA7exKkKGCgSo2rBCLy_BM40PtW967SKhCU5B3keaArlac4ee0NS2bU-2pZyM8VkvGn-u4UGJlxKfsw3uMdBZES_al-5M4vDNg5Qh8fU"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "1800"
+          },
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "1800"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "1800"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "1800"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "1800"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0800",
+          "end": "1800"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible toilet",
+          "No wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJA0KpgdxJDW0RqQmGUalk3SY",
+        "provider": "bright-feed",
+        "name": "O3",
+        "position": 5,
+        "address": "104 Carlton Gore Road, Newmarket, Auckland 1023, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8649917,
+        "longitude": 174.7761185,
+        "location": "Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.7,
+        "reviewCount": 527,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Cafe",
+          "Coworking space"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": null,
+        "websiteUrl": "https://www.o3space.org/",
+        "providerUrl": "https://www.google.com/maps/place/O3/@-36.8649917,174.7761185,17z/data=!3m1!4b1!4m6!3m5!1s0x6d0d49dc81a94203:0x26dd64a9518609a9!8m2!3d-36.8649917!4d174.7761185!16s%2Fg%2F11vlc6kfz5?hl=en&entry=ttu&g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/J9N_9mvWYRiwQMWCF7Zyn3FHAUDSLb5jxIKfBkHIfG4afSY_RVRqfdFDzSkXTJj8Q7wGjmnUuGkB_GVgdWMIH4kkvIJfDgswERGR7uvxXFX1Fflq8gGOl5rGL1fOSPPkwiPOT5fimZt1vlVTkNCOG2zjDWgn-JzufR3guv6PvNDIqz1cauUmhZL0T_JlTwpUzwnCVMnx6VwEiy7lnyalmA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/vmNeoAJToQ-spfUNBwRbWGosESkP6AbrjEIJzEBd_h_4yIS4Kg6_naqULi3gx94Tdf34yk2wrNIIHRDbVo_epESBdAwYK0cL4LCLUytp1TAdOMUgAya6tggGMjgxXj2Z3gMvFKfiiJwA6HUmrSIy7I3wPHXmeAQ5rFjyt_qQyrNJjLwLmFNCJBXRZSI9o70kbIoMuJFh5X7JMS_MkUj2WkMG7sRNHXQ5Gg24aR1uwtpU2CM3BkxNar28cfxcJ8wO6av0h5W11h5JxfyhxQzUsrPLjPIyLUoJ6pAaHYhn0Eo"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "1000",
+            "end": "1700"
+          },
+          {
+            "day": 1,
+            "start": "1000",
+            "end": "1700"
+          },
+          {
+            "day": 6,
+            "start": "1000",
+            "end": "1700"
+          },
+          {
+            "day": 0,
+            "start": "1000",
+            "end": "1700"
+          },
+          {
+            "day": 4,
+            "start": "1000",
+            "end": "1700"
+          },
+          {
+            "day": 2,
+            "start": "1000",
+            "end": "1700"
+          },
+          {
+            "day": 3,
+            "start": "1000",
+            "end": "1700"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "1000",
+          "end": "1700"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "If your priority is quiet, concentration and getting a serious amount of work done, rather than networking, events and a buzzy startup atmosphere, I'd narrow Auckland's coworking options considerably.\n\nMy strongest picks are Textile Lofts, Cloud Studios and Sinclair House. I'd also consider Thinkspace, particularly if you want a more established coworking operator with designated quiet zones.\n\n## Best Auckland coworking spaces for focused work\n\n### 1. Textile Lofts – Parnell\n\nBest overall for quiet coworking\n\nTextile Lofts\n\n- Boutique, private-membership workspace.\n- More intimate than a large coworking operation.\n- Dedicated desks, private offices and meeting rooms.\n- Phone pods for private calls.\n- A design-conscious environment that feels professional rather than socially busy.\n\nWhy I'd choose it: It seems to offer the best balance of a calm working environment, professional facilities and a smaller community.\n\nLocation: 1 Kenwyn Street, Parnell.\n\n### 2. Cloud Studios – Epsom\n\nBest for deep concentration\n\nCloud Studios\n\n- Independent coworking and serviced-office space.\n- Particularly strong reputation for being quiet and professional.\n- Suitable for writing, research, consulting and uninterrupted laptop work.\n- Private office options if you need greater separation.\n\nWhy I'd choose it: Its work-first atmosphere sounds much closer to a traditional professional office than a social coworking club.\n\nLocation: Level 2, 109 Great South Road, Epsom.\n\n### 3. Sinclair House – Eden Terrace\n\nSinclair House\n\n- Boutique coworking environment.\n- Flexible desk memberships and private studios.\n- Meeting rooms and professional facilities.\n- Particularly positive feedback about its peaceful, mellow atmosphere.\n\nWhy I'd choose it: A good middle ground if you want some company around you without being surrounded by constant social activity.\n\nOne consideration: private call facilities may be more limited at busy times.\n\nLocation: 3 Glenside Crescent, Eden Terrace.\n\n### 4. Thinkspace Downtown – Auckland CBD\n\nThinkspace Downtown\n\n- Dedicated workstations rather than relying entirely on hot-desking.\n- Acoustic treatments and designated quiet zones.\n- Fibre internet, meeting rooms and ergonomic desks.\n- Near Britomart and Commercial Bay.\n\nWhy I'd choose it: A good option if you want a polished, professional office environment with some separation between focused work and collaboration.\n\nThe atmosphere is still relatively energetic, so I'd ask to see the quiet zone before committing.\n\nLocation: 136 Customs Street West, CBD.\n\n### 5. O3 – Newmarket\n\nBest for genuinely quiet solo work\n\nO3\n\n- More of a dedicated study café than conventional coworking.\n- Library-like atmosphere.\n- Designed around quiet individual work.\n- Good for reading, writing, studying and laptop work.\n- Less suited to calls and meetings.\n\nWhy I'd choose it: If you don't actually need an office membership and simply want somewhere peaceful to concentrate, this could be one of the best options.\n\nLocation: 104 Carlton Gore Road, Newmarket.\n\n## My comparison\n\n| Workspace | Quiet-work suitability | Atmosphere |\n| --- | --- | --- |\n| Textile Lofts | Excellent | Boutique, professional |\n| Cloud Studios | Excellent | Quiet, office-like |\n| Sinclair House | Very good | Small, relaxed |\n| Thinkspace Downtown | Good | Modern, professional |\n| O3 | Excellent | Library-like, informal |\n\n## My recommendation\n\nI'd prioritise these three:\n\n1. Textile Lofts – best overall coworking experience if you want a quiet, attractive, professional environment.\n2. Cloud Studios – best if uninterrupted concentration is your number-one priority.\n3. Sinclair House – best if you want a little atmosphere without the hustle of a busy coworking community.\n\nOne thing I'd be careful about: many coworking spaces advertise themselves as quiet but have quite active social calendars, communal events and open-plan layouts. I'd arrange a trial day and visit during normal working hours before signing up.\n\n## A question that would help narrow it down\n\nAre you looking for somewhere in Auckland CBD, or would you be happy with somewhere in Parnell, Newmarket, Epsom or the inner suburbs?\n\nThat would help me narrow this to the three quietest actual spaces, rather than simply the most popular coworking venues.",
+    "citationPills": [
+      {
+        "url": "http://www.textilelofts.co.nz/",
+        "label": "",
+        "domain": "textilelofts.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://www.o3space.org/",
+        "label": "",
+        "domain": "o3space.org",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "https://cloudstudios.co.nz/",
+        "label": "",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      },
+      {
+        "url": "http://www.sinclairhouse.co.nz/",
+        "label": "",
+        "domain": "sinclairhouse.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 4
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 5
+      },
+      {
+        "url": "https://thinkspace.nz/downtown/",
+        "label": "Downtown Coworking Space Auckland CBD | Thinkspace",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 6
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/10720/sinclair-house-symonds-st",
+        "label": "Sinclair House - Symonds St",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 7
+      },
+      {
+        "url": "https://aireio.com/cities/new-zealand/auckland/best-coworking",
+        "label": "aireio: 10 Best Coworking Spaces in Auckland",
+        "domain": "aireio.com",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 8
+      },
+      {
+        "url": "https://anotherstudio.co.nz/",
+        "label": "Another Studio | Kingsland, Auckland",
+        "domain": "anotherstudio.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 9
+      },
+      {
+        "url": "https://assets.sharedspace.co.nz/downloads/Sharedspace_Coworking_%20Report_Online_%202024.pdf#page=13",
+        "label": "Coworking report WEB",
+        "domain": "assets.sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 10
+      },
+      {
+        "url": "https://nzremote.com/cafes/the-shelf",
+        "label": "The Shelf | NZ Remote",
+        "domain": "nzremote.com",
+        "type": "groupedWebpage",
+        "citationPillId": 10,
+        "position": 11
+      },
+      {
+        "url": "https://o3space.org/",
+        "label": "O3",
+        "domain": "o3space.org",
+        "type": "groupedWebpage",
+        "citationPillId": 11,
+        "position": 12
+      },
+      {
+        "url": "https://spacebly.com/office/palm-space-co-working-and-office-suites",
+        "label": "Palm Space - Co-working and Office Suites | spacebly",
+        "domain": "spacebly.com",
+        "type": "groupedWebpage",
+        "citationPillId": 12,
+        "position": 13
+      },
+      {
+        "url": "https://thinkspace.nz/faq/",
+        "label": "Frequently Asked Questions | Thinkspace Coworking Auckland",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 13,
+        "position": 14
+      },
+      {
+        "url": "https://thinkspace.nz/morningside/",
+        "label": "Morningside Coworking Space Auckland | Thinkspace",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 14,
+        "position": 15
+      },
+      {
+        "url": "https://www.aireio.com/cities/new-zealand/auckland/best-coworking",
+        "label": "Aireio: 10 Best Coworking Spaces in Auckland",
+        "domain": "aireio.com",
+        "type": "groupedWebpage",
+        "citationPillId": 15,
+        "position": 16
+      },
+      {
+        "url": "https://www.alliance-francaise.co.nz/media/website_pages/resources-and-services/facilities-rental/Shared-working-space-AF-%281%29.pdf#page=2",
+        "label": "Shared working space - AF",
+        "domain": "alliance-francaise.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 16,
+        "position": 17
+      },
+      {
+        "url": "https://www.plngroup.co.nz/bizdojo-pods",
+        "label": "BizDojo, Auckland BizDojo - PLN",
+        "domain": "plngroup.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 17,
+        "position": 18
+      },
+      {
+        "url": "https://www.reddit.com/r/auckland/comments/1s80et8/any_place_to_take_a_meeting_3xweek_at_7am/",
+        "label": "any place to take a meeting 3x/week at 7am?",
+        "domain": "reddit.com",
+        "type": "groupedWebpage",
+        "citationPillId": 18,
+        "position": 19
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/blog/760-top-16-auckland-coworking-spaces.html",
+        "label": "The Top Auckland Coworking Spaces",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 19,
+        "position": 20
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/blog/863-a-guide-to-auckland-coworking.html",
+        "label": "A Guide to Auckland's Coworking Scene",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 20,
+        "position": 21
+      },
+      {
+        "url": "https://www.wisemove.co.nz/post/a-guide-to-the-best-coworking-spaces-in-auckland-new-zealand",
+        "label": "A guide to the best coworking spaces in Auckland, NZ",
+        "domain": "wisemove.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 21,
+        "position": 22
+      }
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "task": {
+    "id": "01eec948-337d-4e96-802d-708ca856053c",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:03:21.557Z",
+    "latencyMs": 41494,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 7,
+    "creditsCharged": 7
+  },
+  "response": {
+    "model": null,
+    "text": "For a team of 2–3 people wanting a private, lockable office on flexible terms in Auckland, I'd shortlist six providers.\n\nThe strongest options are Thinkspace, Servcorp, The Workshop, BDH Business Hub, PalmSpace and Office.101. They offer different combinations of location, pricing and contract flexibility.\n\nBest serviced office options in Auckland\n\n1. Thinkspace — Best overall for flexibility\n\nThinkspace Downtown\nWeb\nAddress: Level 1/136 Customs Street West, Auckland CBD, Auckland 1010, New Zealand\nPhone: +64 21 506 590\n\nPrivate, furnished, lockable offices.\nTwo-person office: $1,500/month + GST.\nThree-person office: $1,800/month + GST.\nMonth-to-month agreements.\nOne-month refundable deposit.\n24/7 access.\nFibre internet, meeting rooms, kitchen and cleaning included.\n\nLocations include Parnell, Botany, Ponsonby and Morningside.\n\nWhy consider it: Transparent pricing, genuine flexibility and offices sized specifically for small teams.\n\nWebsite: Thinkspace Private Offices\n\n2. Servcorp Auckland — Best premium CBD option\n\nServcorp Auckland\nWeb\nAddress: Level 8/139 Quay Street, Auckland CBD, Auckland 1010, New Zealand\nPhone: +64 9 363 2700\n\nFully furnished private offices.\nProfessional reception and administrative support.\nMeeting rooms and business facilities.\nFlexible serviced-office arrangements.\nPrestigious waterfront CBD location.\n\nIndicative advertised price:\n\nThree-person office: approximately $1,675/month.\nPricing and promotional conditions need confirmation.\n\nWhy consider it: Particularly suitable if you regularly meet clients and want a professional corporate image.\n\nWebsite: Servcorp New Zealand\n\n3. The Workshop Ponsonby — Best boutique workspace\n\nThe Workshop Ponsonby - Flexible Workspace\nWeb\nAddress: 37D Crummer Road, Grey Lynn, Auckland 1021, New Zealand\nPhone: +64 800 437 030\n\nPrivate lockable offices.\nOffices suitable for small teams.\nMeeting facilities.\nFlexible workspace arrangements.\nStrong community and shared amenities.\n\nIndicative price: approximately $2,490/month + GST for a private office.\n\nWhy consider it: A good option if you want a smaller, more creative working environment rather than a traditional corporate serviced office.\n\nWebsite: The Workshop\n\n4. BDH Business Hub — Best North Shore option\n\nBDH Business Hub\nWeb\nAddress: 4 Whetu Place, Rosedale, Auckland 0632, New Zealand\nPhone: +64 210 875 7915\n\nLockable private offices.\nFully furnished.\nMonth-to-month arrangements.\nHigh-speed internet.\nCleaning and power included.\nMeeting room access.\nReception and administrative support.\n\nIndicative pricing:\n\nPrivate serviced offices from $650/month + GST.\n\nWhy consider it: Potentially one of the more affordable serviced-office options, particularly if your team is based on the North Shore.\n\nWebsite: BDH Business Hub\n\n5. PalmSpace — Best West Auckland option\n\nPalm Space - Co-working and Office Suites\nWeb\nAddress: Unit B/4343 Great North Road, Glendene, Auckland 0602, New Zealand\nPhone: +64 22 454 7881\n\nPrivate lockable suites.\nSuitable for 1–4 people.\nApproximately 10m².\nMonth-to-month terms.\n24/7 access.\nFibre internet.\nAir conditioning.\nFree doorstep parking.\n\nWhy consider it: A particularly good match for a small team wanting its own enclosed office without paying CBD prices.\n\nWebsite: PalmSpace\n\n6. Office.101 — Best South Auckland option\n\nOffice.101\nWeb\nAddress: 101c Station Road, Penrose, Auckland 1061, New Zealand\nPhone: +64 21 242 9964\n\nPrivate offices for small teams.\nFurnished workspace.\nMeeting facilities.\nFlexible office arrangements.\nConvenient location opposite Penrose train station.\n\nIndicative pricing:\n\nSmall office for up to four people: approximately $399/week.\nEquivalent to approximately $1,729/month.\n\nWhy consider it: Worth investigating if your team commutes from different parts of Auckland and wants convenient public transport access.\n\nQuick comparison\n\nProvider\nTeam size\nIndicative monthly cost\nFlexibility\nThinkspace\n2–3\n$1,500–$1,800 + GST\nMonth-to-month\nServcorp\n3\n$1,675\nConfirm terms\nThe Workshop\nSmall teams\n$2,490 + GST\nFlexible\nBDH Business Hub\nSmall teams\nFrom $650 + GST\nMonth-to-month\nPalmSpace\n2–3\nEnquire\nMonth-to-month\nOffice.101\nUp to 4\n~$1,729\nConfirm terms\n\nPrices are indicative advertised rates, not guaranteed current quotations. Some are promotional or depend on office availability.\n\nMy recommendation\n\nI'd prioritise these three:\n\nThinkspace: Best combination of flexibility, transparent pricing and properly sized offices.\nBDH Business Hub: Worth investigating if keeping monthly costs down is important.\nServcorp: Best if you want a more corporate CBD presence and client-facing facilities.\n\nFor a 2–3-person team, I'd aim for a budget of approximately $1,200–$2,000 + GST per month, depending on location and included services.\n\nOne question that would help narrow this down\n\nWhich part of Auckland would you prefer?\n\nAuckland CBD / Britomart\nNewmarket / Parnell\nPonsonby / Grey Lynn\nNorth Shore\nEast Auckland\nSouth Auckland\nWest Auckland\nAnywhere in Auckland\n\nI can then narrow this down to the five best-fitting offices, prioritising private lockable rooms, month-to-month or short-term agreements, and the lowest realistic total monthly cost.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "Web",
+        "url": "https://thinkspace.nz/downtown/",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "Private Office Coworking Space Auckland | Small & Short Term | Thinkspace",
+        "url": "https://thinkspace.nz/private-offices/",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "Web",
+        "url": "https://www.servcorp.co.nz/en/serviced-offices/locations/auckland/188-quay-street/",
+        "footnote": false
+      },
+      {
+        "position": 4,
+        "label": "Servcorp New Zealand",
+        "url": "https://www.servcorp.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 5,
+        "label": "Web",
+        "url": "https://www.theworkshopauckland.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 6,
+        "label": "Web",
+        "url": "http://www.bdhbusinesshub.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 7,
+        "label": "Serviced Offices Auckland – Private Lockable Offices",
+        "url": "https://bdhbusinesshub.co.nz/serviced-offices/",
+        "footnote": false
+      },
+      {
+        "position": 8,
+        "label": "Web",
+        "url": "http://www.palmspace.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 9,
+        "label": "Private Offices & Coworking Space West Auckland | PalmSpace Glendene",
+        "url": "https://www.palmspace.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 10,
+        "label": "Web",
+        "url": "https://office101.co.nz/",
+        "footnote": false
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Thinkspace"
+      },
+      {
+        "type": "local_business",
+        "name": "Servcorp Auckland"
+      },
+      {
+        "type": "local_business",
+        "name": "The Workshop Ponsonby"
+      },
+      {
+        "type": "local_business",
+        "name": "BDH Business Hub"
+      },
+      {
+        "type": "local_business",
+        "name": "PalmSpace"
+      },
+      {
+        "type": "local_business",
+        "name": "Office.101"
+      }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "For a team of 2–3 people wanting a **private, lockable office on flexible terms in Auckland**, I'd shortlist six providers.\n\nThe strongest options are Thinkspace, Servcorp, The Workshop, BDH Business Hub, PalmSpace and Office.101. They offer different combinations of location, pricing and contract flexibility.\n\n## Best serviced office options in Auckland\n\n### 1. Thinkspace — Best overall for flexibility\nThinkspace Downtown\n[Web](https://thinkspace.nz/downtown/?utm_medium=organic&utm_campaign=gbp_downtown&utm_source=chatgpt.com)\nAddress: Level 1/136 Customs Street West, Auckland CBD, Auckland 1010, New Zealand\nPhone: +64 21 506 590\n\n\n\n- Private, furnished, lockable offices.\n- Two-person office: $1,500/month + GST.\n- Three-person office: $1,800/month + GST.\n- Month-to-month agreements.\n- One-month refundable deposit.\n- 24/7 access.\n- Fibre internet, meeting rooms, kitchen and cleaning included.\n\nLocations include Parnell, Botany, Ponsonby and Morningside.\n\n**Why consider it:** Transparent pricing, genuine flexibility and offices sized specifically for small teams.\n\nWebsite: [Thinkspace Private Offices](https://thinkspace.nz/private-offices/?utm_source=chatgpt.com)\n\n### 2. Servcorp Auckland — Best premium CBD option\nServcorp Auckland\n[Web](https://www.servcorp.co.nz/en/serviced-offices/locations/auckland/188-quay-street/?utm_source=chatgpt.com)\nAddress: Level 8/139 Quay Street, Auckland CBD, Auckland 1010, New Zealand\nPhone: +64 9 363 2700\n\n- Fully furnished private offices.\n- Professional reception and administrative support.\n- Meeting rooms and business facilities.\n- Flexible serviced-office arrangements.\n- Prestigious waterfront CBD location.\n\nIndicative advertised price:\n- Three-person office: approximately $1,675/month.\n- Pricing and promotional conditions need confirmation.\n\n**Why consider it:** Particularly suitable if you regularly meet clients and want a professional corporate image.\n\nWebsite: [Servcorp New Zealand](https://www.servcorp.co.nz/?utm_source=chatgpt.com)\n\n### 3. The Workshop Ponsonby — Best boutique workspace\nThe Workshop Ponsonby - Flexible Workspace\n[Web](https://www.theworkshopauckland.co.nz/?utm_source=chatgpt.com)\nAddress: 37D Crummer Road, Grey Lynn, Auckland 1021, New Zealand\nPhone: +64 800 437 030\n\n- Private lockable offices.\n- Offices suitable for small teams.\n- Meeting facilities.\n- Flexible workspace arrangements.\n- Strong community and shared amenities.\n\nIndicative price: approximately $2,490/month + GST for a private office.\n\n**Why consider it:** A good option if you want a smaller, more creative working environment rather than a traditional corporate serviced office.\n\nWebsite: [The Workshop](https://theworkshop.co.nz/?utm_source=chatgpt.com)\n\n### 4. BDH Business Hub — Best North Shore option\nBDH Business Hub\n[Web](http://www.bdhbusinesshub.co.nz/?utm_source=chatgpt.com)\nAddress: 4 Whetu Place, Rosedale, Auckland 0632, New Zealand\nPhone: +64 210 875 7915\n\n- Lockable private offices.\n- Fully furnished.\n- Month-to-month arrangements.\n- High-speed internet.\n- Cleaning and power included.\n- Meeting room access.\n- Reception and administrative support.\n\nIndicative pricing:\n- Private serviced offices from $650/month + GST.\n\n**Why consider it:** Potentially one of the more affordable serviced-office options, particularly if your team is based on the North Shore.\n\nWebsite: [BDH Business Hub](https://bdhbusinesshub.co.nz/serviced-offices/?utm_source=chatgpt.com)\n\n### 5. PalmSpace — Best West Auckland option\nPalm Space - Co-working and Office Suites\n[Web](http://www.palmspace.co.nz/?utm_source=chatgpt.com)\nAddress: Unit B/4343 Great North Road, Glendene, Auckland 0602, New Zealand\nPhone: +64 22 454 7881\n\n- Private lockable suites.\n- Suitable for 1–4 people.\n- Approximately 10m².\n- Month-to-month terms.\n- 24/7 access.\n- Fibre internet.\n- Air conditioning.\n- Free doorstep parking.\n\n**Why consider it:** A particularly good match for a small team wanting its own enclosed office without paying CBD prices.\n\nWebsite: [PalmSpace](https://www.palmspace.co.nz/?utm_source=chatgpt.com)\n\n### 6. Office.101 — Best South Auckland option\nOffice.101\n[Web](https://office101.co.nz/?utm_source=chatgpt.com)\nAddress: 101c Station Road, Penrose, Auckland 1061, New Zealand\nPhone: +64 21 242 9964\n\n- Private offices for small teams.\n- Furnished workspace.\n- Meeting facilities.\n- Flexible office arrangements.\n- Convenient location opposite Penrose train station.\n\nIndicative pricing:\n- Small office for up to four people: approximately $399/week.\n- Equivalent to approximately $1,729/month.\n\n**Why consider it:** Worth investigating if your team commutes from different parts of Auckland and wants convenient public transport access.\n\n## Quick comparison\n\n| Provider | Team size | Indicative monthly cost | Flexibility |\n|---|---:|---:|---|\n| Thinkspace | 2–3 | $1,500–$1,800 + GST | Month-to-month |\n| Servcorp | 3 | $1,675 | Confirm terms |\n| The Workshop | Small teams | $2,490 + GST | Flexible |\n| BDH Business Hub | Small teams | From $650 + GST | Month-to-month |\n| PalmSpace | 2–3 | Enquire | Month-to-month |\n| Office.101 | Up to 4 | ~$1,729 | Confirm terms |\n\n*Prices are indicative advertised rates, not guaranteed current quotations. Some are promotional or depend on office availability.*\n\n## My recommendation\n\nI'd prioritise these three:\n\n1. **Thinkspace:** Best combination of flexibility, transparent pricing and properly sized offices.\n2. **BDH Business Hub:** Worth investigating if keeping monthly costs down is important.\n3. **Servcorp:** Best if you want a more corporate CBD presence and client-facing facilities.\n\nFor a 2–3-person team, I'd aim for a budget of approximately **$1,200–$2,000 + GST per month**, depending on location and included services.\n\n## One question that would help narrow this down\n\nWhich part of Auckland would you prefer?\n\n- Auckland CBD / Britomart\n- Newmarket / Parnell\n- Ponsonby / Grey Lynn\n- North Shore\n- East Auckland\n- South Auckland\n- West Auckland\n- Anywhere in Auckland\n\nI can then narrow this down to the five best-fitting offices, prioritising private lockable rooms, month-to-month or short-term agreements, and the lowest realistic total monthly cost.",
+    "searchQueries": [],
+    "mapSearchQueries": [],
+    "citationPills": [
+      {
+        "url": "https://thinkspace.nz/downtown/",
+        "label": "Web",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://thinkspace.nz/private-offices/",
+        "label": "Private Office Coworking Space Auckland | Small & Short Term | Thinkspace",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "https://www.servcorp.co.nz/en/serviced-offices/locations/auckland/188-quay-street/",
+        "label": "Web",
+        "domain": "servcorp.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      },
+      {
+        "url": "https://www.servcorp.co.nz/",
+        "label": "Servcorp New Zealand",
+        "domain": "servcorp.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 4
+      },
+      {
+        "url": "https://www.theworkshopauckland.co.nz/",
+        "label": "Web",
+        "domain": "theworkshopauckland.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 5
+      },
+      {
+        "url": "http://www.bdhbusinesshub.co.nz/",
+        "label": "Web",
+        "domain": "bdhbusinesshub.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 6
+      },
+      {
+        "url": "https://bdhbusinesshub.co.nz/serviced-offices/",
+        "label": "Serviced Offices Auckland – Private Lockable Offices",
+        "domain": "bdhbusinesshub.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 7
+      },
+      {
+        "url": "http://www.palmspace.co.nz/",
+        "label": "Web",
+        "domain": "palmspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 8
+      },
+      {
+        "url": "https://www.palmspace.co.nz/",
+        "label": "Private Offices & Coworking Space West Auckland | PalmSpace Glendene",
+        "domain": "palmspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 9
+      },
+      {
+        "url": "https://office101.co.nz/",
+        "label": "Web",
+        "domain": "office101.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 10
+      }
+    ]
+  }
+}

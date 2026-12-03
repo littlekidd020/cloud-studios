@@ -1,0 +1,421 @@
+{
+  "task": {
+    "id": "6b4bb5fd-0ac3-40e7-a747-2c4ddfdf3898",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:44.217Z",
+    "latencyMs": 59882,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "Yes. Cloud Studios in Epsom looks like a good option for renting a small, professional office in Auckland, particularly if you want a quiet working environment, flexible rental terms and a furnished office without the commitment of a conventional commercial lease.\n\nHowever, I would distinguish it from larger coworking operators: Cloud Studios appears to be a boutique, relatively low-density workspace rather than a large, busy coworking hub.\n\nHere's my assessment based on its published offering and available reviews.\n\n1. Location and environment\n\nCloud Studios\n\nAddress: Level 2, 109 Great South Road, Epsom, Auckland 1051.\n\nClose to Newmarket.\n\nConvenient access to Great South Road and surrounding suburbs.\n\nOn-site parking available by arrangement.\n\nA quieter, professional working environment.\n\nPositioned for small businesses and independent professionals.\n\nThe location is attractive because it gives you an Epsom business address without needing to rent expensive CBD office space.\n\n2. What does Cloud Studios offer?\n\nThere are four main services.\n\nA. Private office suites\n\nBest for small businesses\n\nFully furnished private offices.\n\nSuitable for individuals and small teams.\n\nOptions for approximately 2–4 people, depending on the office.\n\nInternet and outgoings included, according to its listings.\n\nFlexible rental arrangements rather than conventional long-term leases.\n\nAir-conditioned workspace.\n\nSome offices may accommodate larger teams.\n\nThe website currently indicates that private office availability should be confirmed directly.\n\nB. Dedicated desks\n\nYou can rent your own reserved desk rather than sharing a different desk every day.\n\nPublished prices:\n\nOption\n\nMonthly price\n\nPart-time dedicated desk\n\nFrom $300 + GST\n\nFull-time dedicated desk\n\nFrom $430 + GST\n\nThe advantage is that you have a consistent workstation and can leave your setup in place.\n\nC. Meeting rooms\n\nMeeting rooms for client meetings.\n\nInterviews and consultations.\n\nSmall workshops and team meetings.\n\nPresentation facilities.\n\nPublished pricing starts at $60 + GST per hour.\n\nD. Virtual office\n\nThis is useful if you don't need a physical office every day but want a professional Auckland business address.\n\nMail handling and other inclusions should be confirmed with the operator before signing up.\n\n3. How much does it cost to rent an office?\n\nThis is where Cloud Studios becomes interesting.\n\nThird-party listings indicate the following private-office pricing:\n\nOffice option\n\nIndicative monthly price\n\nSmall private office\n\nFrom $1,200 + GST\n\nTwo-person office\n\nAround $1,600 + GST\n\nLarger team office\n\nPrice on application\n\nThese are advertised or indicative prices, not confirmed current quotations.\n\nThe dedicated desk prices are more clearly published on its own website.\n\n4. Is Cloud Studios well regarded?\n\n5.0/5\n\nGoogle business rating\n\n35 reviews in the available business listing\n\nRating and review count from the business listing; this does not independently establish long-term tenant satisfaction.\n\nThe available feedback and business descriptions suggest:\n\nA quiet, professional atmosphere.\n\nA focus on independent professionals and small businesses.\n\nA more personal environment than a large coworking chain.\n\nOne thing I would investigate is how established the operation is and how responsive management is when tenants need assistance.\n\n5. My assessment: Pros and cons\n\nAdvantages\n\nThings to investigate\n\nConvenient Epsom location\n\nLimited private-office availability\n\nFurnished offices\n\nExact office dimensions\n\nFlexible rental terms\n\nActual internet speed and reliability\n\nMeeting-room facilities\n\nParking availability and cost\n\nDedicated desks\n\nAccess hours and security\n\nInternet and outgoings included in advertised office packages\n\nWhat exactly is included in the rental\n\nMy verdict: I would put Cloud Studios on the shortlist, particularly for a small business, consultancy, professional services firm or someone who needs a quiet office to work and meet clients.\n\nI would not sign a rental agreement without first inspecting the premises and checking the agreement's cancellation provisions.\n\n6. Questions I would ask before renting\n\nI recommend asking Cloud Studios:\n\nWhat private offices are currently available?\n\nWhat is the total monthly cost, including GST?\n\nAre electricity, internet, cleaning and other outgoings included?\n\nIs parking included or charged separately?\n\nIs access available after normal business hours and on weekends?\n\nCan I use the meeting room without additional charges?\n\nWhat is the minimum rental period and notice period?\n\nIs there a bond or security deposit?\n\nYou can contact them directly:\n\nWebsite: Cloud Studios official website\n\nPhone: 09 218 8670\n\nEmail: admin@cloudstudios.co.nz\n\nAddress: 109 Great South Road, Epsom.\n\nOne question that would help me give you a better recommendation\n\nHow many people will be using the office?\n\nI'm asking because there is quite a difference between renting a dedicated desk, a two-person private office and a larger office for a small team.\n\nI can then assess whether Cloud Studios offers good value compared with other serviced offices around Epsom, Newmarket and Remuera, rather than simply judging it on its advertised facilities.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "Cloud Studios",
+        "url": "https://cloudstudios.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/dedicated-desks/",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "url": "https://www.sharedspace.co.nz/listings/detail/index.php?id=15661&option=com_listings&view=listing",
+        "footnote": false
+      },
+      {
+        "position": 4,
+        "label": "2 Person Private Office at 109 Great South Road, Auckland",
+        "url": "https://www.office-hub.com/nz/listings/2-person-private-office-109-great-south-road-auckland-1051-a0tQg00000fgNiDIAU",
+        "footnote": false
+      },
+      {
+        "position": 5,
+        "label": "1 Person Virtual Office at 109 Great South Road, Auckland | Office Hub",
+        "url": "https://www.office-hub.com/nz/listings/1-person-virtual-office-109-great-south-road-auckland-1051-a0tQg00000fgNiJIAU",
+        "footnote": true
+      },
+      {
+        "position": 6,
+        "label": "Commercial Auction: 109 Great South Road, Epsom, Auckland | Bayleys",
+        "url": "https://www.bayleys.co.nz/listings/commercial/auckland/auckland/109-great-south-road-epsom-1780898",
+        "footnote": true
+      },
+      {
+        "position": 7,
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "footnote": true
+      },
+      {
+        "position": 8,
+        "label": "",
+        "url": "https://cpso.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "2025 NZ Coworking & Flex Space Report - Online Version",
+        "url": "https://assets.sharedspace.co.nz/downloads/2025%20NZ%20Coworking%20%26%20Flex%20Space%20Report%20-%20Online.pdf#page=3",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "2026 Coworking Report Final Print File",
+        "url": "https://assets.sharedspace.co.nz/downloads/2026%20Coworking%20Report%20Final%20Print%20Version.pdf#page=6",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket) | Cloud Studios",
+        "url": "https://cloudstudios.co.nz/book-a-tour",
+        "footnote": true
+      },
+      {
+        "position": 12,
+        "label": "Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/community/",
+        "footnote": true
+      },
+      {
+        "position": 13,
+        "label": "Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/contact/",
+        "footnote": true
+      },
+      {
+        "position": 14,
+        "label": "Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/workplace-policy/",
+        "footnote": true
+      },
+      {
+        "position": 15,
+        "label": "# Recent sales and leases completed by the Auckland Metro team",
+        "url": "https://cms-cdn.bayleys.co.nz/00000000-0000-0000-0000-000000000000/ff172299-07c2-4166-aa34-13ebc596bde9/7eadf6e2-c8b7-4222-9c66-d74450db0771/Auckland-Metro-Brochure---Q1-2024.pdf#page=4",
+        "footnote": true
+      },
+      {
+        "position": 16,
+        "label": "Cloud Studios Reviews – Staffing in Auckland | Local New Zealand",
+        "url": "https://localnewzealand.net/b/cloud-studios-auckland",
+        "footnote": true
+      },
+      {
+        "position": 17,
+        "label": "Cloud Studios | LinkedIn",
+        "url": "https://nz.linkedin.com/company/cloud-studios-nz",
+        "footnote": true
+      },
+      {
+        "position": 18,
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "footnote": true
+      },
+      {
+        "position": 19,
+        "label": "109 Great South Road, Epsom, Auckland City, Auckland For Lease",
+        "url": "https://www.trademe.co.nz/a/property/commercial/lease/auckland/auckland-city/epsom/listing/5729705645",
+        "footnote": true
+      },
+      {
+        "position": 20,
+        "label": "",
+        "url": "mailto:admin@cloudstudios.co.nz",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Cloud Studios"
+      }
+    ],
+    "map": [
+      {
+        "id": "ChIJ5-zcQxZJDW0Rg-FxiSvi2cY",
+        "provider": "bright-feed",
+        "name": "Cloud Studios",
+        "position": 1,
+        "address": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8844193,
+        "longitude": 174.7862103,
+        "location": "Epsom, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 35,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 218 8670",
+        "websiteUrl": "https://cloudstudios.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/aBDLuuSXgdgUgkAqjHhz2dgb6XTV9YQI0NLJ92q9z93UIelkNNgVn9ffwVrtArMhq8akTV3M-qk3UOgCQ3tbS2eRIO6aHKShIkkQuTogOb8RIgdQfiMr4F0aTkp_itp_8EwSOl2PN9ytQGkZRKzrPwIq5RJro0h144v5ZOz8DQIKaHlsUGycJc_KGAYDZMgSj3k3zr2kX40FZj_hrSNVAA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/BsyYv7w_9-G7AYPZI2lSjMCtcO0o2dbTn81t_BHYlzGbOLqFp-D_JOXJGQYpxWspkzomu_QushvnVUsgHPZqZJ8SL-a1XJseCv3S7h55dhD-V_V-fvZPKdTdnMT-0F5sfNhjTZQOEzaBqRvVEhlVZLElpo_IDyMmKH3M4ZjoXRewtH2V1JqvdJ3X5Z-WwRYlCJwkGkGPHlSty0gGPaaAWo_5CJTbsfTXwkr7ko7BSfBPUgSVW062YLOAF4PT91lqrKcdBxmWJWYTdR8u8sFBzuEufeUMCvU9sNV5B-8M3cg"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "0200"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0800",
+          "end": "0200"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "Yes. Cloud Studios in Epsom looks like a good option for renting a small, professional office in Auckland, particularly if you want a quiet working environment, flexible rental terms and a furnished office without the commitment of a conventional commercial lease.\n\nHowever, I would distinguish it from larger coworking operators: Cloud Studios appears to be a boutique, relatively low-density workspace rather than a large, busy coworking hub.\n\nHere's my assessment based on its published offering and available reviews.\n\n## 1. Location and environment\n\nCloud Studios\n\n- Address: Level 2, 109 Great South Road, Epsom, Auckland 1051.\n- Close to Newmarket.\n- Convenient access to Great South Road and surrounding suburbs.\n- On-site parking available by arrangement.\n- A quieter, professional working environment.\n- Positioned for small businesses and independent professionals.\n\nThe location is attractive because it gives you an Epsom business address without needing to rent expensive CBD office space.\n\n## 2. What does Cloud Studios offer?\n\nThere are four main services.\n\n### A. Private office suites\n\nBest for small businesses\n\n- Fully furnished private offices.\n- Suitable for individuals and small teams.\n- Options for approximately 2–4 people, depending on the office.\n- Internet and outgoings included, according to its listings.\n- Flexible rental arrangements rather than conventional long-term leases.\n- Air-conditioned workspace.\n\nSome offices may accommodate larger teams.\n\nThe website currently indicates that private office availability should be confirmed directly.\n\n### B. Dedicated desks\n\nYou can rent your own reserved desk rather than sharing a different desk every day.\n\nPublished prices:\n\n| Option | Monthly price |\n| --- | --- |\n| Part-time dedicated desk | From $300 + GST |\n| Full-time dedicated desk | From $430 + GST |\n\nThe advantage is that you have a consistent workstation and can leave your setup in place. [Cloud Studios Epsom](https://cloudstudios.co.nz/dedicated-desks/)\n\n### C. Meeting rooms\n\n- Meeting rooms for client meetings.\n- Interviews and consultations.\n- Small workshops and team meetings.\n- Presentation facilities.\n\nPublished pricing starts at $60 + GST per hour. [Cloud Studios](https://cloudstudios.co.nz/)[Cloud Studios -Serviced Office Near Newmarket](https://www.sharedspace.co.nz/listings/detail/index.php?id=15661&option=com_listings&view=listing)\n\n### D. Virtual office\n\nThis is useful if you don't need a physical office every day but want a professional Auckland business address.\n\nMail handling and other inclusions should be confirmed with the operator before signing up.\n\n## 3. How much does it cost to rent an office?\n\nThis is where Cloud Studios becomes interesting.\n\nThird-party listings indicate the following private-office pricing:\n\n| Office option | Indicative monthly price |\n| --- | --- |\n| Small private office | From $1,200 + GST |\n| Two-person office | Around $1,600 + GST |\n| Larger team office | Price on application |\n\nThese are advertised or indicative prices, not confirmed current quotations. [Cloud Studios -Serviced Office Near Newmarket](https://www.sharedspace.co.nz/listings/detail/index.php?id=15661&option=com_listings&view=listing)[2 Person Private Office at 109 Great South Road, Auckland](https://www.office-hub.com/nz/listings/2-person-private-office-109-great-south-road-auckland-1051-a0tQg00000fgNiDIAU)\n\nThe dedicated desk prices are more clearly published on its own website.\n\n## 4. Is Cloud Studios well regarded?\n\n# 5.0/5\n\nGoogle business rating\n\n35 reviews in the available business listing\n\nRating and review count from the business listing; this does not independently establish long-term tenant satisfaction.\n\nThe available feedback and business descriptions suggest:\n\n- A quiet, professional atmosphere.\n- A focus on independent professionals and small businesses.\n- A more personal environment than a large coworking chain.\n\nOne thing I would investigate is how established the operation is and how responsive management is when tenants need assistance.\n\n## 5. My assessment: Pros and cons\n\n| Advantages | Things to investigate |\n| --- | --- |\n| Convenient Epsom location | Limited private-office availability |\n| Furnished offices | Exact office dimensions |\n| Flexible rental terms | Actual internet speed and reliability |\n| Meeting-room facilities | Parking availability and cost |\n| Dedicated desks | Access hours and security |\n| Internet and outgoings included in advertised office packages | What exactly is included in the rental |\n\nMy verdict: I would put Cloud Studios on the shortlist, particularly for a small business, consultancy, professional services firm or someone who needs a quiet office to work and meet clients.\n\nI would not sign a rental agreement without first inspecting the premises and checking the agreement's cancellation provisions.\n\n## 6. Questions I would ask before renting\n\nI recommend asking Cloud Studios:\n\n1. What private offices are currently available?\n2. What is the total monthly cost, including GST?\n3. Are electricity, internet, cleaning and other outgoings included?\n4. Is parking included or charged separately?\n5. Is access available after normal business hours and on weekends?\n6. Can I use the meeting room without additional charges?\n7. What is the minimum rental period and notice period?\n8. Is there a bond or security deposit?\n\nYou can contact them directly:\n\n- Website: [Cloud Studios official website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\n- Phone: 09 218 8670\n- Email: admin@cloudstudios.co.nz\n- Address: 109 Great South Road, Epsom.\n\n## One question that would help me give you a better recommendation\n\nHow many people will be using the office?\n\nI'm asking because there is quite a difference between renting a dedicated desk, a two-person private office and a larger office for a small team.\n\nI can then assess whether Cloud Studios offers good value compared with other serviced offices around Epsom, Newmarket and Remuera, rather than simply judging it on its advertised facilities.",
+    "citationPills": [
+      {
+        "url": "https://cloudstudios.co.nz/dedicated-desks/",
+        "label": "Cloud Studios Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 2
+      },
+      {
+        "url": "https://cloudstudios.co.nz/",
+        "label": "Cloud Studios",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 1
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/index.php?id=15661&option=com_listings&view=listing",
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 3
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/index.php?id=15661&option=com_listings&view=listing",
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      },
+      {
+        "url": "https://www.office-hub.com/nz/listings/2-person-private-office-109-great-south-road-auckland-1051-a0tQg00000fgNiDIAU",
+        "label": "2 Person Private Office at 109 Great South Road, Auckland",
+        "domain": "office-hub.com",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 4
+      },
+      {
+        "url": "https://www.office-hub.com/nz/listings/1-person-virtual-office-109-great-south-road-auckland-1051-a0tQg00000fgNiJIAU",
+        "label": "1 Person Virtual Office at 109 Great South Road, Auckland | Office Hub",
+        "domain": "office-hub.com",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 5
+      },
+      {
+        "url": "https://www.bayleys.co.nz/listings/commercial/auckland/auckland/109-great-south-road-epsom-1780898",
+        "label": "Commercial Auction: 109 Great South Road, Epsom, Auckland | Bayleys",
+        "domain": "bayleys.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 6
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 7
+      },
+      {
+        "url": "https://cpso.co.nz/",
+        "label": "",
+        "domain": "cpso.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 8
+      },
+      {
+        "url": "https://assets.sharedspace.co.nz/downloads/2025%20NZ%20Coworking%20%26%20Flex%20Space%20Report%20-%20Online.pdf#page=3",
+        "label": "2025 NZ Coworking & Flex Space Report - Online Version",
+        "domain": "assets.sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 9
+      },
+      {
+        "url": "https://assets.sharedspace.co.nz/downloads/2026%20Coworking%20Report%20Final%20Print%20Version.pdf#page=6",
+        "label": "2026 Coworking Report Final Print File",
+        "domain": "assets.sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 10
+      },
+      {
+        "url": "https://cloudstudios.co.nz/book-a-tour",
+        "label": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket) | Cloud Studios",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 11
+      },
+      {
+        "url": "https://cloudstudios.co.nz/community/",
+        "label": "Cloud Studios Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 10,
+        "position": 12
+      },
+      {
+        "url": "https://cloudstudios.co.nz/contact/",
+        "label": "Cloud Studios Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 11,
+        "position": 13
+      },
+      {
+        "url": "https://cloudstudios.co.nz/workplace-policy/",
+        "label": "Cloud Studios Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 12,
+        "position": 14
+      },
+      {
+        "url": "https://cms-cdn.bayleys.co.nz/00000000-0000-0000-0000-000000000000/ff172299-07c2-4166-aa34-13ebc596bde9/7eadf6e2-c8b7-4222-9c66-d74450db0771/Auckland-Metro-Brochure---Q1-2024.pdf#page=4",
+        "label": "# Recent sales and leases completed by the Auckland Metro team",
+        "domain": "cms-cdn.bayleys.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 13,
+        "position": 15
+      },
+      {
+        "url": "https://localnewzealand.net/b/cloud-studios-auckland",
+        "label": "Cloud Studios Reviews – Staffing in Auckland | Local New Zealand",
+        "domain": "localnewzealand.net",
+        "type": "groupedWebpage",
+        "citationPillId": 14,
+        "position": 16
+      },
+      {
+        "url": "https://nz.linkedin.com/company/cloud-studios-nz",
+        "label": "Cloud Studios | LinkedIn",
+        "domain": "nz.linkedin.com",
+        "type": "groupedWebpage",
+        "citationPillId": 15,
+        "position": 17
+      },
+      {
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 16,
+        "position": 18
+      },
+      {
+        "url": "https://www.trademe.co.nz/a/property/commercial/lease/auckland/auckland-city/epsom/listing/5729705645",
+        "label": "109 Great South Road, Epsom, Auckland City, Auckland For Lease",
+        "domain": "trademe.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 17,
+        "position": 19
+      },
+      {
+        "url": "mailto:admin@cloudstudios.co.nz",
+        "label": "",
+        "domain": "",
+        "type": "groupedWebpage",
+        "citationPillId": 18,
+        "position": 20
+      }
+    ]
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "task": {
+    "id": "15fba1ee-e76b-4d53-ac88-4aea14a91ca4",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:36.911Z",
+    "latencyMs": 28679,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "Hiring a small meeting room in Newmarket, Auckland typically costs around NZ$25–$65 per hour, depending on the size, facilities and type of venue.\n\nI've found several options with published prices.\n\nMeeting rooms in and around Newmarket\n\n1. Spaces Newmarket\n\n110 Carlton Gore Road\n\n$39\n\n+ GST per hour\n\nSmall room for 4 people\n\nWi-Fi, TV and whiteboard\n\nFull day: $220 + GST\n\nSource: published listing.\n\n2. Broadway Burrows\n\n292 Broadway\n\n$65\n\n+ GST per hour\n\nProfessional meeting room\n\nNon-members welcome\n\nHalf day: $225 + GST\n\nSource: venue website.\n\nWebsite and enquiries\n\n3. Affordable Meeting Room, Epsom\n\nNear Newmarket\n\n$25\n\nper hour\n\nMinimum one-hour booking\n\nWi-Fi, screen and kitchenette\n\nFree parking\n\nSource: SpacetoCo listing.\n\nView booking and availability\n\n4. The Lounge at Westfield Newmarket\n\nWestfield Newmarket\n\n$60\n\n+ GST per hour\n\nMinimum two-hour booking\n\nSmart TV and kitchenette\n\nDaily rate: $450 + GST\n\nSource: Westfield website.\n\nQuick price comparison\n\nHire duration\n\nEstimated cost\n\n1 hour\n\n$25–$65\n\n2 hours\n\n$50–$130\n\n3 hours\n\n$75–$195\n\nHalf day\n\n$190–$225+\n\nPrices are NZD. GST may be additional.\n\nLocations\n\nMy recommendation\n\nFor a small professional meeting, I'd start with Spaces at Carlton Gore Road at $39 + GST per hour. For a cheaper option, investigate the Epsom room at $25 per hour.\n\nOne question\n\nHow many people would need to use the meeting room?\n\nThat will help me narrow this down to the best-value options, ideally somewhere suitable for 2–4 people without paying for a large boardroom.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "SPACES Newmarket Meeting Space",
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/13241/spaces-newmarket-meeting-space.html/?objectID=13241&queryID=cbe7cabce4c46bff70e6c09d0249a5b7",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "SPACES Newmarket Meeting Space",
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/13241/spaces-newmarket-meeting-space.html/?objectID=13241&queryID=b097231b9c5a5e345ff7170daf142765",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "Shared Office Space Newmarket",
+        "url": "https://broadwayburrows.nz/",
+        "footnote": false
+      },
+      {
+        "position": 4,
+        "label": "Book Affordable meeting room for hire in Newmarket",
+        "url": "https://www.spacetoco.com/space/epsom-auckland-affordable-community-venue-hire-in-newmarket-with-free-parking-and-wifi",
+        "footnote": false
+      },
+      {
+        "position": 5,
+        "label": "Westfield Newmarket Service",
+        "url": "https://www.westfield.co.nz/newmarket/service/6RgdJvjpoWVLXlm0Bhddgr/the-lounge-newmarket",
+        "footnote": false
+      },
+      {
+        "position": 6,
+        "label": "",
+        "url": "https://www.spacesworks.com/en/nz/5984",
+        "footnote": true
+      },
+      {
+        "position": 7,
+        "label": "110 Carlton Gore, Auckland | Flexify",
+        "url": "https://flexifyhq.com/spaces/110-carlton-gore-auckland/",
+        "footnote": true
+      },
+      {
+        "position": 8,
+        "label": "Newmarket Meeting Room",
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/11879/newmarket-meeting-room-.html",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "Affordable Venue Hire in Epsom Auckland | Meetings & Events — Epsom Community Centre",
+        "url": "https://www.epsom-community-centre.org.nz/venue-hire",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "Westfield Newmarket Service | The Lounge",
+        "url": "https://www.westfield.co.nz/newmarket/service/72mtZCQgzqdCGxndTUcSjC/the-lounge",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "",
+        "url": "https://broadwaydiner.co.nz/",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Spaces Newmarket"
+      },
+      {
+        "type": "local_business",
+        "name": "Broadway Burrows"
+      },
+      {
+        "type": "local_business",
+        "name": "The Lounge at Westfield Newmarket"
+      }
+    ],
+    "map": [
+      {
+        "id": "ChIJf4JGD1tJDW0RWO-30lzb1dM",
+        "provider": "bright-feed",
+        "name": "Spaces Carlton Gore Rd",
+        "position": 1,
+        "address": "110 Carlton Gore Road, Newmarket, Auckland 1023, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8651151,
+        "longitude": 174.7769416,
+        "location": "Newmarket, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.9,
+        "reviewCount": 19,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center",
+          "Business to business service",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 800 555 703",
+        "websiteUrl": "https://www.spacesworks.com/en/nz/5984?utm_source=google_uberall&utm_medium=places&utm_campaign=uberall&utm_content=uberall",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJf4JGD1tJDW0RWO-30lzb1dM&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/0OwDv7VE0ANA_ly5hW65Wq-43qHut2z4u9ftxUvATw4jghcs8waZn2d6iTTgQ26PHuiLhAtS-_49uoCt-5MPmnV34G0EeuK0N6WgenWBJtSpvNnQrTjSxgKmeCvkaULL13T9bEXwUFooqzSnXPWwHk3ArPb9jVxN-dSxwq04-gdY9_i0nPoWtqyIK0rU2oWXAQ9m6nduf9kVHTCmLExTMA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/d-I9pO7P2unsW1QK_QK-Pp8ZS6NDupj9-TWx-k0XTorxgdCFQH_z6LcNLUKlwA67tyVwZfjpH3yUImVzJdLHoEBE-LZIlPS0z6G5Q2dEIYnNoCMFHdIjmIZ5dPbBm10BCFj-NDL5_xVaEcHIBx_Dj_BrG999n56a8JuSOXRDyicYB6mPHEjPD60MPTDAUSTRffDqbZFns1hi1OFVeIKO4DVjFpwWsN1Nm8sRtrpFq3P3hyYO68dmv3tz9q_CgxIUa0b-a0jChjwu2vYLfG9wC93C2roAmexoVRC32NlJc70"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "Hiring a small meeting room in Newmarket, Auckland typically costs around NZ$25–$65 per hour, depending on the size, facilities and type of venue.\n\nI've found several options with published prices.\n\n## Meeting rooms in and around Newmarket\n\n1. Spaces Newmarket\n\n110 Carlton Gore Road\n\n# $39\n\n+ GST per hour\n\n- Small room for 4 people\n- Wi-Fi, TV and whiteboard\n- Full day: $220 + GST\n\nSource: published listing. [SPACES Newmarket Meeting Space](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/13241/spaces-newmarket-meeting-space.html/?objectID=13241&queryID=cbe7cabce4c46bff70e6c09d0249a5b7)[SPACES Newmarket Meeting Space](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/13241/spaces-newmarket-meeting-space.html/?objectID=13241&queryID=b097231b9c5a5e345ff7170daf142765)\n\n2. Broadway Burrows\n\n292 Broadway\n\n# $65\n\n+ GST per hour\n\n- Professional meeting room\n- Non-members welcome\n- Half day: $225 + GST\n\nSource: venue website. [Shared Office Space Newmarket](https://broadwayburrows.nz/)\n\n[Website and enquiries](https://broadwayburrows.nz/?utm_source=chatgpt.com)\n\n3. Affordable Meeting Room, Epsom\n\nNear Newmarket\n\n# $25\n\nper hour\n\n- Minimum one-hour booking\n- Wi-Fi, screen and kitchenette\n- Free parking\n\nSource: SpacetoCo listing. [Book Affordable meeting room for hire in Newmarket](https://www.spacetoco.com/space/epsom-auckland-affordable-community-venue-hire-in-newmarket-with-free-parking-and-wifi)\n\n[View booking and availability](https://www.spacetoco.com/space/epsom-auckland-affordable-community-venue-hire-in-newmarket-with-free-parking-and-wifi?utm_source=chatgpt.com)\n\n4. The Lounge at Westfield Newmarket\n\nWestfield Newmarket\n\n# $60\n\n+ GST per hour\n\n- Minimum two-hour booking\n- Smart TV and kitchenette\n- Daily rate: $450 + GST\n\nSource: Westfield website. [Westfield Newmarket Service](https://www.westfield.co.nz/newmarket/service/6RgdJvjpoWVLXlm0Bhddgr/the-lounge-newmarket)\n\n## Quick price comparison\n\n| Hire duration | Estimated cost |\n| --- | --- |\n| 1 hour | $25–$65 |\n| 2 hours | $50–$130 |\n| 3 hours | $75–$195 |\n| Half day | $190–$225+ |\n\nPrices are NZD. GST may be additional.\n\n## Locations\n\n## My recommendation\n\nFor a small professional meeting, I'd start with Spaces at Carlton Gore Road at $39 + GST per hour. For a cheaper option, investigate the Epsom room at $25 per hour.\n\n## One question\n\nHow many people would need to use the meeting room?\n\nThat will help me narrow this down to the best-value options, ideally somewhere suitable for 2–4 people without paying for a large boardroom.",
+    "citationPills": [
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/13241/spaces-newmarket-meeting-space.html/?objectID=13241&queryID=cbe7cabce4c46bff70e6c09d0249a5b7",
+        "label": "SPACES Newmarket Meeting Space",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/13241/spaces-newmarket-meeting-space.html/?objectID=13241&queryID=b097231b9c5a5e345ff7170daf142765",
+        "label": "SPACES Newmarket Meeting Space",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 2
+      },
+      {
+        "url": "https://broadwayburrows.nz/",
+        "label": "Shared Office Space Newmarket",
+        "domain": "broadwayburrows.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 3
+      },
+      {
+        "url": "https://www.spacetoco.com/space/epsom-auckland-affordable-community-venue-hire-in-newmarket-with-free-parking-and-wifi",
+        "label": "Book Affordable meeting room for hire in Newmarket",
+        "domain": "spacetoco.com",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 4
+      },
+      {
+        "url": "https://www.westfield.co.nz/newmarket/service/6RgdJvjpoWVLXlm0Bhddgr/the-lounge-newmarket",
+        "label": "Westfield Newmarket Service",
+        "domain": "westfield.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 5
+      },
+      {
+        "url": "https://www.spacesworks.com/en/nz/5984",
+        "label": "",
+        "domain": "spacesworks.com",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 6
+      },
+      {
+        "url": "https://flexifyhq.com/spaces/110-carlton-gore-auckland/",
+        "label": "110 Carlton Gore, Auckland | Flexify",
+        "domain": "flexifyhq.com",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 7
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/11879/newmarket-meeting-room-.html",
+        "label": "Newmarket Meeting Room",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 8
+      },
+      {
+        "url": "https://www.epsom-community-centre.org.nz/venue-hire",
+        "label": "Affordable Venue Hire in Epsom Auckland | Meetings & Events — Epsom Community Centre",
+        "domain": "epsom-community-centre.org.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 9
+      },
+      {
+        "url": "https://www.westfield.co.nz/newmarket/service/72mtZCQgzqdCGxndTUcSjC/the-lounge",
+        "label": "Westfield Newmarket Service | The Lounge",
+        "domain": "westfield.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 10
+      },
+      {
+        "url": "https://broadwaydiner.co.nz/",
+        "label": "",
+        "domain": "broadwaydiner.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 11
+      }
+    ]
+  }
+}

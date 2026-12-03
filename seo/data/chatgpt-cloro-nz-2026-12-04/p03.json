@@ -1,0 +1,423 @@
+{
+  "task": {
+    "id": "d9ed8b68-64f0-4802-b383-6e06766354c0",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:33.432Z",
+    "latencyMs": 22878,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "For 3 days a week in Auckland, I'd budget NZ$325–$500 per month if you're happy with a shared or hybrid desk, or around NZ$430–$650 per month for a genuinely dedicated desk that's yours permanently.\n\nThere is one particularly good-value option: some Auckland offices offer a three-days-per-week membership rather than charging you for a full-time dedicated desk.\n\nCheapest options worth considering\n\nPrices below are NZD. I've distinguished GST-inclusive from GST-exclusive pricing.\n\nWorkspace\n\nArrangement\n\nPrice\n\n43 High Street, CBD\n\n3-day hybrid membership\n\n$325 + GST/month\n\nOffice.101, Penrose\n\nPermanent dedicated desk\n\n$100/week\n\nAnother Studio, Kingsland\n\nPermanent dedicated desk\n\n$115/week\n\nThinkspace, Onehunga\n\nPermanent dedicated desk\n\n$400 + GST/month\n\n1. 43 High Street – best value for 3 days/week\n\nBest budget fit\n\n$325 + GST/month ($373.75 including GST).\n\nThree nominated days per week.\n\nFurnished desk, 24/7 access on your nominated days.\n\nBoardroom access, fibre-backed Wi-Fi, kitchen and coffee.\n\nQuiet, small professional office rather than a large coworking floor.\n\nNo permanently assigned desk or personal storage.\n\nThis is probably the best match if you don't need the same physical desk every day.\n\nView 43 High Street membership and contact details\n\n2. Office.101 – cheapest permanent desk\n\nOffice.101\n\n$100/week\n\nApproximately $433/month\n\nDedicated desk.\n\nOpposite Penrose train station.\n\n24-hour access.\n\nA good option if you want your own desk and don't mind paying for it full-time even when you're not there.\n\n3. Another Studio – Kingsland\n\nAnother Studio\n\n$115/week\n\nApproximately $498/month\n\nPermanent dedicated desk.\n\n24-hour access.\n\nSmall, quieter coworking environment.\n\nKitchen, shower and printing facilities.\n\nA nice alternative if you prefer a smaller, independent workspace.\n\n4. Thinkspace – Onehunga\n\nThinkspace – Onehunga\n\n$400/month + GST\n\nApproximately $460/month including GST\n\nPermanent dedicated desk.\n\n24/7 access.\n\nAccess to all seven Thinkspace locations.\n\nLockable drawer and meeting-room credits.\n\nMonth-to-month membership.\n\nThinkspace official pricing\n\nWhere they are\n\nWhat I'd actually choose\n\nFor your situation, I'd narrow it down to:\n\nCheapest overall: 43 High Street at $373.75/month including GST, provided a shared desk on three fixed days is sufficient.\n\nCheapest proper dedicated desk: Office.101 at $100/week.\n\nBest small-workspace alternative: Another Studio at $115/week.\n\nOne important distinction: a permanent dedicated desk usually costs the same whether you use it three or five days a week.\n\nOne question that could change my recommendations\n\nWhich part of Auckland would you ideally work from?\n\nFor example, CBD, Ponsonby, Newmarket, Kingsland, North Shore, Mt Eden, or somewhere else?\n\nThat would help me find the cheapest genuinely good options without recommending somewhere that takes you an hour to commute to.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "View 43 High Street membership and contact details",
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/16118/dedicated-desks-in-secure-auckland-cbd-office.html/?objectID=16118&queryID=07d8dba1c92af0cf5c86733edd53def3",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "Thinkspace official pricing",
+        "url": "https://thinkspace.nz/pricing/",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "",
+        "url": "https://office101.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 4,
+        "label": "",
+        "url": "http://www.anotherstudio.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 5,
+        "label": "Penrose Co-Working Space - Office101",
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/15453/penrose-coworking-space---office.101.html",
+        "footnote": true
+      },
+      {
+        "position": 6,
+        "label": "Onehunga Coworking Space | $400/month | Thinkspace",
+        "url": "https://thinkspace.nz/onehunga/",
+        "footnote": true
+      },
+      {
+        "position": 7,
+        "label": "Another Studio | Kingsland, Auckland",
+        "url": "https://anotherstudio.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 8,
+        "label": "2026 Coworking Report Final Print File",
+        "url": "https://assets.sharedspace.co.nz/downloads/2026%20Coworking%20Report%20Final%20Print%20Version.pdf#page=6",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "Coworking Spaces in Auckland (2026): Day Pass Prices",
+        "url": "https://getnomadr.com/cities/auckland/coworking_work_friendly_spaces",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "Coworking loft in Mt Eden | Idea Foundry, Dominion Road",
+        "url": "https://ideafoundryloft.com/",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "Coworking FAQ | Idea Foundry Mt Eden",
+        "url": "https://ideafoundryloft.com/faq",
+        "footnote": true
+      },
+      {
+        "position": 12,
+        "label": "Light-filled boutique coworking on K Road",
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/15875/light-filled-boutique-coworking-on-k-road",
+        "footnote": true
+      },
+      {
+        "position": 13,
+        "label": "Hot Desking - Wynyard Quarter",
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/7900/hot-desking-wynyard-quarter",
+        "footnote": true
+      },
+      {
+        "position": 14,
+        "label": "Shared Office Space West-Auckland",
+        "url": "https://www.sharespace.co.nz/",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Office.101"
+      },
+      {
+        "type": "local_business",
+        "name": "Another Studio"
+      },
+      {
+        "type": "company",
+        "name": "Thinkspace"
+      }
+    ],
+    "map": [
+      {
+        "id": "ChIJbVAsmM1JDW0RUonSnkji8T8",
+        "provider": "bright-feed",
+        "name": "Office.101",
+        "position": 1,
+        "address": "101c Station Road, Penrose, Auckland 1061, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.9119994,
+        "longitude": 174.8141269,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 5,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Conference center",
+          "Event venue",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 21 242 9964",
+        "websiteUrl": "https://office101.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJbVAsmM1JDW0RUonSnkji8T8&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/SKq3lo7pYisTQMwqAOmNd-5m2uwPsLxHOaPjLqsVx6Oghr_tNsqLCeSVx8Y4TkSOmCUVdSXgEWDeSOCGXww6uwgtH9_2dRYy3oBs0hyrVfX8wUUab_4K6B4lQyOs0jBhBWoFbfuzw61tuvQRfLUqbIix0xM3Y4QWh7QbuxXb_Ho_UYM9OH__pneGc1jJCmV0wP-sSWZNKKB27GdQ7aQ7Hg?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/SdJvK6uJYPMnzEY7iEf-_ELasD-JmpiUq9qlO8258E0pW8ieZ8jqVJobm_7w6ACGspyCSu7oWn60j3aVTol55Z4aTvIY1EUn7QHdCilljERctDDqDC530vlf6VYYTcPUgBrcS6u_vkeXiLbAwoWaFZcHNuaeatVewY9VT8Jzj0dXAsSNhJkzG_SbwYVelNzW0EYu2RsMtv1cqGmyNToe7tYj_wEI5k2hPrAp0COupqSM97vd23rwoV1esGHqL2_LupC9-fZsL49aXTT-2LxiKJrNKAPUAeJ6M7xS3saDBg8"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJz_inzSFHDW0RZiYnW54fhUI",
+        "provider": "bright-feed",
+        "name": "Another Studio",
+        "position": 2,
+        "address": "5x Central Road, Kingsland, Auckland 1021, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.870848,
+        "longitude": 174.7451386,
+        "location": "Auckland, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": null,
+        "reviewCount": 0,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": null,
+        "websiteUrl": "http://www.anotherstudio.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJz_inzSFHDW0RZiYnW54fhUI&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-1/XHIuL5YtoHw5GAGUT-SqjWzPxToCGf-VWHT680vHH5qhCED1bnkfNvicu1ez6X5UitruLWTF4MAjEuTnV4m9ulPasu4_g2w_twOk6OO-8cFR691gVWPxlCVYCv5yneRIZEcwxYLUj102evjHGET5miGYbizwBEhx9vG5mZyRKtjfnl_T3ThwRjH0Ar5pUyj4B9ePDx_4S8SOYqmdurCDFFKjLochTJLj11vG03j1Vy7fYR3wRfNHHmHW7H2TVNaMl0TE3RGDr18H1_i8zYvjUd57G9ubolsL8U0lxydLh1c",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/qTBieP_DHnexPJSzIrLmMdWMCd2LKJzhOU7OtkbNPPsUAqO1qsFdzxtgBhB8wNDa_PzsfYP7Uprp5LOhynFY-s0zYQvMEkbyJRpQgF3jr3v4X3KGf71d1xl4U6eaDrLZ3WHROW3lHiDA5GCRplg9yNK9TgOsbWq1OtpDBzvPTLpmodXXOJGrMnJ8lIQe6uRkJSdBcDlCUOCaKZgD7foSE_01UEM-7S45iQxNtuofEt0bqsgK-EEyIpVU1YXyuVj5"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "1800"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "1800"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "1800"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "1800"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "1800"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0830",
+          "end": "1800"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": null,
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "For 3 days a week in Auckland, I'd budget NZ$325–$500 per month if you're happy with a shared or hybrid desk, or around NZ$430–$650 per month for a genuinely dedicated desk that's yours permanently.\n\nThere is one particularly good-value option: some Auckland offices offer a three-days-per-week membership rather than charging you for a full-time dedicated desk.\n\n## Cheapest options worth considering\n\nPrices below are NZD. I've distinguished GST-inclusive from GST-exclusive pricing.\n\n| Workspace | Arrangement | Price |\n| --- | --- | --- |\n| 43 High Street, CBD | 3-day hybrid membership | $325 + GST/month |\n| Office.101, Penrose | Permanent dedicated desk | $100/week |\n| Another Studio, Kingsland | Permanent dedicated desk | $115/week |\n| Thinkspace, Onehunga | Permanent dedicated desk | $400 + GST/month |\n\n### 1. 43 High Street – best value for 3 days/week\n\nBest budget fit\n\n- $325 + GST/month ($373.75 including GST).\n- Three nominated days per week.\n- Furnished desk, 24/7 access on your nominated days.\n- Boardroom access, fibre-backed Wi-Fi, kitchen and coffee.\n- Quiet, small professional office rather than a large coworking floor.\n- No permanently assigned desk or personal storage.\n\nThis is probably the best match if you don't need the same physical desk every day.\n\n[View 43 High Street membership and contact details](https://www.sharedspace.co.nz/listings/detail/office-space/auckland/16118/dedicated-desks-in-secure-auckland-cbd-office.html/?objectID=16118&queryID=07d8dba1c92af0cf5c86733edd53def3&utm_source=chatgpt.com)\n\n### 2. Office.101 – cheapest permanent desk\n\nOffice.101\n\n# $100/week\n\nApproximately $433/month\n\n- Dedicated desk.\n- Opposite Penrose train station.\n- 24-hour access.\n\nA good option if you want your own desk and don't mind paying for it full-time even when you're not there.\n\n### 3. Another Studio – Kingsland\n\nAnother Studio\n\n# $115/week\n\nApproximately $498/month\n\n- Permanent dedicated desk.\n- 24-hour access.\n- Small, quieter coworking environment.\n- Kitchen, shower and printing facilities.\n\nA nice alternative if you prefer a smaller, independent workspace.\n\n### 4. Thinkspace – Onehunga\n\nThinkspace – Onehunga\n\n# $400/month + GST\n\nApproximately $460/month including GST\n\n- Permanent dedicated desk.\n- 24/7 access.\n- Access to all seven Thinkspace locations.\n- Lockable drawer and meeting-room credits.\n- Month-to-month membership.\n\n[Thinkspace official pricing](https://thinkspace.nz/pricing/?utm_source=chatgpt.com)\n\n## Where they are\n\n## What I'd actually choose\n\nFor your situation, I'd narrow it down to:\n\n- Cheapest overall: 43 High Street at $373.75/month including GST, provided a shared desk on three fixed days is sufficient.\n- Cheapest proper dedicated desk: Office.101 at $100/week.\n- Best small-workspace alternative: Another Studio at $115/week.\n\nOne important distinction: a permanent dedicated desk usually costs the same whether you use it three or five days a week.\n\n## One question that could change my recommendations\n\nWhich part of Auckland would you ideally work from?\n\nFor example, CBD, Ponsonby, Newmarket, Kingsland, North Shore, Mt Eden, or somewhere else?\n\nThat would help me find the cheapest genuinely good options without recommending somewhere that takes you an hour to commute to.",
+    "citationPills": [
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/16118/dedicated-desks-in-secure-auckland-cbd-office.html/?objectID=16118&queryID=07d8dba1c92af0cf5c86733edd53def3",
+        "label": "View 43 High Street membership and contact details",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://thinkspace.nz/pricing/",
+        "label": "Thinkspace official pricing",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "https://office101.co.nz/",
+        "label": "",
+        "domain": "office101.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      },
+      {
+        "url": "http://www.anotherstudio.co.nz/",
+        "label": "",
+        "domain": "anotherstudio.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 4
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/office-space/auckland/15453/penrose-coworking-space---office.101.html",
+        "label": "Penrose Co-Working Space - Office101",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 5
+      },
+      {
+        "url": "https://thinkspace.nz/onehunga/",
+        "label": "Onehunga Coworking Space | $400/month | Thinkspace",
+        "domain": "thinkspace.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 6
+      },
+      {
+        "url": "https://anotherstudio.co.nz/",
+        "label": "Another Studio | Kingsland, Auckland",
+        "domain": "anotherstudio.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 7
+      },
+      {
+        "url": "https://assets.sharedspace.co.nz/downloads/2026%20Coworking%20Report%20Final%20Print%20Version.pdf#page=6",
+        "label": "2026 Coworking Report Final Print File",
+        "domain": "assets.sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 8
+      },
+      {
+        "url": "https://getnomadr.com/cities/auckland/coworking_work_friendly_spaces",
+        "label": "Coworking Spaces in Auckland (2026): Day Pass Prices",
+        "domain": "getnomadr.com",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 9
+      },
+      {
+        "url": "https://ideafoundryloft.com/",
+        "label": "Coworking loft in Mt Eden | Idea Foundry, Dominion Road",
+        "domain": "ideafoundryloft.com",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 10
+      },
+      {
+        "url": "https://ideafoundryloft.com/faq",
+        "label": "Coworking FAQ | Idea Foundry Mt Eden",
+        "domain": "ideafoundryloft.com",
+        "type": "groupedWebpage",
+        "citationPillId": 10,
+        "position": 11
+      },
+      {
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/15875/light-filled-boutique-coworking-on-k-road",
+        "label": "Light-filled boutique coworking on K Road",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 11,
+        "position": 12
+      },
+      {
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/7900/hot-desking-wynyard-quarter",
+        "label": "Hot Desking - Wynyard Quarter",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 12,
+        "position": 13
+      },
+      {
+        "url": "https://www.sharespace.co.nz/",
+        "label": "Shared Office Space West-Auckland",
+        "domain": "sharespace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 13,
+        "position": 14
+      }
+    ]
+  }
+}

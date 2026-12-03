@@ -1,0 +1,525 @@
+{
+  "task": {
+    "id": "698d827b-fe27-47e8-9d72-aab52f069ac9",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:40.739Z",
+    "latencyMs": 32347,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "Yes. There are a few good options around Epsom and Newmarket that would suit a home-based accountant who wants a professional business address without committing to a full-time office.\n\nI'd focus on a virtual office or business-address membership with bookable meeting rooms. That gives you a professional address for correspondence and client-facing purposes, while keeping your overheads low.\n\nI found three particularly relevant options.\n\nBest options around Epsom\n\n1. Cloud Studios — Epsom\n\nClosest match\n\nLevel 2, 109 Great South Road, Epsom\n\nThis is probably the first place I'd contact. It offers:\n\nProfessional Epsom business address.\n\nVirtual office services.\n\nMeeting rooms for client appointments.\n\nMail-handling options to enquire about.\n\nOn-site parking.\nMeeting rooms: from $60 + GST per hour.\n\nWebsite: Cloud Studios .\n\nPhone: 09 218 8670.\n\nThe virtual-office package price and exact mail-handling inclusions need confirmation.\n\n2. mCubed Offices — Mount Eden\n\nSuite 106, The Zone, 23 Edwin Street, Mount Eden\n\nAnother good option for a small professional practice.\n\nVirtual office and business address services.\n\nMail handling.\n\nMeeting rooms and executive boardroom.\n\nBoardroom hire advertised from $50 + GST per hour.\n\nWebsite: mCubed Offices .\n\nPhone: 09 630 3530.\n\n3. Spaces Carlton Gore Road — Newmarket\n\n110 Carlton Gore Road, Newmarket\n\nWorth considering if you want a more established serviced-office environment.\n\nVirtual office and business address packages.\n\nMail-handling services.\n\nFlexible office arrangements.\n\nProfessional meeting facilities.\n\nWebsite: Spaces .\n\nContact them for current virtual-office and meeting-room pricing.\n\nWhere they are\n\nAnother option: Broadway Burrows, Newmarket\n\nBroadway Burrows is also worth investigating.\n\nAddress: 292 Broadway, opposite Westfield Newmarket.\n\nBusiness postal address included with membership.\n\nMeeting room available to non-members.\n\nMeeting room: $65 + GST per hour.\n\nHalf day: $225 + GST.\n\nFull day: $375 + GST.\n\nMembership from $150 + GST per week on a month-to-month basis.\n\nWebsite: Broadway Burrows .\n\nThis is more expensive if you only need an address and occasional meeting room, but it offers a nice professional environment.\n\nMy recommendation\n\nI'd start with Cloud Studios. It is actually in Epsom, and its combination of virtual office facilities and hourly meeting-room hire sounds closest to what you're looking for.\n\nOne important point for an accounting practice: before signing up, confirm whether the address can be used as:\n\nYour business correspondence address.\n\nYour website and invoice address.\n\nYour company's registered office and address for service, if applicable.\n\nYour mail-handling address, including confidential client correspondence.\n\nAlso ask about mail security and confidentiality.\n\nWhat I'd ask Cloud Studios\n\nEmail\n\nSubject\nEnquiry – Virtual Office and Meeting Room Hire\n\nHi,\n\nI'm a self-employed accountant currently working from home in the Epsom area.\n\nI'm interested in having a professional business address that I can use for my accounting practice, along with the ability to book a private meeting room when I need to meet clients.\n\nCould you please let me know:\n\nDo you offer a virtual office or business address package?\nCan I use the address on my website, invoices and business correspondence?\nDo you provide mail collection and forwarding?\nCan I book a private meeting room by the hour as needed?\nWhat are the monthly costs for the business address, and are there any additional meeting-room charges?\n\nI'm looking for a flexible arrangement rather than a permanent office or desk.\n\nMany thanks.\n\nOne question that would help narrow this down: Would you ideally like to keep the total cost under $100 per month, excluding occasional meeting-room hire? That would help distinguish a simple virtual-office arrangement from a coworking membership.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket)",
+        "url": "https://cloudstudios.co.nz/book-a-tour",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "mCubed Offices",
+        "url": "https://www.mcubed.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "Spaces",
+        "url": "https://www.spacesworks.com/",
+        "footnote": false
+      },
+      {
+        "position": 4,
+        "label": "Broadway Burrows",
+        "url": "https://broadwayburrows.nz/",
+        "footnote": false
+      },
+      {
+        "position": 5,
+        "label": "Virtual Offices Across Auckland Region",
+        "url": "https://book.wezoo.com/new-zealand/auckland-region/virtual-offices",
+        "footnote": true
+      },
+      {
+        "position": 6,
+        "label": "Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/dedicated-desks/",
+        "footnote": true
+      },
+      {
+        "position": 7,
+        "label": "Cloud Studios Reviews – Staffing in Auckland | Local New Zealand",
+        "url": "https://localnewzealand.net/b/cloud-studios-auckland",
+        "footnote": true
+      },
+      {
+        "position": 8,
+        "label": "Cloud Studios | LinkedIn",
+        "url": "https://nz.linkedin.com/company/cloud-studios-nz",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "CLOUD39",
+        "url": "https://www.cloud39.co.nz/virtual-office/",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "109 Great South Road, Auckland, 1051 - Office For Lease | Office Hub",
+        "url": "https://www.office-hub.com/nz/properties/109-great-south-road-auckland-auckland-a0vQg00000aZfgHIAS?workspaceType=virtual-office",
+        "footnote": true
+      },
+      {
+        "position": 12,
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "url": "https://www.sharedspace.co.nz/listings/detail/index.php?id=15661&option=com_listings&view=listing",
+        "footnote": true
+      },
+      {
+        "position": 13,
+        "label": "109 Great South Road, Epsom, Auckland City, Auckland For Lease",
+        "url": "https://www.trademe.co.nz/a/property/commercial/lease/auckland/auckland-city/epsom/listing/5729705645",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Cloud Studios"
+      },
+      {
+        "type": "local_business",
+        "name": "mCubed Offices"
+      },
+      {
+        "type": "local_business",
+        "name": "Spaces Carlton Gore Road"
+      },
+      {
+        "type": "local_business",
+        "name": "Broadway Burrows"
+      }
+    ],
+    "map": [
+      {
+        "id": "ChIJ5-zcQxZJDW0Rg-FxiSvi2cY",
+        "provider": "bright-feed",
+        "name": "Cloud Studios",
+        "position": 1,
+        "address": "109 Great South Road, Epsom, Auckland 1051, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8844193,
+        "longitude": 174.7862103,
+        "location": "Epsom, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 35,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 218 8670",
+        "websiteUrl": "https://cloudstudios.co.nz/",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJ5-zcQxZJDW0Rg-FxiSvi2cY&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/aBDLuuSXgdgUgkAqjHhz2dgb6XTV9YQI0NLJ92q9z93UIelkNNgVn9ffwVrtArMhq8akTV3M-qk3UOgCQ3tbS2eRIO6aHKShIkkQuTogOb8RIgdQfiMr4F0aTkp_itp_8EwSOl2PN9ytQGkZRKzrPwIq5RJro0h144v5ZOz8DQIKaHlsUGycJc_KGAYDZMgSj3k3zr2kX40FZj_hrSNVAA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/_ULSxFF_HRDn0VvfVJgMK4HoXjvsnHPHEnCreEn3Da1VBX3eRcph8ufGx6M5He-nTx6FC4tNQd28haLlT6cD1F1N4mcVjxcOAfjsgNxlsDS6DCrpWIXEcpaUDk0gxSvEOl08yq3v8BRQTkNraqxGiT1Aost4v5q3JJQbdHCzZGgH2_3CBp_0aBlyNus7BAWeBJ2YKlsULkkqAihuquBXyPCSPMG0gj1lOK0vAwyuHGVNUYeLPm16q_aT0o3lyKrbs8WIOeCfu8n1XbbrWf8UvwsgKqzJAun49LsjNTTI31M"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "0200"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "0200"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0800",
+          "end": "0200"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJ2yoBWsVHDW0RxV-LEqoMJCw",
+        "provider": "bright-feed",
+        "name": "mCubed Offices Limited",
+        "position": 2,
+        "address": "Suite 106, The Zone, 23 Edwin Street, Mount Eden, Auckland 1024, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8708777,
+        "longitude": 174.7621367,
+        "location": "Epsom, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.5,
+        "reviewCount": 2,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Virtual office rental",
+          "Office space rental agency",
+          "Telephone answering service"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 630 3530",
+        "websiteUrl": null,
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id:ChIJ2yoBWsVHDW0RxV-LEqoMJCw&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/ldgtl_kAZ0VkXPVItlvj7x32zXua_0Pd335SmUHRcMXH4DjO4DXpXncuLTDMDPc7AU3Smj8HyZRKM-_ueBb-85tbB_8VkFE3snZPQ6P9sVYPb5a2g1bUBx6HSxglU9auMccq77pfv6NLyuVL08wix6niudwYTNWgYI6SeUto7X1hULwHGGheqaQbDC-eCLrx7hFCXW-f89KJykG9OWVkVQ?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/QnSxtweACVtBjJdu2TteLP9GBn2JFrg1wwsiRN4ZuudM4yybat6iK4LniulZdDAW1zzvdCXRoB14qaVX8ZEfI6OG7ywiOSV3nbkZYQtHK2aJPKAKwmOqKuPKyM5KArjLnDK32QrUspxf-XdzaAA5S0BL1bzIq2DpSehOyS0BZfk3Jtzmr5aHTYZTBxBDvFgdFBREs6Ul5A5NIqgyLjmTfgZ-UEqVRMA0qb7S2eCCFB6GQLjpyczQdNc1_sTH-kuH5dU9XfsyX9VYH5s-2bW16zxmnq7OuGN1hA5ZOxhlaY4"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "1700"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0830",
+          "end": "1700"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible parking lot"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      },
+      {
+        "id": "ChIJf4JGD1tJDW0RWO-30lzb1dM",
+        "provider": "bright-feed",
+        "name": "Spaces Carlton Gore Rd",
+        "position": 3,
+        "address": "110 Carlton Gore Road, Newmarket, Auckland 1023, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8651151,
+        "longitude": 174.7769416,
+        "location": "Epsom, Auckland, New Zealand",
+        "distanceMeters": null,
+        "rating": 4.9,
+        "reviewCount": 19,
+        "ratingScale": 5,
+        "reviews": null,
+        "reviewHighlights": null,
+        "categories": [
+          "Coworking space",
+          "Business center",
+          "Business to business service",
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": null,
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 800 555 703",
+        "websiteUrl": "https://www.spacesworks.com/en/nz/5984?utm_source=google_uberall&utm_medium=places&utm_campaign=uberall&utm_content=uberall",
+        "providerUrl": "https://www.google.com/maps/place/?q=place_id%3AChIJf4JGD1tJDW0RWO-30lzb1dM&hl=en",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/0OwDv7VE0ANA_ly5hW65Wq-43qHut2z4u9ftxUvATw4jghcs8waZn2d6iTTgQ26PHuiLhAtS-_49uoCt-5MPmnV34G0EeuK0N6WgenWBJtSpvNnQrTjSxgKmeCvkaULL13T9bEXwUFooqzSnXPWwHk3ArPb9jVxN-dSxwq04-gdY9_i0nPoWtqyIK0rU2oWXAQ9m6nduf9kVHTCmLExTMA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/mhhLOPuK97dD0ppbkYVDvSNZSCpHKlxgiYp1JyApsFU9tcJuuggGsaziczMBqVkDTeiomFjcADi52Dxlw9Io7CouKhCMNRQxjTYv-DpG46ZAAfhMuyn54Ohy_vj_9jsSp0X-JpBMXU0SDlYjoxFaGSKswEQXQmrSnAHmrlvWTXRXcO9KkNUZ_zpA_kRUCp6AGJAynXLV5VrRz4bmJqEkG7mGLhCmbkj0tm8AmYvQZy5dUeyFAS2cHHFnYQKngO_ZF1G7zJ4juUe6_3cNV39v-kcCTS61z4rBLTz7esQvoKA"
+        ],
+        "providerImages": null,
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": null,
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "Yes. There are a few good options around Epsom and Newmarket that would suit a home-based accountant who wants a professional business address without committing to a full-time office.\n\nI'd focus on a virtual office or business-address membership with bookable meeting rooms. That gives you a professional address for correspondence and client-facing purposes, while keeping your overheads low.\n\nI found three particularly relevant options.\n\n## Best options around Epsom\n\n1. Cloud Studios — Epsom\n\nClosest match\n\nLevel 2, 109 Great South Road, Epsom\n\nThis is probably the first place I'd contact. It offers:\n\n- Professional Epsom business address.\n- Virtual office services.\n- Meeting rooms for client appointments.\n- Mail-handling options to enquire about.\n- On-site parking.\n  Meeting rooms: from $60 + GST per hour.\n\nWebsite: [Cloud Studios](https://cloudstudios.co.nz/?utm_source=chatgpt.com).\n\nPhone: 09 218 8670.\n\nThe virtual-office package price and exact mail-handling inclusions need confirmation. [Cloud Studios](https://cloudstudios.co.nz/)[Book a Tour | Private Offices & Desks in Epsom (Near Newmarket)](https://cloudstudios.co.nz/book-a-tour)\n\n2. mCubed Offices — Mount Eden\n\nSuite 106, The Zone, 23 Edwin Street, Mount Eden\n\nAnother good option for a small professional practice.\n\n- Virtual office and business address services.\n- Mail handling.\n- Meeting rooms and executive boardroom.\n- Boardroom hire advertised from $50 + GST per hour.\n\nWebsite: [mCubed Offices](https://www.mcubed.co.nz/?utm_source=chatgpt.com).\n\nPhone: 09 630 3530.\n\n3. Spaces Carlton Gore Road — Newmarket\n\n110 Carlton Gore Road, Newmarket\n\nWorth considering if you want a more established serviced-office environment.\n\n- Virtual office and business address packages.\n- Mail-handling services.\n- Flexible office arrangements.\n- Professional meeting facilities.\n\nWebsite: [Spaces](https://www.spacesworks.com/?utm_source=chatgpt.com).\n\nContact them for current virtual-office and meeting-room pricing.\n\n## Where they are\n\n## Another option: Broadway Burrows, Newmarket\n\nBroadway Burrows is also worth investigating.\n\n- Address: 292 Broadway, opposite Westfield Newmarket.\n- Business postal address included with membership.\n- Meeting room available to non-members.\n- Meeting room: $65 + GST per hour.\n- Half day: $225 + GST.\n- Full day: $375 + GST.\n- Membership from $150 + GST per week on a month-to-month basis.\n\nWebsite: [Broadway Burrows](https://broadwayburrows.nz/?utm_source=chatgpt.com). [Shared Office Space Newmarket](https://broadwayburrows.nz/)\n\nThis is more expensive if you only need an address and occasional meeting room, but it offers a nice professional environment.\n\n## My recommendation\n\nI'd start with Cloud Studios. It is actually in Epsom, and its combination of virtual office facilities and hourly meeting-room hire sounds closest to what you're looking for.\n\nOne important point for an accounting practice: before signing up, confirm whether the address can be used as:\n\n- Your business correspondence address.\n- Your website and invoice address.\n- Your company's registered office and address for service, if applicable.\n- Your mail-handling address, including confidential client correspondence.\n\nAlso ask about mail security and confidentiality.\n\n## What I'd ask Cloud Studios\n\nEmail\n\nSubject\n:   Enquiry – Virtual Office and Meeting Room Hire\n\nHi,\n\nI'm a self-employed accountant currently working from home in the Epsom area.\n\nI'm interested in having a professional business address that I can use for my accounting practice, along with the ability to book a private meeting room when I need to meet clients.\n\nCould you please let me know:\n\n1. Do you offer a virtual office or business address package?\n2. Can I use the address on my website, invoices and business correspondence?\n3. Do you provide mail collection and forwarding?\n4. Can I book a private meeting room by the hour as needed?\n5. What are the monthly costs for the business address, and are there any additional meeting-room charges?\n\nI'm looking for a flexible arrangement rather than a permanent office or desk.\n\nMany thanks.\n\nOne question that would help narrow this down: Would you ideally like to keep the total cost under $100 per month, excluding occasional meeting-room hire? That would help distinguish a simple virtual-office arrangement from a coworking membership.",
+    "citationPills": [
+      {
+        "url": "https://cloudstudios.co.nz/",
+        "label": "Cloud Studios",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0
+      },
+      {
+        "url": "https://cloudstudios.co.nz/book-a-tour",
+        "label": "Book a Tour | Private Offices & Desks in Epsom (Near Newmarket)",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://broadwayburrows.nz/",
+        "label": "Shared Office Space Newmarket",
+        "domain": "broadwayburrows.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 4
+      },
+      {
+        "url": "https://www.mcubed.co.nz/",
+        "label": "mCubed Offices",
+        "domain": "mcubed.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 2
+      },
+      {
+        "url": "https://www.spacesworks.com/",
+        "label": "Spaces",
+        "domain": "spacesworks.com",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 3
+      },
+      {
+        "url": "https://book.wezoo.com/new-zealand/auckland-region/virtual-offices",
+        "label": "Virtual Offices Across Auckland Region",
+        "domain": "book.wezoo.com",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 5
+      },
+      {
+        "url": "https://cloudstudios.co.nz/dedicated-desks/",
+        "label": "Cloud Studios Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 6
+      },
+      {
+        "url": "https://localnewzealand.net/b/cloud-studios-auckland",
+        "label": "Cloud Studios Reviews – Staffing in Auckland | Local New Zealand",
+        "domain": "localnewzealand.net",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 7
+      },
+      {
+        "url": "https://nz.linkedin.com/company/cloud-studios-nz",
+        "label": "Cloud Studios | LinkedIn",
+        "domain": "nz.linkedin.com",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 8
+      },
+      {
+        "url": "https://sharedspace.co.nz/spaces/detail/office-space/auckland/15661/cloud-studios-serviced-office-near-newmarket",
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 9
+      },
+      {
+        "url": "https://www.cloud39.co.nz/virtual-office/",
+        "label": "CLOUD39",
+        "domain": "cloud39.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 10
+      },
+      {
+        "url": "https://www.office-hub.com/nz/properties/109-great-south-road-auckland-auckland-a0vQg00000aZfgHIAS?workspaceType=virtual-office",
+        "label": "109 Great South Road, Auckland, 1051 - Office For Lease | Office Hub",
+        "domain": "office-hub.com",
+        "type": "groupedWebpage",
+        "citationPillId": 10,
+        "position": 11
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/index.php?id=15661&option=com_listings&view=listing",
+        "label": "Cloud Studios -Serviced Office Near Newmarket",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 11,
+        "position": 12
+      },
+      {
+        "url": "https://www.trademe.co.nz/a/property/commercial/lease/auckland/auckland-city/epsom/listing/5729705645",
+        "label": "109 Great South Road, Epsom, Auckland City, Auckland For Lease",
+        "domain": "trademe.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 12,
+        "position": 13
+      }
+    ]
+  }
+}

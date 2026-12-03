@@ -1,0 +1,88 @@
+{
+  "task": {
+    "id": "d36e36e7-266e-4fee-bdbc-14a8634c14ed",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:47.231Z",
+    "latencyMs": 20270,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "Cloud Studios in Epsom, Auckland, publishes the following prices (NZD):\n\nDedicated desk hire\n\nOption\n\nPrice (excluding GST)\n\nPart-time dedicated desk\n\nFrom $300/month\n\nFull-time dedicated desk\n\nFrom $430/month\n\nA dedicated desk is your own reserved workstation, so you can leave your setup in place.\n\nMeeting room hire\n\nHire period\n\nPrice (excluding GST)\n\nPer hour\n\n$60\n\nHalf-day (up to 4 hours)\n\n$200\n\nFull day (up to 8 hours)\n\n$360\n\nThe meeting room offers:\n\nBoardroom-style seating for up to 12 people.\n\nChair-only configuration for up to 24 people.\n\nInteractive display and presentation equipment.\n\nHigh-speed internet.\n\nContact details\n\nCloud Studios\n\nAddress: Level 2, 109 Great South Road, Epsom, Auckland 1051.\n\nPhone: 09 218 8670\n\nEmail: admin@cloudstudios.co.nz\n\nWebsite: Cloud Studios website\n\nNote: Prices are exclusive of 15% GST. The published dedicated desk pricing was checked on 1 September 2026.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "Cloud Studios Epsom",
+        "url": "https://cloudstudios.co.nz/dedicated-desks/",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "Meeting and Training Rooms",
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "Cloud Studios",
+        "url": "https://cloudstudios.co.nz/",
+        "footnote": false
+      },
+      {
+        "position": 4,
+        "label": "",
+        "url": "mailto:admin@cloudstudios.co.nz",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "Cloud Studios"
+      }
+    ],
+    "map": [],
+    "followUpForm": null,
+    "markdown": "Cloud Studios in Epsom, Auckland, publishes the following prices (NZD):\n\n## Dedicated desk hire\n\n| Option | Price (excluding GST) |\n| --- | --- |\n| Part-time dedicated desk | From $300/month |\n| Full-time dedicated desk | From $430/month |\n\nA dedicated desk is your own reserved workstation, so you can leave your setup in place. [Cloud Studios Epsom](https://cloudstudios.co.nz/dedicated-desks/)\n\n## Meeting room hire\n\n| Hire period | Price (excluding GST) |\n| --- | --- |\n| Per hour | $60 |\n| Half-day (up to 4 hours) | $200 |\n| Full day (up to 8 hours) | $360 |\n\nThe meeting room offers:\n\n- Boardroom-style seating for up to 12 people.\n- Chair-only configuration for up to 24 people.\n- Interactive display and presentation equipment.\n- High-speed internet.\n\n[Cloud Studios](https://cloudstudios.co.nz/)[Meeting and Training Rooms](https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778)\n\n## Contact details\n\nCloud Studios\n\n- Address: Level 2, 109 Great South Road, Epsom, Auckland 1051.\n- Phone: 09 218 8670\n- Email: admin@cloudstudios.co.nz\n- Website: [Cloud Studios website](https://cloudstudios.co.nz/?utm_source=chatgpt.com)\n\nNote: Prices are exclusive of 15% GST. The published dedicated desk pricing was checked on 1 September 2026.",
+    "citationPills": [
+      {
+        "url": "https://cloudstudios.co.nz/dedicated-desks/",
+        "label": "Cloud Studios Epsom",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://cloudstudios.co.nz/",
+        "label": "Cloud Studios",
+        "domain": "cloudstudios.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 3
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/15689/meeting-and-training-rooms.html/?objectID=15689&queryID=73fbdac0bd2778177539a18686ee1778",
+        "label": "Meeting and Training Rooms",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "mailto:admin@cloudstudios.co.nz",
+        "label": "",
+        "domain": "",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 4
+      }
+    ]
+  }
+}

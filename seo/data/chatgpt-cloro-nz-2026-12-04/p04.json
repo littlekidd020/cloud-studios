@@ -1,0 +1,1353 @@
+{
+  "task": {
+    "id": "d7c0eb9e-a5ba-4235-b282-6350a5502e37",
+    "taskType": "CHATGPT",
+    "status": "COMPLETED",
+    "priority": 1,
+    "createdAt": "2026-12-03T22:07:35.236Z",
+    "latencyMs": 27854,
+    "idempotencyKey": null
+  },
+  "credits": {
+    "creditsToCharge": 5,
+    "creditsCharged": 5
+  },
+  "response": {
+    "model": null,
+    "text": "For a 15-person training workshop in Auckland, I'd prioritise a classroom-style room with a large TV or projector, Wi-Fi, whiteboard and easy parking.\n\nI've found several good options, including some with published full-day rates. My strongest recommendations are around Penrose, Mount Eden and the airport if parking is important.\n\nBest venues to investigate\n\n1. DGM Meeting Rooms\n\nExcellent parking option\n\nAirport Oaks · 39 Richard Pearse Drive\n\nDedicated training and conference rooms.\n\nRoom 2 accommodates 16 classroom-style or 14 U-shaped.\n\nProjector/audio equipment in Room 1; Room 2 has DTEN conference equipment.\n\nFree onsite parking.\n\nCatering available.\n\nThis looks particularly promising for a group of 15. Ask for Room 2 and confirm its presentation-screen setup.\n\nVenue website · 0800 256 030\n\n2. I-CAR NZ Training Academy\n\nBest published value\n\nNear Auckland Airport\n\n70m² classroom for up to 25 people.\n\nFull day: $450 + GST.\n\nProjector or interactive smart screen: $85 + GST.\n\nFree onsite parking.\n\nWi-Fi, whiteboard and room setup included.\n\nA very good fit for a proper training day.\n\nVenue website\n\n3. The Alex Boardroom – Alexandra Park\n\nEpsom · Green Lane West\n\nFlexible capacity up to 40 people.\n\nClassroom arrangement for 16.\n\nSmart TV and electronic whiteboard.\n\nFree all-day parking.\n\nCatering available.\n\nParticularly appealing if you want a professional venue without CBD parking hassles.\n\nVenue website\n\n4. Mt Eden Swimming Pool Meeting Room\n\nMt Eden\n\nComfortably accommodates 15 seated.\n\nLarge TV for PowerPoint presentations.\n\nWi-Fi, whiteboard and air conditioning.\n\nBreakout lounge area.\n\n$400 per day.\n\nA good straightforward option, although I'd check parking arrangements before booking.\n\nVenue details\n\n5. CCS Disability Action\n\n14 Erson Avenue, Royal Oak\n\nTraining room for up to 30 people.\n\nProjector and PA system.\n\nSmaller room for up to 15 with TV screen.\n\nFull-day training room hire: $550 + GST (standard rate).\n\nAccessible facilities.\n\nWorth considering if accessibility is important. Ask about onsite parking.\n\nVenue website\n\n6. Auckland Business Chamber\n\nCentral Auckland\n\n80m² training room for 20 people.\n\nProjector and laptop included.\n\nWhiteboard, Wi-Fi, tea and coffee.\n\nFull day: $650 for non-members.\n\nPaid public parking nearby.\n\nA good central option, particularly if attendees are travelling by public transport.\n\nVenue website and booking details\n\n7. Mount Richmond Hotel\n\n676 Mount Wellington Highway\n\nConference rooms for groups from 10 to 160.\n\nProjectors and large-screen LCD TVs.\n\nConference equipment and catering.\n\nSuitable for full-day training packages.\n\nAsk about room hire, parking and daily delegate pricing.\n\nConference facilities\n\nMy shortlist\n\nVenue\n\nFull-day price\n\nParking\n\nScreen\n\nDGM\n\nEnquire\n\nFree\n\nYes\n\nI-CAR\n\n$450 + GST\n\nFree\n\nExtra $85\n\nAlexandra Park\n\nEnquire\n\nFree\n\nSmart TV\n\nMt Eden Pool\n\n$400\n\nCheck\n\nLarge TV\n\nCCS Disability Action\n\n$550 + GST\n\nCheck\n\nProjector/TV\n\nAuckland Chamber\n\n$650\n\nPaid\n\nProjector\n\nPrices are published rates where available; confirm current pricing and equipment before booking.\n\nA couple of questions to narrow it down\n\nWhich part of Auckland would suit you best? CBD, North Shore, South Auckland, West Auckland, or anywhere in Auckland?\n\nWhat sort of budget are you aiming for? Around $300–$500, $500–$800, or flexible?\n\nI can then narrow this down to the best three venues, prioritising a comfortable room for 15, a genuinely large presentation screen and convenient parking.",
+    "sources": [
+      {
+        "position": 1,
+        "label": "dgm.co.nz",
+        "url": "https://www.dgm.co.nz/meeting-rooms-for-hire/",
+        "footnote": false
+      },
+      {
+        "position": 2,
+        "label": "i-car.co.nz",
+        "url": "https://i-car.co.nz/about/venue-hire/",
+        "footnote": false
+      },
+      {
+        "position": 3,
+        "label": "alexandrapark.co.nz",
+        "url": "https://www.alexandrapark.co.nz/venue-hire/our-spaces/the-alex-boardroom/",
+        "footnote": false
+      },
+      {
+        "position": 4,
+        "label": "dgss.co.nz",
+        "url": "https://www.dgss.co.nz/Services/Meeting%2BRoom%2BHire.html",
+        "footnote": false
+      },
+      {
+        "position": 5,
+        "label": "ccsdisabilityaction.org.nz",
+        "url": "https://www.ccsdisabilityaction.org.nz/auckland-accessible-meeting-room-hire",
+        "footnote": false
+      },
+      {
+        "position": 6,
+        "label": "aucklandchamber.co.nz",
+        "url": "https://aucklandchamber.co.nz/room-hire/",
+        "footnote": false
+      },
+      {
+        "position": 7,
+        "label": "mountrichmondhotel.co.nz",
+        "url": "https://mountrichmondhotel.co.nz/conferences/",
+        "footnote": false
+      },
+      {
+        "position": 8,
+        "label": "",
+        "url": "https://www.dgss.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 9,
+        "label": "",
+        "url": "https://www.mountrichmondhotel.co.nz/",
+        "footnote": true
+      },
+      {
+        "position": 10,
+        "label": "",
+        "url": "https://www.ccsdisabilityaction.org.nz/branch-information",
+        "footnote": true
+      },
+      {
+        "position": 11,
+        "label": "Classroom / Boardroom Auckland Airport",
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/12230/classroom-/-boardroom-auckland-airport",
+        "footnote": true
+      },
+      {
+        "position": 12,
+        "label": "Our venue hire spaces & meeting rooms in Auckland | Alexandra Park",
+        "url": "https://www.alexandrapark.co.nz/venue-hire/our-spaces/",
+        "footnote": true
+      },
+      {
+        "position": 13,
+        "label": "",
+        "url": "https://www.ccsdisabilityaction.org.nz/auckland-accessible",
+        "footnote": true
+      },
+      {
+        "position": 14,
+        "label": "# 2025 Venue Hire Agreement",
+        "url": "https://aucklandchamber.co.nz/wp-content/uploads/2024/11/2025-Venue-Hire-Agreement-Form.pdf#page=1",
+        "footnote": true
+      },
+      {
+        "position": 15,
+        "label": "# Need more meeting space?",
+        "url": "https://aucklandchamber.co.nz/wp-content/uploads/2024/11/BoardroomEventTraining-rooms-for-hire-2.pdf#page=2",
+        "footnote": true
+      },
+      {
+        "position": 16,
+        "label": "# Need more meeting space?",
+        "url": "https://aucklandchamber.co.nz/wp-content/uploads/2025/11/Venue-Hire-Information-Pack-%E2%80%93-Auckland-Business-Chamber-NOV-2025.pdf#page=2",
+        "footnote": true
+      },
+      {
+        "position": 17,
+        "label": "",
+        "url": "https://huddlecafe.co.nz/Function%20Room%20Details.pdf#page=1",
+        "footnote": true
+      },
+      {
+        "position": 18,
+        "label": "",
+        "url": "https://i-car.co.nz/wp-content/uploads/2025/01/Venue-info.pdf#page=1",
+        "footnote": true
+      },
+      {
+        "position": 19,
+        "label": "Venue Hire | Mt Eden Village Centre",
+        "url": "https://mtedenvillagecentre.co.nz/venue-hire/",
+        "footnote": true
+      },
+      {
+        "position": 20,
+        "label": "Auckland Business Venue Hire | Multiple Options | Modern Space",
+        "url": "https://radically.co.nz/events/hiring-the-radically-collaborative-space/",
+        "footnote": true
+      },
+      {
+        "position": 21,
+        "label": "Room Hire - Auckland Chamber",
+        "url": "https://stage.aucklandchamber.co.nz/room-hire/",
+        "footnote": true
+      },
+      {
+        "position": 22,
+        "label": "Ponsonby Central Boardroom",
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/11869/ponsonby-central-boardroom.html",
+        "footnote": true
+      },
+      {
+        "position": 23,
+        "label": "Book Koru | SpacetoCo",
+        "url": "https://www.spacetoco.com/space/henderson-auckland-koru",
+        "footnote": true
+      }
+    ],
+    "entities": [
+      {
+        "type": "local_business",
+        "name": "DGM Meeting Rooms"
+      },
+      {
+        "type": "local_business",
+        "name": "I-CAR NZ Training Academy"
+      },
+      {
+        "type": "local_business",
+        "name": "The Alex Boardroom – Alexandra Park"
+      },
+      {
+        "type": "local_business",
+        "name": "Mt Eden Swimming Pool Meeting Room"
+      },
+      {
+        "type": "local_business",
+        "name": "CCS Disability Action"
+      },
+      {
+        "type": "local_business",
+        "name": "Auckland Business Chamber"
+      },
+      {
+        "type": "hotel",
+        "name": "Mount Richmond Hotel"
+      }
+    ],
+    "map": [
+      {
+        "id": "lbe1_UV3Pfmzplxt97ILetrslTPLz",
+        "provider": "",
+        "name": "I-CAR NZ Training Academy",
+        "position": 1,
+        "address": "Auckland Airport area, Auckland, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.9727194,
+        "longitude": 174.7757328,
+        "location": null,
+        "distanceMeters": null,
+        "rating": 5,
+        "reviewCount": 3,
+        "ratingScale": 5,
+        "reviews": [
+          {
+            "id": null,
+            "url": null,
+            "text": null,
+            "rating": 5,
+            "time_created": "2026-06-22T05:15:42.636000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": null,
+            "rating": 5,
+            "time_created": "2026-05-06T08:29:47.285000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": null,
+            "rating": 5,
+            "time_created": "2025-05-13T04:54:04.273000Z"
+          }
+        ],
+        "reviewHighlights": null,
+        "categories": [
+          "Association / Organization"
+        ],
+        "description": null,
+        "enrichedDescription": "## Overview\nI-CAR NZ Training Academy is the Auckland-based training facility of I-CAR New Zealand Trust, a registered charity and not-for-profit training organisation focused on improving the quality, safety, and efficiency of auto collision repair for the benefit of consumers. I-CAR NZ’s stated mission/vision centres on ensuring the collision repair industry has the information, knowledge, and skills required to perform complete and safe repairs. The organisation is industry-connected via a board of trustees representing collision repair businesses, insurers, vehicle manufacturers, tool/equipment/supply manufacturers, and vehicle importers, and it is licensed to deliver I-CAR USA courses as well as courses developed in New Zealand for the collision repair industry.\n\n## What it offers (training focus)\nWhile the Training Academy itself is the physical venue, the broader I-CAR NZ training delivered through/at this site is oriented toward practical, safety-critical skills for the collision repair trade and related roles (e.g., technicians, repairers, and industry participants who need up-to-date methods as vehicles and repair procedures evolve).\n\nKey themes in I-CAR NZ’s offering include:\n- **Collision repair education and upskilling**: Courses are structured to help technicians keep pace with changing vehicle construction and repair requirements.\n- **Multiple delivery formats**: I-CAR NZ advertises a mix of training types (e.g., classroom, hands-on skills, online/self-study, and instructor-led virtual options), with Auckland as one of the regions where courses are scheduled.\n- **Welding training and qualification pathways (hands-on)**: I-CAR NZ publishes hands-on welding-related courses and assessments that emphasize structural integrity and repair safety. Examples of courses that may be scheduled in Auckland include:\n  - **Automotive Steel MIG Welding Qualification Assessment (WCS03)**: A hands-on assessment positioned around the safety implications of weld quality in structural repairs and the need for formal training/assessment.\n  - **Full Frame Steel Welding Hands-On Skills Development (FFW01)**: A hands-on programme (estimated 6 hours) involving theory plus practical work assembling a simulated rail replacement prop, including welder setup/tuning and grading against measurements and multiple joint configurations; it notes a prerequisite of a current I-CAR NZ Automotive Steel MIG Welding Qualification.\n\n## Facility & venue (Training Academy site)\nThe Training Academy is located about **10 minutes from Auckland Airport** and is also promoted as a venue for meetings and work seminars.\n\n### Spaces\nTwo main rooms are marketed:\n- **Classroom**\n  - Capacity: **up to 25 people** (classroom/theatre style)\n  - Approx. size: **70 m²**\n  - Noted features: natural light; room hire includes setup, **free Wi‑Fi**, **whiteboard and markers**\n- **Boardroom**\n  - Capacity: **up to 12 people** (boardroom/U-shaped style)\n  - Approx. size: **42 m²**\n  - Noted features: natural light; room hire includes setup, **free Wi‑Fi**, **whiteboard and markers**\n\n### Equipment for hire\n- Data projector\n- Interactive smart screen\n\n### Catering and refreshments\nVenue materials indicate a few catering approaches:\n- A local supplier (Wild Wheat)\n- “Eat My Lunch” online ordering\n- Bring your own / organise your own\n- Tea and coffee can be provided upon request\n\n### Parking & access notes\n- **Free on-site parking** is repeatedly highlighted.\n- A third-party venue listing for training held at the I-CAR NZ Training Room notes **access is via stairs only** and that there is **currently no wheelchair access** (with a suggestion to contact the organiser to discuss accessibility needs). It also notes tea/coffee availability and that food retailers are a short drive away.\n\n## Booking, enquiries, and admin expectations\n- For general enquiries, I-CAR NZ publishes contact details via its website.\n- For venue hire, I-CAR NZ provides a dedicated enquiry pathway (email/phone).\n- For some course registrations, I-CAR NZ notes that **payment is not taken through the website**; instead, registrants are typically sent an **invoice** based on cart selections (useful to know if you expect immediate online checkout).\n\n## General perception\nBased on the aggregated listing provided, this location shows a **5.0/5 rating** from a small number of reviews. The available review records do not include written feedback, so specific recurring praise/complaints cannot be reliably summarized from review text.\n\n## Who it’s best for\n- Collision repair professionals and businesses seeking structured upskilling and safety-focused training.\n- Technicians needing hands-on skill development/assessment (including welding-related qualifications when scheduled in Auckland).\n- Organisations needing a small-to-mid-size training/meeting venue near Auckland Airport with parking and included basics (Wi‑Fi, whiteboard), plus optional AV equipment.\n\n## Practical tips before you go\n- If accessibility is a concern, **confirm stair-only access** and any available accommodations in advance.\n- If you’re attending training, plan ahead for lunch/food (options may be off-site) and confirm any prerequisites (especially for hands-on welding skills courses).\n- If you’re registering for courses online, expect **invoicing rather than immediate online payment** for at least some offerings.",
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": null,
+        "websiteUrl": "http://www.i-car.co.nz/?utm_source=chatgpt.com",
+        "providerUrl": "",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/PL0SdIKTgvmewxwTJGyVqZbyt_kIoJLOwF-zBpfBgE_ZOoO9SmsnAHSKXWESvVrGMPclseRMpXwdSESoT-Vn88ZeYaG1cfQxKcxCFz_VeHID4olw_n3VUe5XJwbgLgdF7HxhHW5EwyyO74fm_C-BQWXC7LApOVgf9e540ixzfDpSvoEqufnHBef2IEwuarOWSfCw3HOljkCYv8m0JXThhQ?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/7AioXRMwdjze7gjvqKGQFCFn8CwqruWPqHlfBuHUPn48Rx7U7gXBk8-c9wN1NhzfW4qOFy71AMCL2TEFRuNXMeQ9oOqOyflpTLTORiOSgv1IttcITHBYbFTyKwW9JUH0jpn71_FTNxB8iwLbizBNB2UC-UcsKieHiZzSmpmC01KeL94KvMa4Et6_NOjPyTzrcQGU0UhmXC-zfo7En6CNRMI_EsgOtUllfT_Y87Yf0c8OXlKqdEQw_56W9ULGmBpC",
+          "https://images.openai.com/static-rsc-1/2TZIi-VEMyppIMPSYs52LM2MDbXoiExfLyYpm607zFWDGj1TpFHFHKyy27NDmE7H2I-H3F7CGyx5T_GvO_j9YEH0Fh2yh1UgfJWrZ2tcWRMAweU1RRfTzlr63fH67V9t-eOK3bQOGLljvlTWdtniI7Nhsmu0D_hFv3m_P90Szcqa9NE-PyXqf0OzjnsMUK2IDjY-dYuLtOi-lcAXnZo7uOC5RvLWGpx44GWbyOKyf5v82C_bdTxRUxbGNGbCbHQs"
+        ],
+        "providerImages": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/PL0SdIKTgvmewxwTJGyVqZbyt_kIoJLOwF-zBpfBgE_ZOoO9SmsnAHSKXWESvVrGMPclseRMpXwdSESoT-Vn88ZeYaG1cfQxKcxCFz_VeHID4olw_n3VUe5XJwbgLgdF7HxhHW5EwyyO74fm_C-BQWXC7LApOVgf9e540ixzfDpSvoEqufnHBef2IEwuarOWSfCw3HOljkCYv8m0JXThhQ?purpose=preview",
+            "image_source": "image-places",
+            "width": 224,
+            "height": 298
+          }
+        ],
+        "hours": [
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "1630"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "1630"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "1630"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "1630"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "1630"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0830",
+          "end": "1630"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": [],
+        "fromCache": false
+      },
+      {
+        "id": "lbe1_F7eVyK1Cn7X_VGvgq3xESbO0",
+        "provider": "",
+        "name": "DGM Meeting Rooms",
+        "position": 2,
+        "address": "39 Richard Pearse Drive, Airport Oaks, Auckland, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.9996785,
+        "longitude": 174.7894465,
+        "location": null,
+        "distanceMeters": null,
+        "rating": 4.7,
+        "reviewCount": 33,
+        "ratingScale": 5,
+        "reviews": [
+          {
+            "id": null,
+            "url": null,
+            "text": "Amazing customer service! Claudia is so friendly, welcoming and helpful. Really appreciate all your help. Thanks heaps!",
+            "rating": 5,
+            "time_created": "2026-11-11T00:32:24.677000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Most friendly and helpful staff. Makes me feel right at home. Great service!",
+            "rating": 5,
+            "time_created": "2026-11-10T22:32:15.444000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "I wanted to provide feedback on my recent visit. We had a meeting scheduled, but upon arrival, we had to wait at the reception for nearly 30 minutes. When a staff member finally arrived, she mentioned she was on a break. However, given that our meeting was pre-booked, we were expecting to be greeted promptly. If staff are unavailable, someone should be left to cover the reception. Unfortunately, this wasn’t a good experience in terms of customer service.",
+            "rating": 1,
+            "time_created": "2024-09-05T06:48:55.184000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Took two whole days to hear back from the staff at this place. Finally booked a room. When we got there the guest parking was an absolute shambles. Staff were rude, impatient and not willing to help. Conditions requested in the online form regarding set up of the conference room not adhered to. Had to quickly set it all up ourselves without the help of the staff. Do not do business with this outfit.",
+            "rating": 1,
+            "time_created": "2021-07-29T07:21:12.064000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Really good space for meetings. They have big rooms with teleconference tools, and space for about 10 people at the table.\nAnd also spaces for smaller meetings, and even lots of tables for 1-2 people to get work finished between flights, etc.",
+            "rating": 5,
+            "time_created": "2024-06-27T07:00:51.806000Z"
+          }
+        ],
+        "reviewHighlights": null,
+        "categories": [
+          "Office space rental agency"
+        ],
+        "description": null,
+        "enrichedDescription": "Regus – Auckland, Airport is a serviced office and coworking centre in the Quad 7 Building at Auckland Airport (Airport Oaks/Auckland Airport Business District). It’s positioned for convenience for travelers and airport-adjacent businesses—useful for teams needing a professional base close to the terminals, as well as locals who want meeting rooms and flexible workspace without going into central Auckland.\n\nCategory & what it offers\n- Serviced private offices: Options for individuals through to small and larger teams, set up as managed office space rather than traditional leased space.\n- Coworking: Flexible “drop-in” style coworking (including day-use) as well as more dedicated coworking options (where members can have broader access).\n- Meeting rooms / conference rooms: Bookable meeting rooms designed for client meetings, presentations, and team collaboration.\n- Virtual office / business address: Plans aimed at businesses that want an Auckland Airport-area address and optional support services (commonly mail handling and call answering).\n- On-demand options: The centre markets hourly and daily workspace options (e.g., office-by-the-day and meeting rooms by the hour), making it a practical “between flights” or “in-town for the day” solution.\n\nLocation advantages\n- Airport proximity: The centre is near Auckland Airport and geared toward quick access for visiting clients, traveling staff, and airport-linked industries.\n- Business precinct setting: The surrounding Airport Oaks/Auckland Airport Business District is a commercial/logistics hub with a mix of corporate services and airport-supporting businesses.\n- Nearby conveniences: The location is promoted as having easy access to everyday essentials (e.g., banking and food options in the area), which can matter for full-day meetings or short-notice work sessions.\n\nFacilities & amenities (as promoted for this centre)\n- Meeting rooms and business lounge-style space.\n- On-site/nearby food and coffee options (the centre lists café/coffee and an on-site restaurant amenity).\n- Accessibility: Listed as wheelchair accessible.\n- Practical commuter amenities: Showers and bike storage are listed.\n- Parking: Parking is listed as an amenity, though guest parking experiences can vary (see “Lowlights” below).\n- Security/monitoring: The centre lists 24/7 CCTV.\n- Access model: 24/7 access is advertised for private office and dedicated coworking customers (which is important for early flights, late arrivals, or shift-based teams).\n\nHighlights and signature use-cases\n- Airport-adjacent meetings: Reviews specifically call out the site as a “really good space for meetings,” with “big rooms with teleconference tools” and space for “about 10 people at the table,” plus smaller rooms.\n- “Work between flights” flexibility: One reviewer highlights “lots of tables for 1–2 people to get work finished between flights,” which is a strong fit for consultants, sales teams, and traveling professionals who need a professional setting and reliable workspace for a few hours.\n- Professional first impression: The Quad 7 Building is described in business listings as a modern, glass-forward building with abundant natural light—helpful if you’re hosting clients and want a polished, corporate feel.\n\nService & support (themes from reviews)\n- Strong positives around friendliness and helpfulness: Multiple reviews praise the staff as welcoming and supportive. One reviewer wrote: “Amazing customer service! Claudia is so friendly, welcoming and helpful.” Another said: “Most friendly and helpful staff. Makes me feel right at home.” These comments suggest the front-of-house team can be a major strength when the centre is properly staffed.\n- Support expectations: As with many serviced office providers, customers often expect reception coverage and quick responses for pre-booked meetings; experiences reported are mixed (see below).\n\nLowlights / reported issues (themes from reviews)\n- Reception coverage and wait times: At least one customer reported arriving for a pre-booked meeting and waiting “nearly 30 minutes” at reception before being helped, describing it as a poor customer service experience given the booking.\n- Responsiveness: One review describes taking “two whole days to hear back” before a room booking was confirmed.\n- Parking/guest logistics: A negative review describes guest parking as “an absolute shambles,” which is a key consideration for meeting hosts—especially if multiple attendees arrive separately.\n- Room setup expectations: The same review reports that requested conference room setup conditions “not adhered to” and that the group had to set up themselves.\n\nAtmosphere / ambience\n- Businesslike and modern: The centre is positioned as a professional, corporate workspace rather than a casual café-style coworking spot. Expect a meeting-focused environment designed for client-facing work.\n- Bright workspace: The building is described as having abundant natural light, which can make longer work sessions more comfortable.\n\nValue for money & pricing signals\n- Flexible, pay-as-needed structure: The centre markets a range of flexible products (virtual office, day coworking, meeting rooms by the hour, private offices) that can be cost-effective for businesses that don’t need permanent space.\n- Published “from” pricing (subject to change): Regus lists indicative starting rates online (e.g., meeting rooms from an hourly rate; coworking day passes from a daily rate; virtual office plans from a low daily equivalent). In practice, final pricing typically depends on room size, duration, membership type, and demand.\n\nAudience / best fit\n- Best for: Traveling professionals, airport-based or logistics businesses, teams hosting fly-in meetings, consultants needing a professional base near the airport, and companies that want a virtual office address in the Auckland Airport area.\n- Also good for: Small teams needing occasional meeting rooms with teleconferencing, or individuals who want a professional place to work for a few hours or a day.\n- Consider alternatives if: You require guaranteed staffed reception at all times for high-stakes client arrivals, or if parking certainty is critical—plan ahead and confirm logistics.\n\nPractical tips before you go\n- If hosting a meeting: Confirm reception coverage, room setup requirements, and parking instructions in writing ahead of time—especially for multi-attendee bookings.\n- If you need after-hours access: Clarify which membership/booking types include 24/7 access (it’s marketed for private office and dedicated coworking customers).\n- If you’re time-sensitive: Arrive a bit early for first-time visits, particularly if you have a tightly scheduled client meeting.\n\nOverall, Regus – Auckland, Airport stands out for its airport-adjacent convenience, flexible workspace products, and (for many visitors) notably friendly staff. The main watch-outs mentioned in reviews relate to reception coverage, responsiveness, and parking/meeting setup reliability—factors worth proactively confirming when booking important meetings.",
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 884 3902",
+        "websiteUrl": "https://www.regus.com/en/nz/4941?utm_medium=places&utm_campaign=uberall&utm_content=uberall&utm_source=chatgpt.com",
+        "providerUrl": "",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/anXoDP68T44MaAlrOsJiV-iFyBKJnWURmmBWG4lfmU0C_ryYurVAat4zLTruw5UZI2fyN7luqViXOxyAnvoTKamWn2kDD_qDdBgIwkiLEjM-3j-_pG35vI6vcR9CWkeefvsQalnlzCTvhZYdIKBiRDKPUNvMtbV-ZxVbPrXacpw8C4_I7omn1sxlgVJeJ1RD61uq1STcSLYbjpzwcjaKKA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/ibb-0cPSChGCx2VTRUZBU3srKU4UxCCgFo3wi2Wjc2Wx4jHSDQ7DOxT9OdVJnCQb3o5lXOCULnxVnGvjiHlfbf15le2TKLJxozdH8Z7YPb49fgSnpzaIt9xGRH1yeKDoJdAmilIBdEAuFuAegYXE9-6UI4yZHEYft35Bq9mIRU6D8fUSKQPtiIa9YwlpADcLiipvrgPBeYV9rBYQ6AtV8ftUnIXX5KrQzn9Slc8Pxt6L9nb1dYPTXtGFwbejBIC9ov8tGR0HW5yPBNdBpiJumuLdtSdUhoDvl6Gsm-MNZ9s",
+          "https://images.openai.com/static-rsc-1/xMq7FB-bsPrHtQt6QekVXgyyq3sG5U2hgVg8cbiN_iMOzE5EVSO_CpwSJgj4LXPGkQKCX_n4MwYVnsdcU3MzVSaTCCAU6uGMyWUNA3R_ESKYx-Atgrb-qNTs6ftSx20KpiS0CLrf_Vp7HtBzFTY8Fr-FFcLl4Bpluk-rkvOgHYrli79TthM0iSdFLeOHGC7YgyTT-lfvOXQ9HRwZXsUzAk4RZ6K-gx0v_XhO3x3OIVPICDPYKRVUh9bh21_G2B_U",
+          "https://images.openai.com/static-rsc-1/XDvblzrxiFdVCfYGVvp4JvLTOROuluhlNNwCbs26irg0xNNRj7aGp1i0HslIG11nh_ORScsQ92xpUICeEGv4xoGn1mm33FJvrGQ9iiXZf5yJtgCR6EYlyJiLnhm-KplgttQ1R6B-kSmYMPMYIfO6zP3vEuYBoqpwFnaDaDUv0AGZlNWaBJl5Dn2ISYo7Z-lYA_xNS8ybB8lGKPuy_CCCqXd0shFqtVSLs2wYx9RNJSmzVgGhKJe7xI-yLcVgm5VCgb98fDF8SSZupb-Of6xn2LMy5FdL-FmlLs0xvCSicMU"
+        ],
+        "providerImages": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/anXoDP68T44MaAlrOsJiV-iFyBKJnWURmmBWG4lfmU0C_ryYurVAat4zLTruw5UZI2fyN7luqViXOxyAnvoTKamWn2kDD_qDdBgIwkiLEjM-3j-_pG35vI6vcR9CWkeefvsQalnlzCTvhZYdIKBiRDKPUNvMtbV-ZxVbPrXacpw8C4_I7omn1sxlgVJeJ1RD61uq1STcSLYbjpzwcjaKKA?purpose=preview",
+            "image_source": "image-places",
+            "width": 1596,
+            "height": 900
+          }
+        ],
+        "hours": [
+          {
+            "day": 5,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0000",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0000",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0000",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible car park",
+          "Wheelchair-accessible entrance"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": [],
+        "fromCache": false
+      },
+      {
+        "id": "lbe1_sGqZji3bz2OqThZCW-3Mm8DP",
+        "provider": "",
+        "name": "Alexandra Park – The Alex Boardroom",
+        "position": 3,
+        "address": "Green Lane West, Epsom, Auckland, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8923218,
+        "longitude": 174.7762234,
+        "location": null,
+        "distanceMeters": null,
+        "rating": 4.3,
+        "reviewCount": 300,
+        "ratingScale": 5,
+        "reviews": [
+          {
+            "id": null,
+            "url": null,
+            "text": "Its a great place for a night out. Good food. Alcohol is about average price when compared to a bar in town.",
+            "rating": 4,
+            "time_created": "2019-05-20T09:56:32.061000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Staff are awesome and very helpful when we are setting up our photobooth and 360 Glam booth on the event there. There are heaps of parking.",
+            "rating": 5,
+            "time_created": "2024-06-09T11:10:56.344000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Nice place for your special day\nI enjoyed to do my flower work there",
+            "rating": 5,
+            "time_created": "2018-12-27T03:25:54.146000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Fantastic venue with amazing views out over the race track. The buffet was amazing, all of the food was beautifully cooked and the meat was incredibly tender. The staff were professional and polite and did a good job of clearing the tables between trips. The only issue was that the space between tables and space between places on the table were both quite tight, so plan to sit at the end of the table if you intend to make frequent trips to the buffet or TAB counter",
+            "rating": 5,
+            "time_created": "2019-07-25T02:05:03.416000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Great facility. Beautiful food. Good night out with family and friends.",
+            "rating": 3,
+            "time_created": "2019-03-10T03:25:22.134000Z"
+          }
+        ],
+        "reviewHighlights": null,
+        "categories": [
+          "Function room facility"
+        ],
+        "description": null,
+        "enrichedDescription": "Alexandra Park Function Centre is an event and function venue within Alexandra Park’s entertainment precinct and harness racing complex in Epsom, Auckland. It’s positioned as a central, flexible venue for everything from small meetings through to large conferences, weddings, school balls, corporate functions, and race-night hospitality, with a strong emphasis on in-house catering and on-site logistics (notably parking and easy access). \n\nCategory & general perception\n- Alexandra Park markets itself as a “go-to” Auckland venue for functions and events, with “10 unique”/versatile function spaces plus outdoor areas, and the ability to host everything from meetings and workshops to large-scale events. \n- The broader site is a well-known Auckland harness racing venue, and many events lean into that setting with trackside viewing and race-night dining. \n\nEvent types, spaces & capacity\n- The venue offering spans boardroom-style meetings through to large theatre-style or banquet-style functions. Alexandra Park highlights a range of rooms, including:\n  - The Alex Boardroom (noted as suited to groups under 20).\n  - The Tasman Room (noted as accommodating up to 900 theatre style).\n  - “The Stables,” described as a flexible, undercover outdoor space for a less standard event format.\n  - Multiple spaces with floor-to-ceiling windows for natural light and views. \n- Third-party venue listings commonly describe the site as suitable for large-scale events, with some quoting up to ~2,000 standing / ~900 seated overall (capacity depends on configuration and room choice). \n\nCatering, food & beverage (a major differentiator)\n- Alexandra Park promotes “delicious catering” with professional chefs and an events team that can tailor menus and beverage packages to suit the occasion—ranging from morning/afternoon tea and light lunches through to cocktail platters, buffets, and formal dinners. \n- Reviews and venue write-ups frequently mention buffet-style dining as a highlight for group functions and race nights. One reviewer on Finda notes: “The food was tasty and their was a range of options on the buffet… I dont normally enjoy buffets but it was superb.” \n- From the provided review records, recurring themes include strong food quality (“Good food”; “Beautiful food”), and buffet experiences described as “amazing” with “beautifully cooked” items and “incredibly tender” meat. Alcohol pricing is described as “about average” compared with central-city bars. (Customer review records)\n\nService, planning support & partners\n- Alexandra Park positions its offering as more than room hire: it emphasizes professional event planners/event management support to help plan and execute events “down to the very last detail.” \n- For production needs, Alexandra Park’s venue information page points to an event partner network for entertainment and technical production, including The Production & Music Agency, Corporate AV Services, and Event Impressions (event décor/styling/lighting). \n- In the provided review records, staff are repeatedly called out as helpful and professional—e.g., “Staff are awesome and very helpful when we are setting up…” and “The staff were professional and polite…” (Customer review records)\n\nAtmosphere & ambience\n- A signature element is the racecourse setting and track views. Guests mention “amazing views out over the race track,” and Alexandra Park itself highlights “sweeping track views” across its venue hire spaces. \n- The venue can suit both corporate and celebratory occasions: reviewers describe it as a “great place for a night out,” and “Nice place for your special day.” (Customer review records)\n\nValue for money\n- Alexandra Park is often framed as practical value for groups because of its central location, bundled venue/catering options, and the convenience of on-site parking. A Finda reviewer summarized their night as: “Great food and service, and it didnt break the bank!” \n\nLogistics: location, access, parking, and accessibility\n- Location: Alexandra Park is in Epsom, described as roughly 15 minutes from Auckland’s CBD and ~20 minutes from the airport, making it a common choice for events drawing attendees from across the city. \n- Parking: This is a standout operational advantage. Alexandra Park promotes “plenty of free parking” and notes capacity for up to ~1,700 vehicles, with clearly marked disabled parks located directly outside the Main Function Centre entrance. (The provided review records also echo this: “There are heaps of parking.”) \n- Accessibility: Venue directories list wheelchair accessibility among available facilities. \n\nLowlights / potential watch-outs (from guest feedback)\n- Seating density during busy buffet-style events: one detailed review notes that “the space between tables and space between places on the table were both quite tight,” recommending sitting at the end of the table if making frequent trips to the buffet or TAB counter. (Customer review records)\n- Some spaces may feel dated depending on expectations and which room you book: a reviewer notes, “They need to keep developing and renovating their rooms as the Top of the Park is starting to look a little tired.” \n\nWho it’s best for\n- Corporate: meetings, workshops, conferences, seminars, AGMs, and end-of-year functions that benefit from multiple room sizes, catering packages, and easy parking. \n- Social celebrations: weddings (including ceremony/reception use cases), school balls, milestone birthdays, and fundraiser dinners—especially for groups that want a venue that can scale up, provide food in-house, and keep logistics simple for guests. \n- Race-night groups: guests who enjoy pairing dining and socializing with the energy of a live race night and trackside views. \n\nPractical tips before you book\n- Ask which room best fits your event flow (presentations vs dining vs dancefloor) and whether track views/natural light are important for your group.\n- If you’re planning a buffet-heavy event, consider table layout/aisle space and guest movement (especially for large groups).\n- If AV/lighting/entertainment is a key part of your run-sheet, ask about preferred partners and on-site setup logistics.",
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 630 6164",
+        "websiteUrl": "http://www.alexandrapark.co.nz/?utm_source=chatgpt.com",
+        "providerUrl": "",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/eBFc6iyyeqN2zTtBTXpcK6jb2U4SgP9btCVJ3LER51S3aIrsnDuKdrpAQH9WNeh4kUQ9l6jNnZrpMkW2ngswPmEyl_0fgA1-Q9o9L57gS0PgZcHuivrx5d1teykMhyHnpNZ04NoZ3PLYaCk-isv_yqcwq87Fk47YjV73O5klIK--Ku19D74MaKFtyyODpEOxkwcIcez45-PPeCWU8ZhN2w?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/hDxP73c3sPJtYINjPeUBuVdHyP0aBwYjnXuWajvgqBaGh0w9IZqeLCaC7iTOIx8-YPYwz_1PX43Ywt70jbiH0aXX0050MKEPoCucnTNspBb_MrmH3cOmz6gbM1RoSxqD5EF24_eBPC_LQMYjEmoA0AXkmcxNrY35MgmgETMakVIwD0TEQWkmCz_7miFAUEILR64jC9se0eKwPEqer9Izbm25XDeJt6ydU0V873lYO3Z761TlHQhK6MrzIQWlgwLk6mUPe-UA2sBHjoIiIHxkx3rZXonNfiWTCY1NCYGcGo8",
+          "https://images.openai.com/static-rsc-1/Nfl0eg2rdga9h1DQEpctR9b2scSilvKNvO0Rj_-3RVy5NcpMHyBDnlGHfF3ZGe5IJhN8HsdAphHQShzJWPIjLBMxEddvdj_tw0dFNl0S8DvZtPI_HyxJ52HWZIcotOgpVGlCf2qjRJ4iSOWJOvXgWD8B0LUhniWQwBShQyBbf_4zs_VrPDLcD2sM3V-_KtSdaxcd8vr9eNLFeXDUjSKTU_W9mx8UDUxrYFe7p3ZfqcHRTZfZjCMu4G2xCTTIxQlF",
+          "https://images.openai.com/static-rsc-1/frxMI3vBL_6KQROchwbQgX3FYfosOSpvfiVwT50ctoSpxBXqC3UKXiwMUjiOdhU9kCK7vr7keXeMZOVEdJ38wv7W_K304GHv2TDry_EordTUmzUEfW42HVmS0Zf9I5KCKduUyO1FaKJtUSYi0Ce0RaQURFO3B3HmT7Kh5mJ955g8iEhDsogcsPRVP9RotXbRGLedpeP_R8Xj3e75AdoyAWYeUlwX9qXQEmR1x29FtEoWPbAQZsofj1Ea_sb6tV9OjYA8qhQqtm9HThHaPHN63wNi-iWZAo5QSIJZ34t1uC0"
+        ],
+        "providerImages": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/eBFc6iyyeqN2zTtBTXpcK6jb2U4SgP9btCVJ3LER51S3aIrsnDuKdrpAQH9WNeh4kUQ9l6jNnZrpMkW2ngswPmEyl_0fgA1-Q9o9L57gS0PgZcHuivrx5d1teykMhyHnpNZ04NoZ3PLYaCk-isv_yqcwq87Fk47YjV73O5klIK--Ku19D74MaKFtyyODpEOxkwcIcez45-PPeCWU8ZhN2w?purpose=preview",
+            "image_source": "image-places",
+            "width": 224,
+            "height": 298
+          }
+        ],
+        "hours": [
+          {
+            "day": 5,
+            "start": "0800",
+            "end": "0000"
+          },
+          {
+            "day": 1,
+            "start": "0800",
+            "end": "0000"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "0000"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "0000"
+          },
+          {
+            "day": 4,
+            "start": "0800",
+            "end": "0000"
+          },
+          {
+            "day": 2,
+            "start": "0800",
+            "end": "0000"
+          },
+          {
+            "day": 3,
+            "start": "0800",
+            "end": "0000"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0800",
+          "end": "0000"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible parking lot",
+          "Wheelchair accessible restroom"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": [],
+        "fromCache": false
+      },
+      {
+        "id": "lbe1__d_ceuJczs31Oc43GOzLdbkn",
+        "provider": "",
+        "name": "Mt Eden Swimming Pool Meeting Room",
+        "position": 4,
+        "address": "Mt Eden, Auckland, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8757401,
+        "longitude": 174.7566907,
+        "location": null,
+        "distanceMeters": null,
+        "rating": 4.7,
+        "reviewCount": 64,
+        "ratingScale": 5,
+        "reviews": [
+          {
+            "id": null,
+            "url": null,
+            "text": "My daughter is now swimming at Dean Greenwood Mt Eden. We tried 4 other swim schools between here and Mt Albert and Dean Greenwood is by far the best. They actually watch your child swimming, the give constant feedback and they emphasize technique before speed. My child is a great swimmer because of these guys! Thanks Dean Greenwood!",
+            "rating": 5,
+            "time_created": "2026-08-31T22:25:22.406000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Good 25m pool open to public for lanes.\nEvening is only available after 6.30pm, but varies & best to ring.\nLockers are open  but right beside pool.\nSauna, but no spa or steam room.\nHot showers - 3 for ladies + disabled.\nLadies mirrors were awful - could hardly see yourself.\n\nEntrance was scary at night - i hear they improved?  is very long & dark  - over 100m- but now has solar lights, I  am told.\n\nOverall a good facility for lanes, if timing is right",
+            "rating": 4,
+            "time_created": "2026-04-29T09:31:41.239000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Great facility, clean and well-staffed. Pool could be slightly warmer (preference) and we enjoyed our time there.",
+            "rating": 5,
+            "time_created": "2026-10-10T03:40:48.231000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Sauna always seems to be open (not just at night as a previous review suggested). Sauna can get properly hot.\n\nSome times you pay on the way out if desk is not manned.",
+            "rating": 5,
+            "time_created": "2026-08-19T22:37:58.582000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "We’ve had our little boy learning to swim here. The teachers are fantastic with our little boy. Seth and Ryder have been great, very patient and make the lessons fun. Very family friendly and not massive classes like another swim school we used to go to.",
+            "rating": 5,
+            "time_created": "2025-10-20T03:06:47.828000Z"
+          }
+        ],
+        "reviewHighlights": null,
+        "categories": [
+          "Swimming instructor"
+        ],
+        "description": null,
+        "enrichedDescription": "## Overview\nDean Greenwood Swim School in Mount Eden is a swim instruction and pool facility that serves both learn-to-swim students and members of the public looking for indoor lap swimming. Based on customer feedback, it’s widely perceived as a strong option for children’s lessons (with an emphasis on technique and attentive coaching) and also offers adult lessons in a supportive, patient environment.\n\n## Programs & instruction (kids and families)\nA consistent theme in reviews is that instructors actively watch swimmers and give frequent, specific corrections rather than letting lessons run on autopilot. One parent wrote that the school is “by far the best” after trying multiple alternatives, highlighting that coaches “actually watch your child swimming,” “give constant feedback,” and “emphasize technique before speed.” Another family described the teachers as “fantastic” and “very patient,” noting lessons are fun and “very family friendly,” with “not massive classes like another swim school.” Several reviews report clear skill progression for children over time (“my girls have progressed greatly”).\n\n**What this suggests for parents:** If you’re looking for a technique-first approach and smaller-feeling classes where instructors are hands-on with feedback, this location appears to be a strong fit—especially compared with higher-volume programs.\n\n## Adult lessons & coaching style\nThe swim school is not just for kids. At least one reviewer specifically praised adult classes, noting that the instructor was “very patient” and consistently worked to “correct our form and techniques,” adding that learning as an adult “could be this fun.” This points to a coaching style that is correction-oriented (form/technique), encouraging, and appropriate for beginners or returning swimmers who may feel nervous.\n\n## Facility: pool, lanes, and amenities\n### Pool & lap swimming\nReviews indicate there is a **25m pool** and that it is **open to the public for lane swimming** at certain times. One detailed review notes that evening lane access may only be available **after 6:30pm** and that it “varies & best to ring,” suggesting lane availability can change depending on programming and bookings.\n\n### Water temperature & cleanliness\nMultiple comments support that the facility is clean and comfortable. One reviewer stated: “The place is always clean and the water is really warm.” For people who dislike colder lap pools—especially adult learners—warm water can make sessions more pleasant and reduce initial discomfort.\n\n### Showers, lockers, and sauna\nA detailed facility-focused review mentions:\n- **Lockers** are available and are “right beside pool.”\n- **Sauna** is available.\n- There is **no spa or steam room**.\n- **Hot showers** are available, with the reviewer noting “3 for ladies + disabled.”\n\nThese specifics can help set expectations if you’re comparing this facility to larger aquatic centers with more extensive wet-area amenities.\n\n## Service & front desk experience\nCustomer service is a recurring positive theme. One reviewer called out “Great customer service from all the staff especially the receptionist,” which suggests the front desk experience (enquiries, sign-up, general help) is a strength and may be particularly helpful for new swimmers or parents navigating levels and scheduling.\n\n## Atmosphere & community feel\nFamilies describe a friendly, supportive environment where instructors are patient and keep lessons engaging for children. The “not massive classes” comment also implies a less hectic, more personal feel than some competing swim schools.\n\n## Value & who it’s best for\n### Best fit\n- **Kids learning to swim** who benefit from frequent technique feedback and patient teachers.\n- **Parents wanting a more attentive program** than large-group lesson formats.\n- **Adult beginners** looking for a warm pool and encouraging instruction.\n- **Lap swimmers** who want a 25m indoor pool (with the caveat that lane times may be limited or variable).\n\n### Potential trade-offs\n- If you want a full aquatic complex experience (spa pool, steam room), this location may feel limited since at least one reviewer notes there’s a sauna but no spa/steam.\n- Lane access in the evenings may be constrained by programming; calling ahead is recommended.\n\n## Lowlights / areas for improvement (as reported)\nA particularly detailed review highlights a few operational and comfort issues:\n- **Lighting and perceived safety at night:** the entrance path was described as “very long & dark… over 100m… but not lit,” and “scary for lone females at night,” with a suggestion for improved path lighting for safety.\n- **Changing-area mirrors:** “Ladies mirrors were awful - could hardly see yourself.”\n\nThese comments don’t negate the strong instruction reviews, but they are important practical considerations—especially for evening swimmers and anyone concerned about well-lit access routes.\n\n## Practical tips before you go\n- **Call ahead for lane availability**, especially for evening swims, since timing may vary.\n- If you’re arriving after dark, consider **planning your arrival/departure for safety** (e.g., going with a friend when possible) given at least one report about a long, unlit entrance path.\n- If your priority is instruction quality—especially for children—reviews strongly indicate this is one of the school’s standout strengths.\n\n## Review highlights (direct quotes)\n- “They actually watch your child swimming, the give constant feedback and they emphasize technique before speed.”\n- “Very family friendly and not massive classes like another swim school we used to go to.”\n- “Great customer service from all the staff especially the receptionist.”\n- “The place is always clean and the water is really warm.”\n- “Good 25m pool open to public for lanes… Evening is only available after 6.30pm, but varies & best to ring.”",
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 800 794 6669",
+        "websiteUrl": "https://www.dgss.co.nz/?utm_source=chatgpt.com",
+        "providerUrl": "",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/SbQjtgRg3mbt80gZvBi921JOdHY80wZEH8DkbBxlobbpOvfYXmlU_qj7jkL5HNk6OLjXj2XIauABMCdxSiD_MxvROSbO0G2Oxu4yynHbQNfKoB0Lm8GMAq6XS-RLK1404SMg3Vvtlu6qPsE5EXRhUGMcczssMKR53A1PWN37j8Z-wjXvdZ3gUp6TvedkpdYlbMEfChCu16VB38O4q5GVCA?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/8M-liq2m04APvJSKlWuYI2v-Q9Y8WRbVT6ZYFzz7R-N3jlH72KF_G7fysYLBh25Qc6S6-RCLyjVjFyTBgaM4BBdE8mIzYLx98mx7tx5hM9mQ5o3Uv_b4QFzGov4J_Ejw3BaALDS7nslqx_b8ZKL7ZETItlcxoj5Pho2wczW0ZBUt8O9vO-On0gmz8bESW48ITyqaRJ2IfV3edOf7AeIzhvSTpau_TorPZ13Q4FFsTGVuhBo41E2k-gTKukmIW2d-Mx7AwMkfarIBOAWyGeGiWujEUgQ9rkGRooihqOHpk2E",
+          "https://images.openai.com/static-rsc-1/ZZlirrvn2jWytJK3c262vUZj5ket8nHKGIPuGTrIbXFZ_sj9311izhOZUh2h96WL-hRajtZEjAeMQKPjdIyT0Bb86ECDbPYmGTH9cUK6UZTmWxtLhcJ_ASW_0Sc0VP_ffzzrvgG51d8h_CYNunaa_tQ0Sxab7ygmf7ZMdy6WP_8m8288dyrglv6-z3NUfP_ubQKdRbPyvV1MiZXATKyYwcEQ875YUSHnkYNH1vwlOJIv6Sq-xF0VU44hMM-qYZl9YFe7dAkdkwJd6APpBBiPvbllYzNamVSDgdc1Nl5b8W0",
+          "https://images.openai.com/static-rsc-1/ffZwTwQgpAX4K5cxOnna_uqT4g1aIz34iQrfaZthDDpojqgnR4vcobjWqJKMw9nesc7NUQrG85N7cSLc0sQ3XrubAPV24Ryo7lukbwxv9KkECIH269KRwNTB2AnvPuD97LkM5J0zIH7uhR9r-9i7nftEFFg2rqKEs4m0YViN1r6aMadPj7MH25CajQ7L16toDDnXyiiMNrHkjTKm7kigKELxpLf8c9ye5rgWvr0_0G-MBlyPRW42zbPMqwcf2VL5HaQZGwcvEbWvU9Q185kPvJ0cn6SYR8lK0GRHPzAtUW8",
+          "https://images.openai.com/static-rsc-1/HXeB36Ff3GJO6MfJluRxuXdE1oV-bOcBxLeGuACJpan3EFbGLsjgHMqDNpADBJH8PQN7czmal1dZyNtRn-qrz98AU3_wmEtmbSOZMM4jii71juI5qLVHhzB9bvLKEmvDH2xPOARhvDMdeQrZ3RWs5lnJIWnCOch80YBvcVETjX1BwIr3I7uaFnUo0ZmPpOwyPyaxvQSzf7F8uk9TVm4cFp4AhYU_N2CYhuUl_8QO06ZlGQpBn8jcPN7XGuAMPFGehgu07cNrG0QmF0snRr1mTCfBOF1cLW5X2sSUeh7fUuE"
+        ],
+        "providerImages": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/SbQjtgRg3mbt80gZvBi921JOdHY80wZEH8DkbBxlobbpOvfYXmlU_qj7jkL5HNk6OLjXj2XIauABMCdxSiD_MxvROSbO0G2Oxu4yynHbQNfKoB0Lm8GMAq6XS-RLK1404SMg3Vvtlu6qPsE5EXRhUGMcczssMKR53A1PWN37j8Z-wjXvdZ3gUp6TvedkpdYlbMEfChCu16VB38O4q5GVCA?purpose=preview",
+            "image_source": "image-places",
+            "width": 1000,
+            "height": 1000
+          }
+        ],
+        "hours": [
+          {
+            "day": 5,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 1,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 6,
+            "start": "0800",
+            "end": "1900"
+          },
+          {
+            "day": 0,
+            "start": "0800",
+            "end": "1900"
+          },
+          {
+            "day": 4,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 2,
+            "start": "0600",
+            "end": "2100"
+          },
+          {
+            "day": 3,
+            "start": "0600",
+            "end": "2100"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0600",
+          "end": "2100"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair-accessible entrance",
+          "Wheelchair-accessible toilet"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": [],
+        "fromCache": false
+      },
+      {
+        "id": "lbe1_9UGaHvUMbd91CLGsyOJGcScY",
+        "provider": "",
+        "name": "CCS Disability Action",
+        "position": 5,
+        "address": "14 Erson Avenue, Royal Oak, Auckland, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.9130166,
+        "longitude": 174.7726562,
+        "location": null,
+        "distanceMeters": null,
+        "rating": 4.7,
+        "reviewCount": 95,
+        "ratingScale": 5,
+        "reviews": [
+          {
+            "id": null,
+            "url": null,
+            "text": "First time here. Was easy to find. Lots of visitor parking and it wasn't busy when I visited. Staff member was so lovely. She greeted me with a smile which made my day as I wasn't in a very good mood earlier. Thank you for being so kind.",
+            "rating": 4,
+            "time_created": "2025-08-07T16:50:30.123000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Good place to host conferences, workshops and meetings. The receptionists are so good (Jackie & others). Parking is available even on nearby streets",
+            "rating": 5,
+            "time_created": "2026-03-25T22:02:08.633000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Great support in place for our disability community.\nI love the connection and the surrounding at Mt Roskill office filled with mother nature, relaxing and mindfulness. Thank you, Tania Hall",
+            "rating": 5,
+            "time_created": "2025-10-08T20:14:08.329000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Absolute number one customer service 👏 👌.  The young lady at the counter was very polite, friendly, and most helpful 👍.  I was basically giving up on NZ customer services 😀 when this young lady reminded me of the good old days 😀.  Great job 👍 keep it up.",
+            "rating": 5,
+            "time_created": "2023-08-23T06:11:14.639000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "I was able to apply for a Disabled parking permit following a recommendation from my doctor. COST $50 for 5 years. Process could not have been simpler. Complete application form, have my doctor endorse it, present it to CCS Disabilty Action Group. Automatic approval. Waiting for it to be printed and sent to me.",
+            "rating": 5,
+            "time_created": "2023-12-18T01:30:52.088000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Great front line staff who know what they are doing. As the visit was to get a disability parking card the process was smooth. Although we had not been warned in advance about the price and as people must show photo I. D.  It's hard on people from pukekohe or meremere or hurt etc to get there. This could be feedback for service improvement. Plenty of parking when I went and a quick and easy process.",
+            "rating": 5,
+            "time_created": "2018-04-21T09:02:40.306000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "So grateful for the wonderful customer service I received when I applied for a disabilty sticker while waiting for a hip operation. The people who attended to my application were so gracious, kind and helpful. They were able to answer my questions and reminded me about the wait time before receiving the sticker. After my operation I had to extend the disability time on my sticker and again received the same  consideration. Thankyou to the amazing team who cared for me in such a respectful and professional way. I will always be thankful and grateful for your part in my recovery. Thankyou!!",
+            "rating": 5,
+            "time_created": "2019-06-07T06:40:35.458000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Very helpfull staff got all my questions answered\ngood parking too",
+            "rating": 5,
+            "time_created": "2025-05-18T06:17:29.559000Z"
+          }
+        ],
+        "reviewHighlights": null,
+        "categories": [
+          "Disability services and support organization"
+        ],
+        "description": null,
+        "enrichedDescription": "Overview\nCCS Disability Action’s Auckland branch is a disability support and advocacy organisation based in Royal Oak (Mt Roskill area), serving disabled people and their whānau across Auckland. The branch lists its physical location at 14 Erson Avenue (note: no mail to the street address) with a PO Box for postal correspondence, and provides phone support via a local number and a national 0800 line. \n\nCore services & what people use this office for\n• Disability support & advocacy: CCS Disability Action describes its approach as helping people navigate support options, providing good information, building meaningful community connections, and advocating so people’s voices are heard (availability can vary by region, with branches advising what’s offered locally). \n• Mobility Parking Permits (frequent reason for visits): CCS Disability Action runs the nationwide mobility parking permit scheme and provides detailed guidance on eligibility, processing timelines, and payment methods. The organisation notes that cash/Eftpos payments must be made in person at a local office (which aligns with many visitors using the Royal Oak site for permit applications/renewals). \n• Jubilee Trust (Auckland-related): The branch highlights the Jubilee Trust, which provides financial support for people with physical impairments in Northland, Auckland and the Eastern Bay of Plenty, including scholarships and education/general grants (with typical grant amounts and overall limits described). \n• Accessible meeting room hire (on-site): CCS Disability Action Auckland offers three fully accessible spaces for hire (corporate/not-for-profit/charitable organisations only; no private functions), available seven days a week. Two rooms are at the Erson Ave office (Kauri up to 30 theatre-style with ceiling-mounted projector/PA; Totara up to 15 with TV screen), plus a lounge room at Yarnton House (up to 30). The listing also details kitchenette amenities, included AV/whiteboards, Wi‑Fi password available from reception, and pricing (half-day/full-day; standard vs community/non-profit rates). \n\nClient experience & recurring themes from reviews\nAcross reviews, the strongest recurring theme is front-desk helpfulness and kindness—especially for mobility parking permit applications.\n• Warm, respectful service: reviewers describe staff as “so lovely,” “polite, friendly, and most helpful,” and consistently “gracious, kind and helpful,” particularly when people are dealing with health stressors.\n• Smooth processes for permits: multiple reviewers highlight that applying for or extending a disability parking permit/card felt straightforward and well explained, with staff answering questions and setting expectations about wait times.\n• A welcoming setting: one reviewer notes enjoying the “connection” and surroundings at the Mt Roskill/Royal Oak office, describing it as “filled with mother nature, relaxing and mindfulness.”\n\nAccess, logistics & practicalities\nHours & contact\n• The Auckland branch lists hours Monday–Friday, 8:30am–4:00pm, and provides a local phone number (09 625 9378) plus a national 0800 number. \nMailing note\n• The branch explicitly notes “no mail to this address” and directs mail to the PO Box instead. \nParking & ease of arrival (from reviews)\n• Visitors frequently mention that it’s easy to find, with “lots of visitor parking,” and additional parking on nearby streets.\n\nOn-site community features (Royal Oak)\nDig It! Royal Oak Community Garden\n• The Dig It! Royal Oak Community Garden is associated with the site and is described as a community hub established in 1982 that showcases organic and permaculture gardening practices. It’s open to the public 9am–2pm on Tuesdays and Thursdays, and the page references the garden being behind the disability services site at 14 Erson Ave. It also promotes tours for schools/community groups and workshops focused on sustainability, wellbeing, and accessible growing. \n\nValue, costs & transparency (what to expect)\n• Mobility parking permits: CCS Disability Action provides public FAQs about the permit scheme, including processing cadence and that cash/Eftpos payments are handled in person at local offices.  (Individual permit fees can vary by permit type/term; some reviewers mention paying for multi‑year permits.)\n• Meeting room hire: pricing is published (excl. GST) with standard vs community/non-profit rates and half-day/full-day options; equipment is generally included but should be requested at booking due to limited availability. \n\nBest fit / who this branch serves well\nThis location is a good fit for:\n• Disabled people and whānau seeking advocacy, navigation help, and connection to supports in Auckland. \n• People needing in-person help with mobility parking permit applications/renewals or in-person payment options. \n• Community, charitable, and corporate groups needing an accessible venue for training, workshops, and meetings (with on-site AV/kitchenette options). \n• Community members interested in an accessible, welcoming gardening hub (public visiting hours on Tue/Thu). \n\nQuick tips before you go\n• If you’re posting anything: use the PO Box (the street address is not for mail). \n• For meeting room hire: confirm room size (Kauri/Totara/Yarnton House), required equipment, and access needs when booking. \n• For mobility parking permits: ensure your application is authorised by an appropriate medical practitioner/nurse practitioner and allow time for printing/postage as outlined in CCS guidance.",
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 625 9378",
+        "websiteUrl": "https://www.ccsdisabilityaction.org.nz/branch-information?utm_source=chatgpt.com",
+        "providerUrl": "",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/_tM-uR4m1FVRVGy0v0p694QgRX6XdxFeEOZpYreBimLNU-Yc5gwkYSg8r-wx2T-H3BB0YMqbu_ZcFWGDFlrnoxZnKfnh21mtzBSGcqvZuTRwXBiwsTxVZR8KvcOyk0esB9FcDGAXgo-uyBBVXUmxCxzwYBkyarN7GESxz9Jkccow3VZQ546WmvnwWCjWmQvldvw0M4xyDQabg7ES4x8WvQ?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/6dI9J_3S-9Ron6t0DeVYL3fYBrbCH-QJNbQN9WDTuWcVb0JaN1lwyXeGeSDj7SKJcPE0c1pZ2Y_Qi9Ath2zvqWITAeu5Y7jpIFD46jvLEdd3kWo0UEL7HnwauEiXj7C_eRpGbEzr5-fcGvnAH3tj1wtVyOSpLvLZr2KYxLp9fSA1LOPHN5ta2Hkyoo2CKcKaeDSrTnm8YuPwO3J2YVmSn7NLdOWIic0799FCGEVEGgw5iXtUs5HWof2S5iRpNddpsXyUKrV65fZeMauNXesCi3kLQsR6bFHrAnJEuz8AWL4",
+          "https://images.openai.com/static-rsc-1/OeDr0pwaltLkd1MIQ2fXDcSQgKSBadl-LYueZXNWUnK471pC8fTviMxuPogj_bjTabJ1r79U-gh5R0GED55AKi40ZaAQv1eUgZtaogIaGXMlKgN6wiEf3-A1tybwPutZl3WgZFKd2qtyRa78pzeHzjsPLYIUrEVjfw9ZzpsI62aPjdrsB6BVzzgxzCnTpzO6FACHuJbQXrKwznr3nw6yWgPirXfY9EaMdel6ZpDnMGz_KihVYsC3q6HFX7HVajeS",
+          "https://images.openai.com/static-rsc-1/xz_owRdr1JCxl-Co_O_tOHDWukM9PwDM02eP-kFmSlcrM2lTzuhbUkiEcovOPUNkSAFRul8l8Dsn0B8510qbemT9Qv-Ix4GUVo-E5-FjtyrWV26nNXrc9dLd15hsMqelzJjvFej-OM-QDMwm7aZ9DP0IxB_3xX4iyf1lIr4iSurVgJ-Nxhb0hipUiOjHDD9qvRmBOduMVfE50DNQX680fNp20nfhQ_OGmsCiWpiIIQZofspo-ven7WvOIP2yQqlfffNuZhEkWCwNTQpMuIJp-HgNhgi2FjWqAamgx5KWxjo",
+          "https://images.openai.com/static-rsc-1/lCypbtBhq2mYfBAOv98gGAt683uajKa7OUSNRlDcEOTpMRfWO9hWn11gDwyRwnYA6SCiouQASV5lSSf5_F73aNC1HCZcDY0UbVny--Zv6wFKqo08epHkh4T6kp32-SYf6mFC2XpgadEwT9WNoAIgJc-yjJI3Zw-IM9hifc3iXUXD3g5yqPuRCydJoLVMEmpUjxr0sb5-JN_kYgl4zHvy24li3aOmwpAGDUZ-8fKNhUB39F1d99BHfGfL33T_YbfY"
+        ],
+        "providerImages": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/_tM-uR4m1FVRVGy0v0p694QgRX6XdxFeEOZpYreBimLNU-Yc5gwkYSg8r-wx2T-H3BB0YMqbu_ZcFWGDFlrnoxZnKfnh21mtzBSGcqvZuTRwXBiwsTxVZR8KvcOyk0esB9FcDGAXgo-uyBBVXUmxCxzwYBkyarN7GESxz9Jkccow3VZQ546WmvnwWCjWmQvldvw0M4xyDQabg7ES4x8WvQ?purpose=preview",
+            "image_source": "image-places",
+            "width": 1000,
+            "height": 1000
+          }
+        ],
+        "hours": [
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "1600"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "1600"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "1600"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "1600"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "1600"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0830",
+          "end": "1600"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Onsite services",
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible parking lot",
+          "Free parking lot",
+          "On-site parking"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": [],
+        "fromCache": false
+      },
+      {
+        "id": "lbe1_T16BbVPmiYhUREtkyTVEKiRJ",
+        "provider": "",
+        "name": "Auckland Business Chamber",
+        "position": 6,
+        "address": "100 Mayoral Drive, Auckland, New Zealand",
+        "city": null,
+        "state": null,
+        "zipcode": null,
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.8569299,
+        "longitude": 174.76546,
+        "location": null,
+        "distanceMeters": null,
+        "rating": 4.4,
+        "reviewCount": 33,
+        "ratingScale": 5,
+        "reviews": [
+          {
+            "id": null,
+            "url": null,
+            "text": "I've found this organization online and contacted them last year because they said they could arrange tutors for me and give business advice. But one year has passed, nobody contacted me about tutors or anything. Instead, they sent an email asking for member fee for this year. What a scammer.",
+            "rating": 1,
+            "time_created": "2021-04-08T03:58:05.558000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Well it's my first day today not sure what's on store. I'm waiting for my ride to pick me up I dont even know this guy pray for me.",
+            "rating": 5,
+            "time_created": "2021-05-09T20:58:51.295000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Simply Awesome Annette, Tina and Belinda you people are awesome just keep doing what you are doing",
+            "rating": 5,
+            "time_created": "2019-03-17T07:39:12.992000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Came here for a training... impressed by their service  and dedication towards clients.",
+            "rating": 5,
+            "time_created": "2018-01-22T20:21:16.071000Z"
+          },
+          {
+            "id": null,
+            "url": null,
+            "text": "Great place for a meeting. excellent staff.",
+            "rating": 5,
+            "time_created": "2020-11-11T00:39:16.813000Z"
+          }
+        ],
+        "reviewHighlights": null,
+        "categories": [
+          "Non-profit organization"
+        ],
+        "description": null,
+        "enrichedDescription": "Auckland Business Chamber is a long-running, membership-based, not-for-profit business organisation based at Level 9, 90 Symonds Street in Grafton (Auckland). It positions itself as a “voice for business” and a practical support hub for organisations at different stages—from startups and sole traders through to larger enterprises—through advocacy, advice, events, training, employment support, and international trade/documentation services. \n\nLocation & how it operates\n- Main office location: Level 9, 90 Symonds Street, Grafton, Auckland 1010. The Chamber also lists a postal address (P.O. Box 47, Auckland 1140). \n- Main contact: 0800 543 543. \n- Advice line hours (for “Talk to an expert”): support is offered during business hours, stated as 8am–6pm via phone/chat/form. \n\nCore purpose & general perception\nThe Chamber presents itself as a “platform” that makes it easier to do business, combining public-facing business help with member-only benefits (discounts, tools, and buying privileges through partners). It also publishes business sentiment insights (e.g., business confidence survey results and updates) that are used to inform and advocate on issues affecting Auckland businesses. \n\nServices & specialisation (what they actually do)\n1) Membership, networking & partner savings\nMembership is structured into tiers and is marketed as quick to join, with pricing starting at “less than $15 per month” (annual plans are shown) and benefits including event discounts, templates/toolkit access, support services, directory listing, and partner savings/privileges through alliance partners. \n\nNetworking is also positioned as a key benefit via Chamber events (including regular business networking formats referenced in membership inclusions). \n\n2) Business advice (“Ask an Expert” / advice line)\nThe “Talk to an expert” offering is framed as a practical first stop for common business questions—especially employment-related topics (minimum wages, leave/public holidays, employment procedures such as redundancies/termination), with escalation/referral to specialists if legal advice is required. Contact channels include phone/chat/form and are available during stated business hours. \n\n3) Mentoring (Chamber Business Mentors)\nThe Chamber runs a mentoring programme that offers up to 12 months of one-on-one confidential mentoring, with matching facilitated by a business advisor and a structured process (apply → match → meet → track). The programme page lists an “investment” of $250 + GST for one year and notes it includes one year complimentary membership for the first year of mentoring. \n\n4) Training & capability development\nThe Chamber promotes “Group Business Training” workshops across business fundamentals (e.g., leadership, strategy, marketing/digital marketing, and financial literacy) and notes that training sessions are provided by external providers. Some workshops are run at various CBD locations depending on the session. \n\nIt also participates in the Regional Business Partner (RBP) network, supported by Callaghan Innovation and MBIE, with Growth Advisors who help business owners and managers identify needs/opportunities and connect to advice, referrals, and (where eligible) co-funded training options (group and customised). \n\n5) Employment Hub (recruitment and work-readiness support)\nThe Employment Hub is positioned as an employment service that connects businesses with “skilled, ready-to-work job seekers,” delivered in partnership with the New Zealand government. It states that employers who register a vacancy can receive suitable applicants within 48 hours, and describes coverage across a wide range of roles (e.g., IT, administration, engineering, marketing, customer service). A dedicated phone number is listed for entry and mid-level staff vacancies in South/Central/East Auckland and Waikato. \n\n6) International trade support & document certification\nA major specialised function is international trade support for importers/exporters. The Chamber’s International Trade Hub describes personalised support and an international network, including affiliations with Customs, MFAT, and the ICC, and discusses Certificates of Origin (COs) and related accreditation. \n\nFor “sundry documentation,” the Chamber outlines services such as letters of introduction (member-only), certificates of free sale/manufacture, and authorisation of various documents required by importing countries, customs, or banks (examples include commercial invoices, certificates of analysis, supplier declarations, special certificates, including force majeure). \n\nIt also uses/links to electronic certification tooling (essCert) for Certificates of Origin and related trade documentation workflows (apply/issue/print online), with Auckland Business Chamber-specific contact details for assistance listed on the essCert login page. \n\n7) Awards & programmes\nThe Chamber powers the 2degrees Auckland Business Awards, described as a long-running annual awards programme with multiple categories, regional gala dinners, and a “Best of the Best” culminating event; entries are stated to open around early April with finalists announced later in the year. \n\nFacilities & experience (what it’s like to visit)\nWhile much of the Chamber’s work is delivered via phone, online resources, and events held across venues, the Grafton office at 90 Symonds Street is also used for meetings and training sessions. Reviewers in the provided data frequently mention it being a “great place for a meeting,” and that staff and service are “excellent,” with some specifically praising the team’s dedication during training. (From provided reviews.) \n\nCustomer feedback themes (from provided reviews)\nPositive themes:\n- Staff helpfulness and friendliness: “Great place for a meeting. excellent staff.”\n- Training/event support: “Came here for a training... impressed by their service and dedication towards clients.”\n- Individual staff recognition: “Simply Awesome Annette, Tina and Belinda you people are awesome…”\n\nCritical themes:\n- Expectations and follow-through: one reviewer reports contacting the organisation about tutoring/business advice and feeling disappointed by the lack of follow-up, later receiving a membership fee reminder email and describing the experience negatively.\n\nOverall, the review set provided skews positive on staff and on-site experience, with at least one strong negative review focused on responsiveness and perceived value/expectations around support.\n\nPractical tips for prospective members/clients\n- If you need quick guidance on common business questions (especially employment processes), the “Talk to an expert” advice line is positioned as a first stop, with referral pathways if specialist legal expertise is needed. \n- If you’re seeking structured, longer-term support, the mentoring programme is explicitly designed as a matched, one-on-one engagement over up to 12 months (paid programme). \n- For hiring support, the Employment Hub is presented as a free-to-use service (for employers and job seekers) with a stated 48-hour turnaround for candidate shortlists after submitting a vacancy. \n- For exporters/importers, the International Trade Hub and documentation services (including Certificates of Origin and other trade paperwork) are a key reason many businesses engage with a chamber; the Chamber highlights both advisory support and online documentation workflows.",
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 800 543 543",
+        "websiteUrl": "http://www.aucklandchamber.co.nz/?utm_source=chatgpt.com",
+        "providerUrl": "",
+        "providerLogoUrl": null,
+        "providerLogoDarkUrl": null,
+        "imageUrl": "https://images.openai.com/static-rsc-4/Sy5UQjVNJqf9PTKlKbclsuUTB3uW6XHh-N4uVNUWPkGXHOS76qgt_nBHQCj2tPom8L4IquM2Fpmxg00EPM-8erM-VWdDt8oPaes-8sJ2j4KxuhXUbE_E-EQsd_Un_AkxDFB60Pj9Imm2s3V1yLDIskUhHUTvuwyOk-E4KxGvqIorMjS_A3Y_K_shOiJbK2X_3tAm0ptrLUKper0w9nqmsQ?purpose=preview",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-1/yQb3lY9RotV5hlNHrjcmpmtGPJDuvUhi0soRQXF-E0Zvbx9GNWPtoqEzUiJIKXbGzRm6CbswVvCw-TtffEhck-lmmr_Z9jMQ3Nrsj_XfCo_x1pLuegkUSpkJN_zUVOptjghIsjK6kjM37z0Db726TBr9eSZXvxOSGfumGabi2GaR1g0ZNQPSRPRfrZ90d74ldkvgM3zjH7jRFF1Fg3y-mL7_pFNxfXdRIVkciPso82vl9bA_qZ447peSfcrEzyTWESR8rnGLvo49sLTz105UprLGdcs7e0_a8ImZITbTpBI",
+          "https://images.openai.com/static-rsc-1/P4AiyHoUFyrysE8F7L3r9_Z7TfC_H045cza8-7klcs_LCu3DlWVhFsXy4CsMVViziFsXRONHiN1_yZPOPxCYW80v_n9_ZYu9PbywFUXRChCfgPyt_Bpl8mQeFAYfTsRNS6cVUvtzBHAabQejeGQOg2LA1aPYl9G6IBYe6ctbZG2_wB-Z0M50QucPHRcQttEAt4rUpNqAfOwIh_UuZwPjhFyabeiKKZvc5WlSYUeEXcgjSF2fktM8jhOJpgdBMsyVD1tw6yQlyn8z7ICj9YdjurHLegjabVuJaNsVucvzSRw",
+          "https://images.openai.com/static-rsc-1/2EBuzVvAE1v4y1l63NQDCEUJjUx89pM9hVdkneizY-tEodMCrRhZzPCa5yUKAJKDuN4xcOENbho_-FRo8Oo0_rxL6wKMSatkboqBSIQkX5RVSxdDM-J-I1laMJ3tjeYEDrWkIN-CbXaKvRDznzEdIgCcItXjFgVdw5UmhdSun-m7pFoOzfRvrm7-SKhfGFCkb9xkqGqbLFat74ntW-jgptUeRwA25a0K2Hy_J8x8k1PHoBDSTSM6qdH9ocBnUJIUkDj6RHf_2--_-nBwY7QT1StxAc6JRp5YSDFrJyFshBM",
+          "https://images.openai.com/static-rsc-1/3UahBItfLzhhYstW3Tf8CIcMbrdSbx79eiL2NASMlOLmmdgkxIA_9wpxsFP594D1skcD0jtFUBXAiRg14_It9SDTGFBEQ8QT-ZQFCmfDeczMvqhQ6Y-7IbQrXPE_oSUz04Zr1aOIwxXt7GtkJUqBIsmsnqI17j1dY4mlolCIZ-6PGBAyHDXN4VUXUSHPWSn-U-_iZPlN3q594cVLWHWZSc5607WKcGFuCxOw3kJTtLm44TsrNKQ49G2J1dtN4ZSc6w44vYgP0L6BafEsek6ormTosb1n1OaRO5eKMN1vYYY"
+        ],
+        "providerImages": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/Sy5UQjVNJqf9PTKlKbclsuUTB3uW6XHh-N4uVNUWPkGXHOS76qgt_nBHQCj2tPom8L4IquM2Fpmxg00EPM-8erM-VWdDt8oPaes-8sJ2j4KxuhXUbE_E-EQsd_Un_AkxDFB60Pj9Imm2s3V1yLDIskUhHUTvuwyOk-E4KxGvqIorMjS_A3Y_K_shOiJbK2X_3tAm0ptrLUKper0w9nqmsQ?purpose=preview",
+            "image_source": "image-places",
+            "width": 3024,
+            "height": 4032
+          }
+        ],
+        "hours": [
+          {
+            "day": 5,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 1,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 4,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 2,
+            "start": "0830",
+            "end": "1700"
+          },
+          {
+            "day": 3,
+            "start": "0830",
+            "end": "1700"
+          }
+        ],
+        "isOpen": true,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": {
+          "day": 5,
+          "start": "0830",
+          "end": "1700"
+        },
+        "specialHours": null,
+        "attributes": null,
+        "tags": [
+          "Wheelchair accessible entrance",
+          "Wheelchair accessible parking lot"
+        ],
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": [],
+        "fromCache": false
+      },
+      {
+        "id": "lbe1_b5RcBXeO4WQ9nr5asy9XZXVC",
+        "provider": "tripadvisor-feed",
+        "name": "Mount Richmond Hotel",
+        "position": 7,
+        "address": "676 Mount Wellington Highway, Auckland, New Zealand",
+        "city": "Mount Wellington",
+        "state": "North Island",
+        "zipcode": "1062",
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
+        "latitude": -36.9347188,
+        "longitude": 174.8421515,
+        "location": null,
+        "distanceMeters": null,
+        "rating": 3.2,
+        "reviewCount": 292,
+        "ratingScale": 5,
+        "reviews": [
+          {
+            "id": "1056687005",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r1056687005-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "It says in Tripadvisor’s general info that this hotel is 4 star & recently refurbished. Well I’m not sure which part of it they think has been refurbished but it certainly wasn’t room 201!\nThe room was unbelievably drab. Neither the TV nor the AC worked properly , the fridge didn’t work at all & we couldn’t even call down to reception because the phone didn’t work either! Also the cupboard under the wash basin was missing a door. All in all pretty shabby & we’re glad we only had to suffer 1 night.",
+            "rating": 1,
+            "time_created": "2026-04-15T12:27:49Z"
+          },
+          {
+            "id": "1011502630",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r1011502630-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "This is our 3rd time here. We stay because the price is good value for money and they have a spa pool which is great. There are some issues however. \nEach time we have stayed here as a couple the bed is actually 2 single beds pushed together. On each occasion the bed splits apart during the night so we each end up sleeping on a single anyway. After a previous visit we reported this to reception. We also asked the house keepers to sort it but it seemed they didn't understand us. One time we stripped the bed and zipped the beds up ourselves. It's really frustrating sleeping on a bed like this as a couple! \nThere are other issues such as the room we were in during our last stay having the toilet leak on the floor. Finally the car parks are really narrow",
+            "rating": 2,
+            "time_created": "2025-06-07T11:29:45Z"
+          },
+          {
+            "id": "939439824",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r939439824-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "The hotel itself is a bit of a rabbit warren and the car park was quite hard to park in especially the area up the back. Once in the room it was very comfortable but it was a bit of a climb up uneven height steps so would be difficult for anyone with mobility issues. The restaurant is superb it was one of the best meals I’ve had in a restaurant.EVER! Btw I had the roast pork. Hubby had the ribs and was equally happy with his meal.",
+            "rating": 4,
+            "time_created": "2024-02-23T00:50:05Z"
+          },
+          {
+            "id": "913171147",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r913171147-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "Spent the night at this hotel and dined in for dinner and breakfast. Food was so yummy and delicious. Lovely service, polite and lovely people. Bed was comfortable and room was clean. Would definitely stay again.. AAA+++",
+            "rating": 5,
+            "time_created": "2023-08-27T03:37:34Z"
+          },
+          {
+            "id": "887591679",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r887591679-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "Das Bett war das beste am Hotel, wirklich sehr groß und bequem. Das Personal wirkt überfordert. Beim Einchecken wurden wir nicht über das   mitgebuchte Frühstücksangebot informiert. Im Restaurant muss man ständig nachordern, sei es die Untertasse zum Kaffee oder Zucker, Sweetener, Teelöffel etc. Das Bier wurde als Flasche ohne Glas gebracht",
+            "rating": 3,
+            "time_created": "2023-04-24T16:41:18Z"
+          },
+          {
+            "id": "883459788",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r883459788-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "We booked in there for one night on 20 March . The receptionist was so warm and friendly in her attitude she really made us feel welcome ! The room was very clean and tidy . We ate dinner  in the restaurant and whilst the menu is not huge what we had was very tasty .  Definitely recommend this place .",
+            "rating": 5,
+            "time_created": "2023-03-25T01:27:36Z"
+          },
+          {
+            "id": "883209972",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r883209972-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "Great service from all the staff,  from reception, cleaners, restaurant, bar and all the other behind the scenes staff.\nThe place is clean.\nVery handy to Sylvia Park.\nThank you for the great service from all the kaimahi",
+            "rating": 5,
+            "time_created": "2023-03-23T00:39:48Z"
+          },
+          {
+            "id": "883060960",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r883060960-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "Was there for a Mahi. Staff are amazing, very helpful and cheerful. Michelle is amazing. Jacob had only recently start what a great young man hard worker, very helpful at all times. Room was very clean, bed was so comfortable great pillows. Can't fault my stay there. Would stay there again.",
+            "rating": 5,
+            "time_created": "2023-03-21T16:15:20Z"
+          },
+          {
+            "id": "883059235",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r883059235-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "The staff are absolutely amazing!! best experience the team go over and above to make sure you have everything you need and be accommodating.\ncustomer service is amazing.   they stayed open because we were late from the airport to make sure we had dinner when we arrived. food was great. would stay 100% again",
+            "rating": 5,
+            "time_created": "2023-03-21T15:57:32Z"
+          },
+          {
+            "id": "883057724",
+            "url": "https://www.tripadvisor.com/ShowUserReviews-g2536961-d255963-r883057724-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+            "text": "A very comfortable and pleasant stay.  The food was great and the staff were awesome.  Great prices for a group. We used the Vineyard Room to train in and this was comfortable for 16 people to work and do activities. We spilled out around the complex and the staff were fine with this. Thank you.",
+            "rating": 5,
+            "time_created": "2023-03-21T15:44:16Z"
+          }
+        ],
+        "reviewHighlights": null,
+        "categories": [
+          "Hotel"
+        ],
+        "description": "Contemporary hotel with bright rooms & a restaurant/bar, plus a fitness room & an outdoor pool.",
+        "enrichedDescription": "Mount Richmond Hotel & Conference Centre is a mid-sized hotel and events property in Mount Wellington, positioned as an affordable, convenient base between Auckland Airport and the CBD, and close to Sylvia Park shopping and Mt Smart Stadium. The venue markets itself as a combined accommodation + poolside dining + conference/function destination, with on-site parking and a mix of leisure and business amenities.\n\nLocation & convenience\nThe hotel sits on Mount Wellington Highway near the corner with New Brighton Road. It’s commonly chosen for practical stays (airport/CBD access, work trips, short stopovers) rather than a walkable “tourist precinct” experience. Guests who don’t want to drive often mention public transport as workable; one reviewer noted “There is a bus stop immediately across the road,” and described quick access toward Sylvia Park.\n\nRooms & in-room features\nOn the hotel’s own room descriptions, accommodation types include Economy Rooms (~16 sqm), Studio Rooms (~17 sqm), Family Suites (~37 sqm, two adjoining rooms), and Executive Rooms (top-floor positioning), with refurbishments noted as completed in 2017 (including new bathrooms for multiple categories). Standard inclusions described by the property include free Wi‑Fi, air-conditioning, a flatscreen/LCD TV, tea and coffee facilities, and a mini fridge, plus practical items like a safe, hairdryer, and ironing facilities.\n\nGuest experiences around rooms are mixed. Positive themes include cleanliness on arrival and bed comfort—e.g., “The room was spotless… The bed was extremely comfortable,” and “My room was clean, comfortable and had everything I needed.” On the other hand, recurring complaints focus on rooms feeling dated or inconsistent in upkeep, with some guests reporting maintenance issues (non-working TVs/AC/fridges/phones) and describing rooms as “outdated and small.” Several reviews also call out the “king-size” configuration as two singles pushed together—“made of two single mattresses… not fixed together”—which can separate during the night and feel uneven.\n\nFacilities & on-site amenities\nA major draw is the outdoor pool area and hot tub/spa on a covered deck. The hotel describes the poolside zone as a social space with lighting and heaters, and Wi‑Fi coverage extending outdoors. There is also a guest gym (cardio machines and free weights), and access to nearby tennis courts (via the adjacent Otahuhu Tennis Club) with equipment available to borrow. The property also lists a business centre (internet kiosk/printer) and a gaming room.\n\nGuest feedback on facilities is polarized. Some visitors describe the pool and spa as “excellent and great to use after a long day,” while others report disappointment with temperature/maintenance (e.g., “The pool is cold,” “spa was just warm,” and concerns about odor/cleanliness around the hot tub). A few reviews also raise concerns about dampness, humidity, or mould smells in parts of the property.\n\nFood & beverage (Poolside Restaurant & Bar)\nMount Richmond promotes its Poolside Bar & Restaurant as open daily for breakfast and dinner, with a fully licensed bar and a poolside happy hour. Published hours include weekday breakfast (6:30–9:30am), weekend breakfast (7:00–9:30am), dinner (6:00–8:30pm), and bar hours (4:00–8:30pm). The restaurant positioning is “classic Kiwi” fare with “generous portions,” and it caters both to in-house guests and the general public.\n\nHowever, multiple recent guest reviews in the provided records claim the restaurant was closed during their stay and that this was not clearly communicated on booking sites. One guest wrote: “Restaurant is no longer open and nowhere on website or booking sites does it say this,” and another said, “resturant was closed the entire time.” Because official marketing materials and guest reports can diverge, travelers who are booking specifically for on-site dining should confirm current service before arrival.\n\nConferences, meetings, and functions\nThe property actively markets itself as an affordable conference and function venue. It offers meeting spaces with flexible seating layouts, with stated capacities ranging from small groups (~10) up to larger events (~160). The hotel describes providing common conference equipment (e.g., projector/screen/whiteboard) and offering delegate packages that bundle catering and amenities such as tea/coffee breaks and buffet lunch. For social functions, the venue promotes end-to-end packages including catering, bar service, furniture/table settings, and staff support.\n\nWeddings\nMount Richmond also positions itself as a budget-friendly wedding venue with on-site accommodation, catering, a licensed bar, and a dedicated planner. Marketing materials highlight poolside ceremonies under a covered deck, reception capacity up to around 160 guests, and package-style pricing (with per-person packages advertised). This makes it a practical choice for couples who want ceremony + reception + guest rooms in one place, rather than a destination venue.\n\nService & hospitality (what guests say)\nService feedback is mixed but often high-signal. Several guests praise front-desk and housekeeping staff for kindness and helpfulness—e.g., “very kind and welcoming and extremely helpful,” and “outstanding professional staff service.” At the same time, some negative reviews describe check-in as “impersonal,” “unwelcoming,” and overly administrative.\n\nNoise, smoking areas, and evening atmosphere\nNoise insulation is a frequent theme: “walls are very thin,” “Soundproofing is non-existent,” and multiple guests describe being disturbed late at night by voices/phone calls in courtyard or smoking areas where sound carries. A few reviews also mention discomfort with the presence of a gaming room and cigarette smoke smell near the entrance/parking area.\n\nValue for money & best-fit guest profile\nMount Richmond tends to work best for travelers prioritizing price, parking, and location convenience (airport/CBD access, Sylvia Park proximity), and for groups attending on-site conferences or functions. Guests who are sensitive to noise, expecting a modern four-star finish throughout, or booking primarily for a “resort-like” spa/restaurant experience may want to set expectations carefully, choose higher room categories where possible, and confirm which facilities (especially dining) are operating during their dates.\n\nPractical tips before you book\n- If you’re booking for the restaurant or room service, confirm current opening status and hours.\n- If you’re a light sleeper, ask about room placement away from smoking/courtyard areas and consider bringing earplugs.\n- If a “true king bed” is important, confirm the bedding configuration in advance.\n- If you plan to use the spa/hot tub, check recent guest feedback and ask about maintenance/temperature on arrival.\n\nOverall, Mount Richmond Hotel & Conference Centre is positioned as a functional, event-friendly property with strong convenience factors and a well-marketed poolside area, while guest reviews indicate variability in room condition, noise control, and consistency of advertised offerings.",
+        "descriptionCite": null,
+        "price": null,
+        "priceStr": null,
+        "phone": "+64 9 270 2900",
+        "websiteUrl": "https://www.mountrichmondhotel.co.nz/?utm_source=chatgpt.com",
+        "providerUrl": "https://www.tripadvisor.com/Hotel_Review-g2536961-d255963-Reviews-Mount_Richmond_Hotel-Auckland_North_Island.html?m=69767",
+        "providerLogoUrl": "https://cdn.openai.com/chatgpt/clients/business-logos/tripadvisor_logo.png",
+        "providerLogoDarkUrl": "https://cdn.openai.com/chatgpt/clients/business-logos/tripadvisor_logo_white.png",
+        "imageUrl": "https://images.openai.com/static-rsc-1/SsnEHs6DIXrMBNLCJwME0Bo3U_KTFKnBxUQWIym7ViRnDsQl_f-p1YYG-xrXfU1rq12iFr12Sj1aOD7QTRabz7P5PWiaOMk88Ah6UJXTTG0wPoF_-bkWFzDrrfcU_Mo4BYv_1Dwc-7p9qEJTHwxxHQ",
+        "imageUrls": [
+          "https://images.openai.com/static-rsc-4/LABIzYykXre3bNs9HATwBdgrt4t10OxUOKDJI4Xla8n6gboTT1sS7rm_I8IcCo2MH9y58iVfAszuEPo0E0NOddPaxwrpBEjxv87wzedMEnGEhtvH8miZPuYas8x6N7QhH0N6qev1_CIKgqdJs0hfKOC0y8UhC54X4A7WaesdC4oA1BwCud_lL8VF6gB9LZb-bc0SaY6C8XAY1-LxN5ppgQ?purpose=preview",
+          "https://images.openai.com/static-rsc-1/m-J6cMmQeabcrn8Z_9diMO24mbBA-ny7sIoocrW_HIWExHwlerZWW5c9zFMLAfAeDs96MRlEClM0Y31hc4z-z-Vf-4EQqu4ou76a-IlAqCPbCIIoJWq-X7uku8d4W6Slpw_WZgNveUIOiEeuqq6gsKZhrU0TL39CwEq0RHBkNkw3SD2ercNfNOUdtSk2R5QvT8BFvj2SsMlJ6NPaD5aC0Y0dEw2y2vnoUQBi4l5pEhc1E2EhHHkSyqRt3xYaYbFFNSvRcc79enc22-auw6KW6zTtwEZQRsmXwKBFOrNPE36_mT2IE4OWqsxzzKYP9O0KXLpbNHIa7U26rYXGu_xthOo4dEy4aSA4qNA5gZRASIQ"
+        ],
+        "providerImages": [
+          {
+            "url": "https://images.openai.com/static-rsc-4/LABIzYykXre3bNs9HATwBdgrt4t10OxUOKDJI4Xla8n6gboTT1sS7rm_I8IcCo2MH9y58iVfAszuEPo0E0NOddPaxwrpBEjxv87wzedMEnGEhtvH8miZPuYas8x6N7QhH0N6qev1_CIKgqdJs0hfKOC0y8UhC54X4A7WaesdC4oA1BwCud_lL8VF6gB9LZb-bc0SaY6C8XAY1-LxN5ppgQ?purpose=preview",
+            "image_source": "image-places",
+            "width": 1000,
+            "height": 1000
+          }
+        ],
+        "hours": [],
+        "isOpen": null,
+        "isClosedPermanently": false,
+        "isClosedTemporarily": false,
+        "nextOpenHour": null,
+        "specialHours": null,
+        "attributes": null,
+        "tags": null,
+        "rank": null,
+        "popularityScore": null,
+        "isClaimed": null,
+        "dateOpened": null,
+        "dateClosed": null,
+        "yelpMenuUrl": null,
+        "reservationProviders": [],
+        "fromCache": false
+      }
+    ],
+    "followUpForm": null,
+    "markdown": "For a 15-person training workshop in Auckland, I'd prioritise a classroom-style room with a large TV or projector, Wi-Fi, whiteboard and easy parking.\n\nI've found several good options, including some with published full-day rates. My strongest recommendations are around Penrose, Mount Eden and the airport if parking is important.\n\n## Best venues to investigate\n\n### 1. DGM Meeting Rooms\n\nExcellent parking option\n\nAirport Oaks · 39 Richard Pearse Drive\n\n- Dedicated training and conference rooms.\n- Room 2 accommodates 16 classroom-style or 14 U-shaped.\n- Projector/audio equipment in Room 1; Room 2 has DTEN conference equipment.\n- Free onsite parking.\n- Catering available.\n\nThis looks particularly promising for a group of 15. Ask for Room 2 and confirm its presentation-screen setup.\n\n[Venue website](https://www.dgm.co.nz/meeting-rooms-for-hire/?utm_source=chatgpt.com) · 0800 256 030\n\n### 2. I-CAR NZ Training Academy\n\nBest published value\n\nNear Auckland Airport\n\n- 70m² classroom for up to 25 people.\n- Full day: $450 + GST.\n- Projector or interactive smart screen: $85 + GST.\n- Free onsite parking.\n- Wi-Fi, whiteboard and room setup included.\n\nA very good fit for a proper training day.\n\n[Venue website](https://i-car.co.nz/about/venue-hire/?utm_source=chatgpt.com)\n\n### 3. The Alex Boardroom – Alexandra Park\n\nEpsom · Green Lane West\n\n- Flexible capacity up to 40 people.\n- Classroom arrangement for 16.\n- Smart TV and electronic whiteboard.\n- Free all-day parking.\n- Catering available.\n\nParticularly appealing if you want a professional venue without CBD parking hassles.\n\n[Venue website](https://www.alexandrapark.co.nz/venue-hire/our-spaces/the-alex-boardroom/?utm_source=chatgpt.com)\n\n### 4. Mt Eden Swimming Pool Meeting Room\n\nMt Eden\n\n- Comfortably accommodates 15 seated.\n- Large TV for PowerPoint presentations.\n- Wi-Fi, whiteboard and air conditioning.\n- Breakout lounge area.\n- $400 per day.\n\nA good straightforward option, although I'd check parking arrangements before booking.\n\n[Venue details](https://www.dgss.co.nz/Services/Meeting%2BRoom%2BHire.html?utm_source=chatgpt.com)\n\n### 5. CCS Disability Action\n\n14 Erson Avenue, Royal Oak\n\n- Training room for up to 30 people.\n- Projector and PA system.\n- Smaller room for up to 15 with TV screen.\n- Full-day training room hire: $550 + GST (standard rate).\n- Accessible facilities.\n\nWorth considering if accessibility is important. Ask about onsite parking.\n\n[Venue website](https://www.ccsdisabilityaction.org.nz/auckland-accessible-meeting-room-hire?utm_source=chatgpt.com)\n\n### 6. Auckland Business Chamber\n\nCentral Auckland\n\n- 80m² training room for 20 people.\n- Projector and laptop included.\n- Whiteboard, Wi-Fi, tea and coffee.\n- Full day: $650 for non-members.\n- Paid public parking nearby.\n\nA good central option, particularly if attendees are travelling by public transport.\n\n[Venue website and booking details](https://aucklandchamber.co.nz/room-hire/?utm_source=chatgpt.com)\n\n### 7. Mount Richmond Hotel\n\n676 Mount Wellington Highway\n\n- Conference rooms for groups from 10 to 160.\n- Projectors and large-screen LCD TVs.\n- Conference equipment and catering.\n- Suitable for full-day training packages.\n\nAsk about room hire, parking and daily delegate pricing.\n\n[Conference facilities](https://mountrichmondhotel.co.nz/conferences/?utm_source=chatgpt.com)\n\n## My shortlist\n\n| Venue | Full-day price | Parking | Screen |\n| --- | --- | --- | --- |\n| DGM | Enquire | Free | Yes |\n| I-CAR | $450 + GST | Free | Extra $85 |\n| Alexandra Park | Enquire | Free | Smart TV |\n| Mt Eden Pool | $400 | Check | Large TV |\n| CCS Disability Action | $550 + GST | Check | Projector/TV |\n| Auckland Chamber | $650 | Paid | Projector |\n\nPrices are published rates where available; confirm current pricing and equipment before booking.\n\n## A couple of questions to narrow it down\n\n1. Which part of Auckland would suit you best? CBD, North Shore, South Auckland, West Auckland, or anywhere in Auckland?\n2. What sort of budget are you aiming for? Around $300–$500, $500–$800, or flexible?\n\nI can then narrow this down to the best three venues, prioritising a comfortable room for 15, a genuinely large presentation screen and convenient parking.",
+    "citationPills": [
+      {
+        "url": "https://www.dgm.co.nz/meeting-rooms-for-hire/",
+        "label": "dgm.co.nz",
+        "domain": "dgm.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 0,
+        "position": 1
+      },
+      {
+        "url": "https://i-car.co.nz/about/venue-hire/",
+        "label": "i-car.co.nz",
+        "domain": "i-car.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 1,
+        "position": 2
+      },
+      {
+        "url": "https://www.alexandrapark.co.nz/venue-hire/our-spaces/the-alex-boardroom/",
+        "label": "alexandrapark.co.nz",
+        "domain": "alexandrapark.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 2,
+        "position": 3
+      },
+      {
+        "url": "https://www.dgss.co.nz/Services/Meeting%2BRoom%2BHire.html",
+        "label": "dgss.co.nz",
+        "domain": "dgss.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 3,
+        "position": 4
+      },
+      {
+        "url": "https://www.ccsdisabilityaction.org.nz/auckland-accessible-meeting-room-hire",
+        "label": "ccsdisabilityaction.org.nz",
+        "domain": "ccsdisabilityaction.org.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 4,
+        "position": 5
+      },
+      {
+        "url": "https://aucklandchamber.co.nz/room-hire/",
+        "label": "aucklandchamber.co.nz",
+        "domain": "aucklandchamber.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 5,
+        "position": 6
+      },
+      {
+        "url": "https://mountrichmondhotel.co.nz/conferences/",
+        "label": "mountrichmondhotel.co.nz",
+        "domain": "mountrichmondhotel.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 6,
+        "position": 7
+      },
+      {
+        "url": "https://www.dgss.co.nz/",
+        "label": "",
+        "domain": "dgss.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 7,
+        "position": 8
+      },
+      {
+        "url": "https://www.mountrichmondhotel.co.nz/",
+        "label": "",
+        "domain": "mountrichmondhotel.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 8,
+        "position": 9
+      },
+      {
+        "url": "https://www.ccsdisabilityaction.org.nz/branch-information",
+        "label": "",
+        "domain": "ccsdisabilityaction.org.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 9,
+        "position": 10
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/12230/classroom-/-boardroom-auckland-airport",
+        "label": "Classroom / Boardroom Auckland Airport",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 10,
+        "position": 11
+      },
+      {
+        "url": "https://www.alexandrapark.co.nz/venue-hire/our-spaces/",
+        "label": "Our venue hire spaces & meeting rooms in Auckland | Alexandra Park",
+        "domain": "alexandrapark.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 11,
+        "position": 12
+      },
+      {
+        "url": "https://www.ccsdisabilityaction.org.nz/auckland-accessible",
+        "label": "",
+        "domain": "ccsdisabilityaction.org.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 12,
+        "position": 13
+      },
+      {
+        "url": "https://aucklandchamber.co.nz/wp-content/uploads/2024/11/2025-Venue-Hire-Agreement-Form.pdf#page=1",
+        "label": "# 2025 Venue Hire Agreement",
+        "domain": "aucklandchamber.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 13,
+        "position": 14
+      },
+      {
+        "url": "https://aucklandchamber.co.nz/wp-content/uploads/2024/11/BoardroomEventTraining-rooms-for-hire-2.pdf#page=2",
+        "label": "# Need more meeting space?",
+        "domain": "aucklandchamber.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 14,
+        "position": 15
+      },
+      {
+        "url": "https://aucklandchamber.co.nz/wp-content/uploads/2025/11/Venue-Hire-Information-Pack-%E2%80%93-Auckland-Business-Chamber-NOV-2025.pdf#page=2",
+        "label": "# Need more meeting space?",
+        "domain": "aucklandchamber.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 15,
+        "position": 16
+      },
+      {
+        "url": "https://huddlecafe.co.nz/Function%20Room%20Details.pdf#page=1",
+        "label": "",
+        "domain": "huddlecafe.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 16,
+        "position": 17
+      },
+      {
+        "url": "https://i-car.co.nz/wp-content/uploads/2025/01/Venue-info.pdf#page=1",
+        "label": "",
+        "domain": "i-car.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 17,
+        "position": 18
+      },
+      {
+        "url": "https://mtedenvillagecentre.co.nz/venue-hire/",
+        "label": "Venue Hire | Mt Eden Village Centre",
+        "domain": "mtedenvillagecentre.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 18,
+        "position": 19
+      },
+      {
+        "url": "https://radically.co.nz/events/hiring-the-radically-collaborative-space/",
+        "label": "Auckland Business Venue Hire | Multiple Options | Modern Space",
+        "domain": "radically.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 19,
+        "position": 20
+      },
+      {
+        "url": "https://stage.aucklandchamber.co.nz/room-hire/",
+        "label": "Room Hire - Auckland Chamber",
+        "domain": "stage.aucklandchamber.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 20,
+        "position": 21
+      },
+      {
+        "url": "https://www.sharedspace.co.nz/listings/detail/meeting-space/auckland/11869/ponsonby-central-boardroom.html",
+        "label": "Ponsonby Central Boardroom",
+        "domain": "sharedspace.co.nz",
+        "type": "groupedWebpage",
+        "citationPillId": 21,
+        "position": 22
+      },
+      {
+        "url": "https://www.spacetoco.com/space/henderson-auckland-koru",
+        "label": "Book Koru | SpacetoCo",
+        "domain": "spacetoco.com",
+        "type": "groupedWebpage",
+        "citationPillId": 22,
+        "position": 23
+      }
+    ]
+  }
+}
