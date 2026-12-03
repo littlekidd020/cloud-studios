@@ -67,3 +67,15 @@ runs before `.htaccess`; the `.htaccess` www rule already goes straight to the f
 - Live NZ SERPs for three coworking searches ($0.012) → `seo/data/serp-nz-desktop-2026-12-04/`: map pack + AI Overview
   built only from it; Cloud Studios absent from central-Auckland results. Led to `seo/gbp-checklist.md`.
 - treg has no Google Business Profile connection; requested in the treg catalog 2026-12-04.
+- Brave Search index (`site:cloudstudios.co.nz`, search.brave.com, 2026-12-04): 8 live pages found (/, /office-suites,
+  /dedicated-desks, /meeting-rooms, /virtual-office-auckland, /contact, /community, /book-a-tour) plus the old /ai URL
+  (now 404). Not found: /pricing, /location, /faq, /experiences. Several snippets are from older page versions
+  ("AI-friendly flexible workspace", "Dedicated Desks & Budget Office Space", "On-site car park available").
+  `src/site.js` still says "Flexible terms and on-site car park" on /office-suites (site wording elsewhere: on-site
+  parking by arrangement).
+
+## 2026-12-04 · Office-suites parking wording (live)
+
+| Change | Where | Why |
+|---|---|---|
+| "Flexible terms and on-site car park" → "Flexible terms; on-site parking by arrangement" | `src/site.js` (/office-suites facts) | Missed in the 2026-12-02 parking clean-up; matches the owner-confirmed wording. Factual correction, allowed during the 60-day wait |

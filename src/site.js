@@ -154,7 +154,7 @@ export const servicePages = {
       ["Team fit", "Private suites for 1–4 people"],
       ["Included", "Fast Wi-Fi, utilities, coffee and shared amenities"],
       ["Ready to use", "Furnished, lockable rooms with meeting rooms available"],
-      ["Terms & access", "Flexible terms and on-site car park"],
+      ["Terms & access", "Flexible terms; on-site parking by arrangement"],
     ],
     faqs: [
       ["Do you offer flexible terms?", "Yes. Office suites can be arranged on flexible terms without a long lease lock-in. Availability depends on suite size."],
