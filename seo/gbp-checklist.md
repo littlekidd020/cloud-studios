@@ -31,10 +31,9 @@ the profile is.
 Tick each item in the Business Profile (search "Cloud Studios" on Google while signed in, or business.google.com).
 
 ### 1. Name
-- [ ] Profile name reads exactly **Cloud Studios**. It currently shows "Cloud Studios 雲間".
-      The website, schema and every listing say "Cloud Studios". Google treats extra words in the name as a guideline
-      breach unless they are part of the real, signed business name. **Jay's decision**: if 雲間 appears on the
-      signage, it may stay; if not, remove it.
+- [x] Profile name is exactly **Cloud Studios**. Confirmed 2026-12-04 from Jay's Business information screenshot and
+      on Google Maps in English, Traditional Chinese and Simplified Chinese. No action. (An earlier draft said the name
+      showed "Cloud Studios 雲間"; that was wrong.)
 
 ### 2. Categories
 - [ ] Primary category: **Coworking space**. This is the category that matches "coworking space auckland".

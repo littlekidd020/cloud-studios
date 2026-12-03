@@ -4,7 +4,7 @@ Business type: local service (shared workspace, Epsom, Auckland). Tier A = Googl
 then the local "best coworking in Auckland" lists AI already cites. AI-tool directories don't apply.
 
 Consistency rule: every listing uses the name **Cloud Studios**, Level 2, 109 Great South Road, Epsom, Auckland,
-the website's phone, and only the prices the website publishes (private office $1,200/mo, dedicated desk from $300/mo part-time and $430/mo full-time,
+the website's phone, and only the prices the website publishes (private office from $1,200/mo, dedicated desk from $300/mo part-time and $430/mo full-time,
 meeting room $60/hr, all + GST). No hours, amenities or prices that the owner hasn't confirmed.
 
 | target | type / tier | cited by AI? | lists Cloud Studios? | ask | status | date |

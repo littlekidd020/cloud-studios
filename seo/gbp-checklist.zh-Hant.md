@@ -28,8 +28,7 @@ Cloud Studios 的評論數已經比其中三家多。排名主要取決於搜尋
 請在商家檔案中逐項確認（登入後在 Google 搜尋「Cloud Studios」，或前往 business.google.com）。
 
 ### 1. 名稱
-- [ ] 檔案名稱應完全是 **Cloud Studios**。目前顯示為「Cloud Studios 雲間」。
-      網站、結構化資料和所有其他平台都寫「Cloud Studios」。除非額外的字是實際招牌上商家名稱的一部分，否則 Google 會視為違反規範。**由 Jay 決定**：如果招牌上有「雲間」，可以保留；沒有的話就刪除。
+- [x] 檔案名稱已經是 **Cloud Studios**。2026-12-04 已由 Jay 的商家資訊截圖確認，Google 地圖的英文、繁體中文、簡體中文介面也都只顯示「Cloud Studios」。不需要任何操作。（先前版本寫名稱顯示為「Cloud Studios 雲間」，那是錯誤的。）
 
 ### 2. 類別
 - [ ] 主要類別：**Coworking space**（共享辦公空間）。這是與「coworking space auckland」相符的類別。
