@@ -79,3 +79,9 @@ runs before `.htaccess`; the `.htaccess` www rule already goes straight to the f
 | Change | Where | Why |
 |---|---|---|
 | "Flexible terms and on-site car park" → "Flexible terms; on-site parking by arrangement" | `src/site.js` (/office-suites facts) | Missed in the 2026-12-02 parking clean-up; matches the owner-confirmed wording. Factual correction, allowed during the 60-day wait |
+
+## 2026-12-04 · Brave Search URL submissions
+
+Submitted at search.brave.com/submit-url, each answered "Success": /pricing, /faq, /location, /experiences (missing
+from Brave's index) and /office-suites (to refresh the parking wording). Re-check `site:cloudstudios.co.nz` on Brave
+around 2026-12-18; compare Claude answers before and after if a Claude run is done.
