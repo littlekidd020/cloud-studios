@@ -1,0 +1,534 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "6.6194 sec.",
+  "cost": 0.004,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12031841-2171-0139-0000-bc40a00548c0",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "6.3726 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "serp",
+        "google",
+        "organic",
+        "live",
+        "advanced"
+      ],
+      "data": {
+        "api": "serp",
+        "function": "live",
+        "se": "google",
+        "se_type": "organic",
+        "language_code": "en",
+        "location_code": 2554,
+        "keyword": "coworking auckland",
+        "device": "desktop",
+        "load_async_ai_overview": true,
+        "os": "windows"
+      },
+      "result": [
+        {
+          "keyword": "coworking auckland",
+          "type": "organic",
+          "se_domain": "google.com",
+          "location_code": 2554,
+          "language_code": "en",
+          "check_url": "https://www.google.com/search?q=coworking%20auckland\u0026hl=en\u0026gl=NZ\u0026ie=UTF-8\u0026uule=w\u002BCAIQIFISCYeWdxcOICxtETNHanXiGNax",
+          "datetime": "2026-12-03 18:41:10 \u002B00:00",
+          "spell": null,
+          "refinement_chips": null,
+          "item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic",
+            "related_searches"
+          ],
+          "se_results_count": 100,
+          "pages_count": 1,
+          "items_count": 13,
+          "items": [
+            {
+              "type": "local_pack",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+              "title": "The Workshop Ponsonby - Flexible Workspace",
+              "description": "37D Crummer Rd \u00B7 0800 437 030 \nOpen 24 hours \n\u0022Comfy workspaces and convenient location.\u0022 \n",
+              "domain": "google.com",
+              "phone": "0800 437 030",
+              "booking_url": null,
+              "url": "https://google.com/goto?url=CAESYgHEIkXXElcWaWvi3VqiCoL0vrqCbmR647gAMRgAqM0OnglkxaG7DKpzW2qiK1mhHsPaGdLmeDKPMRRDWwuQ2G4xF7rTa6TC3MK3_j3e3x5-KrH-jSvCCpYGttaN6eX9qRH7",
+              "is_paid": false,
+              "rating": {
+                "rating_type": "Max5",
+                "value": 5,
+                "votes_count": 161,
+                "rating_max": 5
+              },
+              "cid": "5821576150727236532",
+              "rectangle": null
+            },
+            {
+              "type": "local_pack",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]",
+              "title": "Sharedspace Coworking spaces, shared offices and Event Spaces",
+              "description": "8 Commerce St \nOpen 24 hours \n\u0022The set up is simple and painless and they\u0027re easy to deal with.\u0022 \n",
+              "domain": "google.com",
+              "phone": null,
+              "booking_url": null,
+              "url": "https://google.com/goto?url=CAESVgHEIkXXOnu5SBzFci8kZHBAiYMW3wwYsWySuPcmIYSvMaxrKW76MCJwxI5_7ywhnHVUS0_EfoYw4w8tbS55HvkNxQfIUhuiMyGu6YvZJm3zxg7FikET",
+              "is_paid": false,
+              "rating": {
+                "rating_type": "Max5",
+                "value": 5,
+                "votes_count": 64,
+                "rating_max": 5
+              },
+              "cid": "12560067735134759781",
+              "rectangle": null
+            },
+            {
+              "type": "local_pack",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]",
+              "title": "Sinclair House",
+              "description": "3 Glenside Cres \nOpen 24 hours \n",
+              "domain": "google.com",
+              "phone": null,
+              "booking_url": null,
+              "url": "https://google.com/goto?url=CAESWwHEIkXX1m74Go9PARWh2INs6sc4sYLUHuvrDDVqYL2mmL2-uVg2PAa0eUP49Z3XJpoEYLzGWZXJsRiZhh9QkZdWFNjAHeNeMBoSSZ_9eoGJ7-cvA31rUqKFdyo",
+              "is_paid": false,
+              "rating": {
+                "rating_type": "Max5",
+                "value": 5,
+                "votes_count": 17,
+                "rating_max": 5
+              },
+              "cid": "2125893595384920926",
+              "rectangle": null
+            },
+            {
+              "type": "ai_overview",
+              "rank_group": 1,
+              "rank_absolute": 4,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]",
+              "asynchronous_ai_overview": true,
+              "markdown": "**The Workshop Ponsonby - Flexible Workspace** centers on a lively community with meeting pods and private offices, **Sharedspace Coworking spaces, shared offices and Event Spaces** connects members to flexible short-term workspaces and event venues across the city, and **Sinclair House** offers an open-plan, loft-style boutique setting with studios and boardrooms.Would you like to compare **day passes** versus **private offices** , check **holiday closure dates** , or filter options by **neighborhood**?",
+              "items": [
+                {
+                  "type": "ai_overview_element",
+                  "position": "left",
+                  "title": null,
+                  "text": "The Workshop Ponsonby - Flexible Workspace centers on a lively community with meeting pods and private offices, Sharedspace Coworking spaces, shared offices and Event Spaces connects members to flexible short-term workspaces and event venues across the city, and Sinclair House offers an open-plan, loft-style boutique setting with studios and boardrooms.",
+                  "markdown": "**The Workshop Ponsonby - Flexible Workspace** centers on a lively community with meeting pods and private offices, **Sharedspace Coworking spaces, shared offices and Event Spaces** connects members to flexible short-term workspaces and event venues across the city, and **Sinclair House** offers an open-plan, loft-style boutique setting with studios and boardrooms.",
+                  "links": null,
+                  "images": null,
+                  "references": null
+                }
+              ],
+              "references": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 1,
+              "rank_absolute": 5,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Find Spaces workspaces in Auckland",
+              "url": "https://google.com/goto?url=CAESdwHEIkXX2cIPJsaCX7wDpuf9vJbnNSLANcXLqhx1_jNm_bYgKzFFTWTOAYAYrKzUm8R62PR1-xbX0uaCd-vXoNihM0ZyidID9c2TXehYV2gzOH0ptG2j8kJWrJIvdlrc78NEtSufi5uZzKJ2enKPAhTPeNCw8BTG\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.worka.com \u203A brands \u203A spaces \u203A new-zealand",
+              "website_name": "Worka.com",
+              "is_image": true,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": [
+                "is_image"
+              ],
+              "description": "Find inspiring Spaces workspaces across Auckland. Flexible offices, coworking spaces, and hot desks for every team size.",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": [
+                {
+                  "type": "images_element",
+                  "alt": "coworking auckland from www.worka.com",
+                  "url": "https://google.com/goto?url=CAESdwHEIkXXxRLvVLE3sC2tL9TH16iAuK6ObRDivPRe_No4PrVS-DyQIpT1JTt17AZ5a0EOank_QBUVR7QPmT5GzX7b4GOrCwWYL-UMF3vi3x3x_du9IWi13ZK-zMx_cwF5-STiMECRUyjVPdqoRJaLm7vA8onJw6BV\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+                  "image_url": "https://api.dataforseo.com/cdn/i/12031841-2171-0139-0000-bc40a00548c0:0"
+                }
+              ],
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "Spaces workspaces across Auckland"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 2,
+              "rank_absolute": 6,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "The best coworking spaces in Auckland (2026) - Cosurfing",
+              "url": "https://google.com/goto?url=CAESZQHEIkXXQIurZhPtFoLvmG0lQBWKKk-dQJfwRMPvWJoE7phCJhZRW0bcyFvVXCAySXdQkzgncoTar9u96kvg5EbMxAhN1NIHihOjPYLtWB8HrKnAeqqAX1tshYXKOTt-Ou8Cy73E\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://cosurfing.app \u203A Cities \u203A Auckland",
+              "website_name": "cosurfing.app",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "The best coworking spaces in Auckland for digital nomads and remote workers, ranked by measured Wi\u2011Fi speed, day pass prices, quiet and reviews.",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "The best coworking spaces in Auckland"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 3,
+              "rank_absolute": 7,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Work, meet and collaborate on Albert Street - Sharedspace",
+              "url": "https://google.com/goto?url=CAES8QEBxCJF10B-4QJI9nwz5LwSqA3kDKuI6_oZ5icoJRBU-HF8_KqHMHUeOI4SskaXwlxTSIn83wESacQOwQTUa4B_sxFnm3CIwkZiO3lOW0bOxjrbZDEvJ5FPfNZYkcEEIsDEEd9oSw1yIlBp9IlhrQt883A-HZMRbJXDoAcMAZhx41DNjRpT11yieWb8WUw2baa93sDeSs9w9Yl4besbcFAFtGfp6u25SpaK6rrgEsz9DupaA-i_AWBdslPfLIXPbfo7_lchJdnj7n3yakozgKCNvWG3uu5EYrCCuOYvDBNhkurk9fBAZuly7l4uY1WyNQ0Y\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A Auckland City",
+              "website_name": "sharedspace.co.nz",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "Position your business in a fully equipped, flexible workspace in Auckland CBD and feel inspired in the centre of New Zealand\u0027s economy. Read more",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "fully equipped, flexible workspace in Auckland CBD"
+              ],
+              "links": [
+                {
+                  "type": "link_element",
+                  "title": "Read more",
+                  "description": null,
+                  "url": "https://google.com/goto?url=CAESxgIBxCJF14igJ3BXdzyaY1BSTsIRkbFwziushy8Nh8GlH94LxJnw7Vz2lfrIVKtqxq6DyN5W9CnwGdYad-GdX_I0Ftc0NYVqao_PKehs_fxHN2aYTNvmnBeJbTTcgCMFa7UEG9-n4ZkRgu2ZZ-dsm1wlsJ_lqYaVTD4NPLz93bo3xqPMP201D5cIvpJi5NuHGWU6RUaeqFCJ8UK4kfZ14BVJGCDHeBnkwpB3mkV5ZaRIGDKGJvRhINPwBEqIsZP4-PtA6aFA4SOfFIAwVHBEUbWYYRPZ7p-l5UYuJEItCfmAXj7-xVdcPf_8sRHksv-Zj2k7_awjT9SJE-2CeW9j5ghkLkSRUOnGgtu6zzqE_ZRomL_K7z23vnH4LYQIpN6aTe1TK6ZspiD2ALKubh0UoJEbHGNi0zwCzZnfKHbQHQ-SK1zDMNO_Lg\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+                  "domain": "google.com"
+                }
+              ],
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 4,
+              "rank_absolute": 8,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[11]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Best Coworking Spaces in Auckland - IT Social",
+              "url": "https://google.com/goto?url=CAESggEBxCJF11gBQBASA18KYX4URW0mueAOmcJOqMt1PV4bQre181EySGZEkw3ffk01OInAaOspt5e6RjQLeAGzBkpca-gEyP5NFCa0xntI9VPoqfcZDPPbcGR1dy5cYgn4NNEt_RXLgNhwFckaKq4jIWg0F735WIPQwoScKyuAgpvM_c4i\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://itsocialevent.com \u203A blog \u203A auckland~best-coworki...",
+              "website_name": "itsocialevent.com",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "15 Apr 2026 \u2014 Discover the best coworking spaces in Auckland for developers, digital nomads, and remote workers. From startup hubs to premium workspaces,\u00A0...",
+              "pre_snippet": "04/15/2026 00:00:00",
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "best coworking spaces in Auckland"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": "2026-04-15 00:00:00 \u002B00:00",
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 5,
+              "rank_absolute": 9,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[13]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "The Best Coworking Spaces in Auckland",
+              "url": "https://google.com/goto?url=CAEScAHEIkXXBjje68Eu-b57RIQBsTh-U2Iz-63WtHbkmhTMhYWj6naNSVd9bybODRrsT86enAWqCWZvPW2jHPFVsXdh8GL7MavHlP3t312JC_jMRDOZlC5QIFnQuIRwEEiTxwhzoa811rGHDoskoKbZ708\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://coworkingradar.com \u203A coworking-space-auckland",
+              "website_name": "coworkingradar.com",
+              "is_image": true,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": [
+                "is_image"
+              ],
+              "description": "From The Workshop Auckland with its supportive community to The Crate with its hotel-like atmosphere, there\u0027s a space for everyone.",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": [
+                {
+                  "type": "images_element",
+                  "alt": "coworking auckland from coworkingradar.com",
+                  "url": "https://google.com/goto?url=CAEScAHEIkXXe6rYiBE3Ui_xIVfMSh4l66VYgfVxF30WyAJXVeEy0eVdjXz0Y-CRIuiJtN4Od7hUhM9pi7mIY7JCC8eRdm3pzlL_0vUi3Z3jOwpbx9JI2Y0nkbNGznbch1mXAWgt1ND87q9WKhAkGE0h7uw\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+                  "image_url": "https://api.dataforseo.com/cdn/i/12031841-2171-0139-0000-bc40a00548c0:1"
+                }
+              ],
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "The Workshop Auckland"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 6,
+              "rank_absolute": 10,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[15]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Waimauku Co-working Oasis - Sharedspace",
+              "url": "https://google.com/goto?url=CAESngEBxCJF19w-fwOkFR3Eg5Gd7DFwCao287vrJt-dmZcY1c_ZGeCVDQnBydeDRg45CLZROjUZ7uc5bO5L4aKwgKOg80DmPlxz8nY2LMs364YK8CZCT7IzkcjhFsrzEy_U8fM7pmzhH6SUFGn2mANd09BwgZPvTBrpypGOWewrhJ5mIMFMRGHxgk_nESIxuaNHskefaDpzOV7HWkGvJWkONw\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A Rodney \u203A Waimauku",
+              "website_name": "sharedspace.co.nz",
+              "is_image": true,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": [
+                "is_image"
+              ],
+              "description": "At The Property there is room for everyone. This stunning space is available two mornings per week for you to use as your own. Read more",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": [
+                {
+                  "type": "images_element",
+                  "alt": "coworking auckland from www.sharedspace.co.nz",
+                  "url": "https://google.com/goto?url=CAESngEBxCJF18if7HLDPfjdRwDMnTNhO2YyRGJvEm6g6v55swDrxjeljfe_XFNZR6Oj4guQDbhPVfv4dQvXz_KuEBC1p3jIlwcTVTIW8NLfUv91jWOGpWspgb1uj_zFzDlOHkMqOjhNJEYw9ZY02iq4W7icNtut9uTosab1rO0JdUTeGKLQCIZu7iAILyXhCbSKq7r72tPeqlEtdI74P5PU8A\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+                  "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBrgkVpPxhRBXJ9Lcw6xt9H2ouBFRDWMQORJMyUVH0nK46Nsi8BnLi\u0026usqp=CAE\u0026s"
+                }
+              ],
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "available two mornings per week"
+              ],
+              "links": [
+                {
+                  "type": "link_element",
+                  "title": "Read more",
+                  "description": null,
+                  "url": "https://google.com/goto?url=CAES5AEBxCJF18ZJNvcq-iHPNvmy2tOr0QoimoVE4e0FBnrVqVZoFQ7gmFzh3ZOHADkhZluL0wAy2SVPBIKQMvVtdYHqRyToyuLGIdjv9RZ1wsI8k2PJ01eAFmJfy5LfApki5mRuLeD11dDsRuULJjRazKb2vkWPBodrN4C3eUMOliMVYAFbrzJhtUPsw05q8q2i9WOHY70MgWhCGAtebgHO1yovA8sXC-Zs6iFYCVXSdjPNpbCNkD7t1S69r65WZ0qHYVF8FsSk4t8X0YObhd59OTABiRwP-NptlG9HKqbGVj4AdZOTO6A\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+                  "domain": "google.com"
+                }
+              ],
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 7,
+              "rank_absolute": 11,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[17]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Work, meet and collaborate on Albert Street - Sharedspace",
+              "url": "https://google.com/goto?url=CAES8QEBxCJF17m0wdADQpRxDvHZb0ACswtbEaKu0q9p7sxvlUA7dV4FGAgfZwGdp82NQRZIytYKIqzcwnmW4ZAAjb4ODJfI3tpPHYLQs6Gn3nVdqf-qQcAGl2o1KcSkXVb8GA-DVevE9rzq8ghRYGYrKydJqeWBNPmWRuGuI-cXmWVW3kIOjsVZ5igh1I3nq6QIPrfjpnaBG32u5p5yEj6Lwm6sgBx7eLDs3kiQOz7TQz4A9ugtfT1Zy-2qr3PwV6sWLus4X7l6Ck_Tyv7syTV1EgxDqaqljYBALPmX7-zGY_ppyNOC6hDpadC02aRkOyFsvKLC\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A Auckland City",
+              "website_name": "sharedspace.co.nz",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "Position your business in a fully equipped, flexible workspace in Auckland CBD and feel inspired in the centre of New Zealand\u0027s economy. Read more",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "fully equipped, flexible workspace in Auckland CBD"
+              ],
+              "links": [
+                {
+                  "type": "link_element",
+                  "title": "Read more",
+                  "description": null,
+                  "url": "https://google.com/goto?url=CAESxgIBxCJF17RC7iNiOVzMPmALM2NZVuOy9wH5owGrQFlX-gqxutR7twPazJl8ivK02muPMgstfS4GnzoZb4ZEBf5lUBdYGoLle4VN_pwf3qqe1PCjFICPreL8CrayOwjEAMvc8TwAos4CN07VOElUf9xHFEQltcEUIbhQE4XiBc9HRrHTv8TsityE2tu0pPvXhbEgGIrI0d_buQIR--HILpkK_04rkSn_Priw6w7OB2yRnwS0fgw08jFsGS2Sc4F0BlBg8zLAFxe0CDsZU-lOxGoICW8oWuCd_nCwycBj1NJIEpkEMFdQcZIPOa25O5AVTxebyrsrXzzfj06jQxu817aB-UsOaboV_q38iVVNrlS-PADNWugkEpDg1-f6C6Bc_Z955dG6Iznp1TdaxAqSHzmYkAzAMXlqKYOko0uiWTl_v5HwzymutQ\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+                  "domain": "google.com"
+                }
+              ],
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 8,
+              "rank_absolute": 12,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[19]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "The Common Coworking - Auckland - Sharedspace",
+              "url": "https://google.com/goto?url=CAESkwEBxCJF143J_NeBI-G9QPL74uxeXowCTBFhy1YUkFbG4XhTbZyRJ-F5kVpuqH37D9HXJJmxNbJjIUBZi56_WN60Z3yzw4AZLC2w7jBqs0WMT4d4HvxTpSXwvJt0Rs2yiMX5ucdsZOYkGheWe5RPCpZ35JkmCaj8kSdCEjl2qameGb4E0NCG1ZeG2AVdCky7k-Ucn9w\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://sharedspace.co.nz \u203A ... \u203A Auckland City \u203A Parnell",
+              "website_name": "sharedspace.co.nz",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "Created as a Business Club, it has spaces that meet your needs - a quiet library, private meeting spaces, meditation \u0026 healing room, collaboration tables, a\u00A0... Read more",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "spaces that meet your needs"
+              ],
+              "links": [
+                {
+                  "type": "link_element",
+                  "title": "Read more",
+                  "description": null,
+                  "url": "https://google.com/goto?url=CAES4QEBxCJF13zCzHuZ7nT8lcEnwI5qP-44KRcb1fuorB29XwKOO2LH5B3QtR2J7RAHixvQwf0sN7ESdvMFLoFkI23l2mzjrfss1qo9P4_ijRl5uj-cS2xC96GnBQlfgIYXW-CYM2oifSyUse8mx2e7COb_evey7WoaNw_E17fcMDGxqLRD-X5drY9Cltj9VyiGURoNU2-cAQZSWzG-q1SpMisv-u5Yi98aTxRlLeOBbaybbcFZnwCy3hiGadh3c8RIamO0XsuNT7AIExFwlqGyhYCMlcU9gJdIfOqqqjMK5cQNV6c\u0026gsessionid=kTj3gRGZS8LjMUAV0ovE6--K33LNAfwf9TWtLJ9Eq9cSysxd4Y-W2Q",
+                  "domain": "google.com"
+                }
+              ],
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "related_searches",
+              "rank_group": 1,
+              "rank_absolute": 13,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[13]/div[1]/div[2]/div[2]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]",
+              "items": [
+                "Free coworking auckland",
+                "Coworking auckland office",
+                "Best coworking auckland",
+                "GridAKL"
+              ],
+              "rectangle": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

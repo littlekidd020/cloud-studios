@@ -1,0 +1,549 @@
+{
+  "version": "0.1.20261117",
+  "status_code": 20000,
+  "status_message": "Ok.",
+  "time": "8.1305 sec.",
+  "cost": 0.004,
+  "tasks_count": 1,
+  "tasks_error": 0,
+  "tasks": [
+    {
+      "id": "12031841-2171-0139-0000-a13db5520a37",
+      "status_code": 20000,
+      "status_message": "Ok.",
+      "time": "7.9203 sec.",
+      "cost": 0.004,
+      "result_count": 1,
+      "path": [
+        "v3",
+        "serp",
+        "google",
+        "organic",
+        "live",
+        "advanced"
+      ],
+      "data": {
+        "api": "serp",
+        "function": "live",
+        "se": "google",
+        "se_type": "organic",
+        "language_code": "en",
+        "location_code": 2554,
+        "keyword": "shared office space auckland",
+        "device": "desktop",
+        "load_async_ai_overview": true,
+        "os": "windows"
+      },
+      "result": [
+        {
+          "keyword": "shared office space auckland",
+          "type": "organic",
+          "se_domain": "google.com",
+          "location_code": 2554,
+          "language_code": "en",
+          "check_url": "https://www.google.com/search?q=shared%20office%20space%20auckland\u0026hl=en\u0026gl=NZ\u0026ie=UTF-8\u0026uule=w\u002BCAIQIFISCYeWdxcOICxtETNHanXiGNax",
+          "datetime": "2026-12-03 18:41:19 \u002B00:00",
+          "spell": null,
+          "refinement_chips": {
+            "type": "refinement_chips",
+            "xpath": "/html[1]/body[1]/div[3]/div[1]/div[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+            "items": [
+              {
+                "type": "refinement_chips_element",
+                "title": "Online appointments",
+                "url": "https://www.google.com/search?sca_esv=07fdf34ac10a732f\u0026hl=en\u0026gl=NZ\u0026sxsrf=AKL5yDjWuDwQQYTC93LjLqIuczVK0yWOhg:1796323274964\u0026q=online\u002Bappointments\u002Bshared\u002Boffice\u002Bspace\u002Bauckland\u0026uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXprHan1zouJyHE9IX2Uwvc-e5uIa0_3URPBg3i_UmDsrNTR_2vamooQtNe_oEzIBlUcOQzJsfb0LJabSCSZORssmxfa16uHZhTUVsqQmJatfzlT162T-G0AVKXLf7lAVtdyy4VFVLIDNy40yqvNtheSXafa6HwO17DInYtddd_iTdt8FEPZ4VR82QGUhpImcGMQdUJz9HeXG10C9O1JPtRUse6BbxbTGEGvnkRI2NfXHymLTDA717fOXfc0h40oVULjMdAg\u0026sa=X\u0026ved=2ahUKEwjWsNLV8beYAxV4zzgGHehvMQsQxKsJKAB6BAgeEAE\u0026ictx=0",
+                "domain": "www.google.com",
+                "options": null
+              },
+              {
+                "type": "refinement_chips_element",
+                "title": "Open now",
+                "url": "https://www.google.com/search?sca_esv=07fdf34ac10a732f\u0026hl=en\u0026gl=NZ\u0026sxsrf=AKL5yDjWuDwQQYTC93LjLqIuczVK0yWOhg:1796323274964\u0026q=shared\u002Boffice\u002Bspace\u002Bauckland\u002Bopen\u002Bnow\u0026uds=AE2AFgbf06ZzDvczg9XBG5Z3qflXN7BF1CTfdnZstowNXso3CvMlCpPzDNLJRZVdhyoD5ql7kMEQ2tgGOWJNbF20JIkdD5jw09ebw-tev0YmCH2wBpWxNiATxIwWTRtbF5NW73nXMps31AvQ9RyMbzvo2n3Pp9dwcZU-mbv3JPRFruug265yoj0VFyXIrtEZxz_DsBp-ZVv4VSHR53Ij4BD7OH6TaGKMYQ\u0026sa=X\u0026ved=2ahUKEwjWsNLV8beYAxV4zzgGHehvMQsQxKsJKAF6BAgfEAE\u0026ictx=0",
+                "domain": "www.google.com",
+                "options": null
+              },
+              {
+                "type": "refinement_chips_element",
+                "title": "Top rated",
+                "url": "https://www.google.com/search?sca_esv=07fdf34ac10a732f\u0026hl=en\u0026gl=NZ\u0026sxsrf=AKL5yDjWuDwQQYTC93LjLqIuczVK0yWOhg:1796323274964\u0026q=top\u002Brated\u002Bshared\u002Boffice\u002Bspace\u002Bauckland\u0026uds=AE2AFgbf06ZzDvczg9XBG5Z3qflX6jF-fceJSvWSKlb1RAW0fb_-j_s_bTwx0u07tWkwwnXF3hNnovqF4phj8SJEvQDXmIfdUmBtd6HN_HO8nOf6rBIA3718_BBDx6Kufp06uGQAZnjEF9dJrEoRrZdDKhXgieHO23R8y2A0whNBwPJIUv-xUkE_n4YIQCI3kDKpFczxn3jVufnx440_tFjqGz8q0a1PCg\u0026sa=X\u0026ved=2ahUKEwjWsNLV8beYAxV4zzgGHehvMQsQxKsJKAJ6BAgdEAE\u0026ictx=0",
+                "domain": "www.google.com",
+                "options": null
+              }
+            ]
+          },
+          "item_types": [
+            "local_pack",
+            "ai_overview",
+            "organic"
+          ],
+          "se_results_count": 100,
+          "pages_count": 1,
+          "items_count": 12,
+          "items": [
+            {
+              "type": "local_pack",
+              "rank_group": 1,
+              "rank_absolute": 1,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]",
+              "title": "Sharedspace Coworking spaces, shared offices and Event Spaces",
+              "description": "8 Commerce St \nOpen 24 hours \n\u0022Super easy to use and made finding the perfect space a breeze.\u0022 \n",
+              "domain": "google.com",
+              "phone": null,
+              "booking_url": null,
+              "url": "https://google.com/goto?url=CAESVgHEIkXXBFTCMcnYSuaNz2PORuTiRGRSxiNWmpG0psY_RGB2AMVAa__xSgXU67UR9MCkRWNYPYZepMosadjKO4msdv5sAhgWhA5PPbscKK1zVzl0_ut8",
+              "is_paid": false,
+              "rating": {
+                "rating_type": "Max5",
+                "value": 5,
+                "votes_count": 64,
+                "rating_max": 5
+              },
+              "cid": "12560067735134759781",
+              "rectangle": null
+            },
+            {
+              "type": "local_pack",
+              "rank_group": 2,
+              "rank_absolute": 2,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]",
+              "title": "The Workshop Ponsonby - Flexible Workspace",
+              "description": "37D Crummer Rd \u00B7 0800 437 030 \nOpen 24 hours \n\u0022Great co- working space with friendly atmosphere and host (Donna).\u0022 \n",
+              "domain": "google.com",
+              "phone": "0800 437 030",
+              "booking_url": null,
+              "url": "https://google.com/goto?url=CAESYgHEIkXX8eKNTYrkIbrvGxi_OOrYe8HhTz4nyJHxCUuFTdbpvIeTq31wdGxgwyyL6Dbj3uGx6FRLJlpct3PXS8oF_tlWOulwAxnCD8D3EVVavEsxefjwK-yWxqUZ_Gn4Hvrf",
+              "is_paid": false,
+              "rating": {
+                "rating_type": "Max5",
+                "value": 5,
+                "votes_count": 161,
+                "rating_max": 5
+              },
+              "cid": "5821576150727236532",
+              "rectangle": null
+            },
+            {
+              "type": "local_pack",
+              "rank_group": 3,
+              "rank_absolute": 3,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/div[1]/div[1]",
+              "title": "Share Space",
+              "description": "6 Ward St \u00B7 09 281 1016 \nOpen 24 hours \n",
+              "domain": "google.com",
+              "phone": "09 281 1016",
+              "booking_url": null,
+              "url": "https://google.com/goto?url=CAESVAHEIkXXpzGWybPj4BfzyoSNCzJrfwcpcxbk6a5sa6EkByZ5SSBKXlztUwWD9yxsk9PEBTdo9Obxj9mVvB5ut7VZJ1BB2DAzqIpgAERdsYSPjiFpBg",
+              "is_paid": false,
+              "rating": {
+                "rating_type": "Max5",
+                "value": 4.8,
+                "votes_count": 15,
+                "rating_max": 5
+              },
+              "cid": "3246866136028125700",
+              "rectangle": null
+            },
+            {
+              "type": "ai_overview",
+              "rank_group": 1,
+              "rank_absolute": 4,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]",
+              "asynchronous_ai_overview": true,
+              "markdown": "**Sharedspace Coworking spaces, shared offices and Event Spaces** operates as a **marketplace and workspace hub**, **The Workshop Ponsonby - Flexible Workspace** offers **community-driven coworking and private offices** with **24/7 access** , and **Share Space** functions as a local **office rental agency**.[[1]](https://www.google.com/searchviewer/10?svid=CCYSECoOCgwvZy8xMXhsYnN5OXMYCg)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWR5d3dzY3kwGAo)[[3]](https://www.google.com/searchviewer/10?svid=CCYSECoOCgwvZy8xMXhsYnN5OXMYCg)Would you like to narrow down options by **preferred suburb**, **workspace format** such as hot desks or private offices, or **budget range**?",
+              "items": [
+                {
+                  "type": "ai_overview_element",
+                  "position": "left",
+                  "title": null,
+                  "text": "Sharedspace Coworking spaces, shared offices and Event Spaces operates as a marketplace and workspace hub, The Workshop Ponsonby - Flexible Workspace offers community-driven coworking and private offices with 24/7 access, and Share Space functions as a local office rental agency.",
+                  "markdown": "**Sharedspace Coworking spaces, shared offices and Event Spaces** operates as a **marketplace and workspace hub**, **The Workshop Ponsonby - Flexible Workspace** offers **community-driven coworking and private offices** with **24/7 access** , and **Share Space** functions as a local **office rental agency**.[[1]](https://www.google.com/searchviewer/10?svid=CCYSECoOCgwvZy8xMXhsYnN5OXMYCg)[[2]](https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWR5d3dzY3kwGAo)[[3]](https://www.google.com/searchviewer/10?svid=CCYSECoOCgwvZy8xMXhsYnN5OXMYCg)",
+                  "links": null,
+                  "images": null,
+                  "references": [
+                    {
+                      "type": "ai_overview_reference",
+                      "position": "left",
+                      "source": "Google",
+                      "domain": "www.google.com",
+                      "url": "https://www.google.com/searchviewer/10?svid=CCYSECoOCgwvZy8xMXhsYnN5OXMYCg",
+                      "title": "Sharedspace Coworking spaces, shared offices and Event Spaces",
+                      "text": "8 Commerce Street, Auckland CBD, Auckland 1010 \u00B7 NZ leading marketplace for Sharedspace and short term space. Connect directly wit..."
+                    },
+                    {
+                      "type": "ai_overview_reference",
+                      "position": "left",
+                      "source": "Google",
+                      "domain": "www.google.com",
+                      "url": "https://www.google.com/searchviewer/10?svid=CCYSESoPCg0vZy8xMWR5d3dzY3kwGAo",
+                      "title": "The Workshop Ponsonby - Flexible Workspace",
+                      "text": "37D Crummer Road, Grey Lynn, Auckland 1021 \u00B7 Established in 2017, The Workshop Auckland is a coworking space based in Ponsonby, Au..."
+                    }
+                  ]
+                }
+              ],
+              "references": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 1,
+              "rank_absolute": 5,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[5]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Spaces in Auckland City - Sharedspace",
+              "url": "https://google.com/goto?url=CAESngEBxCJF1_VBEn0OJ9l_QQbojvc7c1kvZLU04pPG2NAdx7WicqKu5x5lryLUDNRVqWBuRWRWf7Uk7rYuL7QAG18LGK_gZKCkUjjSdeK8_RzWyY2KyRuyuDadFhoBT0FrUMbEJXuoWcPTSQL42PDly93ZkNWJY69OaBR5l9YKamw8Bd1Z9m_TB0cZ4Be1hdthVLtUAdU9VP9lWewJe9LIMw\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://sharedspace.co.nz \u203A Spaces \u203A Auckland",
+              "website_name": "sharedspace.co.nz",
+              "is_image": true,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": [
+                "is_image"
+              ],
+              "description": "Sharedspace is NZ\u0027s marketplace for shared and short term space. Discover office space, meeting rooms, event spaces, car parks and creative studios.",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": [
+                {
+                  "type": "images_element",
+                  "alt": "shared office space auckland from sharedspace.co.nz",
+                  "url": "https://google.com/goto?url=CAESngEBxCJF1zsrfUbJuvWOkbXhw_Efy809tbB0vmBcCNMOcPp_y-DlkXvNEh2adC52CjuU8q2fFNg6mGBhV17OMYBTq9qURf4-obzpe9Q64MK3iFHLLqF_1ZWveZ7HmMMX4sl22PhfiMHdHl3JYA-mwaqnztJwJe7P7FYKIa5jd8zmnEsAFEvp-ljJe0qaBnTyAVuNGggF3KPktcdUIHArpw\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+                  "image_url": "https://api.dataforseo.com/cdn/i/12031841-2171-0139-0000-a13db5520a37:0"
+                }
+              ],
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "Sharedspace is NZ\u0027s marketplace for shared and short term space"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 2,
+              "rank_absolute": 6,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "greenlane spaces for rent, hire or share - Auckland City",
+              "url": "https://google.com/goto?url=CAEShAEBxCJF11BnViRJe71r3uikxtUckLwwNrggh-JOu3F0v5T1hVr4_g0Of-7xWCGF7SG9YmaG-Q2G7XZCJ5pgZKhFUGhU2O67RdYxswOTiWpcFx4GN2vAMV9v_ti_LvSDM3xfcsT4hKVNFz-PmEp1zDA1Atz8jcdOBpOBBBHN7UeGfXjKLDs\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A Auckland City",
+              "website_name": "sharedspace.co.nz",
+              "is_image": true,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": [
+                "is_image"
+              ],
+              "description": "SharedSpace offers a convenient service to list and search for office, retail, industrial and carpark space to share and sublease.",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": [
+                {
+                  "type": "images_element",
+                  "alt": "shared office space auckland from www.sharedspace.co.nz",
+                  "url": "https://google.com/goto?url=CAEShAEBxCJF19FuMIqbcA-VD8r8e_tqCvH_waFiBuzYGA3q841G72EkMDAv5x-S_nT-4IoWgsLzgFpZigPAxZ4orRYJLoQAmU-2V8C4nlcUqSQhdPVaeBjwYbUB1fHWxqfQK_eWHJHUO1VXUSLXO-Eztm0Sr5OJCAzREF1UEJR-BPveLr78BVw\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+                  "image_url": "https://api.dataforseo.com/cdn/i/12031841-2171-0139-0000-a13db5520a37:1"
+                }
+              ],
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "SharedSpace"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 3,
+              "rank_absolute": 7,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[9]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Work, meet and collaborate on Albert Street - Sharedspace",
+              "url": "https://google.com/goto?url=CAES8QEBxCJF10-hYNoxC-djTjL1FjFnjE05ZPONhFaVvVEszHZbqdp1ydoqY6lMRj_ms0aFG6aAE9SxQS6yU1l9VBPjXBxnS97kX8vWVsD5tKZBzYQ7hWxA7svoq_4X-yPJwi8kaiKTOtnchHW-X0IjtS4wezLzrK7yQvdl5WiI4Nv4LZ9os3HfiKmn7orzfK6bZD6NVUmw4td4YbmDV96EKvOjeJtufzcAA4ebfoLBy0nvd_96-exXiYHMrcabO93sRxKeAPChBmlQt1dawNdTpoCCTmnL3LhXdUVojnF9wR-6ikoQUn7TbNKvMWOYeRkLOpZC\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A Auckland City",
+              "website_name": "sharedspace.co.nz",
+              "is_image": true,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": [
+                "is_image"
+              ],
+              "description": "Position your business in a fully equipped, flexible workspace in Auckland CBD. There are no booking fees or commissions for using Sharedspace. 50 Albert\u00A0...",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": [
+                {
+                  "type": "images_element",
+                  "alt": "shared office space auckland from www.sharedspace.co.nz",
+                  "url": "https://google.com/goto?url=CAES8QEBxCJF10Hm7RJ6ryd2DfvrzEry_-UKO7kHAtbn2D7khHx0b8iJ9IGGmo7Jec_f6idMQKr5Vuu62bSjI3w4P0kRiv0WIrH04j7fwUfSiU6plQnRnPxS5TcxxrMD8j6tMNbMfcT031sVF9AKPV0aaromPdNgcIql4jVF9UuNJ4i2qBzo-837-wjB4HxQ-__Rk7vGS5i8Ikx9gQlZj7cTaaglPLYnUIY33ecV_LYG_kDpP8n521d-Nd-b40N-gKga6cg_jBuI8J1attYrdDcIh1DxaeIkDWMktRzaU96rX04yqhGeIUk5cVf5N_4FxE2y5I88\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+                  "image_url": "https://api.dataforseo.com/cdn/i/12031841-2171-0139-0000-a13db5520a37:2"
+                }
+              ],
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "fully equipped, flexible workspace in Auckland CBD"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 4,
+              "rank_absolute": 8,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[11]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "NZ Spaces - Serviced Offices",
+              "url": "https://google.com/goto?url=CAESowEBxCJF1yepXHuPgn3Cihcl3g7fh0l00X89Se1nsYs3WQzOwfo9TeEJOcTAoPHhdcwC8PHfoVYZ8qhnuHq4A5G7Uk1ZQisHf5Ku7MiVf-plyG-cKTC4laoNWdtjpIvWhORJ0V4N3dXaa4e1NaypGYNswLb-ml4LEhnxd5-PQ995sdbPPXxdV0ukOxDNLM8VFd6ndnKJgKdo3oTkaP-Hn704u0Cr\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A Auckland City",
+              "website_name": "sharedspace.co.nz",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "NZ Spaces offers Serviced Office rentals in Scotia Place, Auckland CBD. Currently 7 offices in 5th and 8th floor available for rent. Read more",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "Serviced Office rentals in Scotia Place, Auckland CBD"
+              ],
+              "links": [
+                {
+                  "type": "link_element",
+                  "title": "Read more",
+                  "description": null,
+                  "url": "https://google.com/goto?url=CAES-wEBxCJF1xgZgeuWADGwHyuCDWPdT3cffAhr_8z8xI1O6DCsqw2DFYREZ_kr2bYTs8yRpUM1X-oNqNWCFXXQy5ewCyBF_7kn7UTJg5HBxV6dqeKPFqDaj2_IpAMOi4HvIAvbTOa136V8_iG2yVOceTxq3K2DOVvg14FMkPZRog_yxoe7eEEYtQ2VluqE0hs-0uVvJJfZlq1kStZ_j81YHjf6N5oEUcYFoqFVGUXZffNEipzvKr7jHOkYrmotDMu14xz0Cbjpw7ETHpGiyhHwaIlxtW5rM5dTSu0pLUWhAX2zp0XwPCNdNg3VpAPHdJePozX_g4DvPN7aYGADxA\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+                  "domain": "google.com"
+                }
+              ],
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 5,
+              "rank_absolute": 9,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[13]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "The Common Coworking - Auckland - Sharedspace",
+              "url": "https://google.com/goto?url=CAESkwEBxCJF17PBjUHTu2hTJP90qfn4tOXNQmdkxXHI2B3qzb2GabNIDRQYH4z6oDT8ZD4LQF0zNZC5tHDU9ccNu4BVAtedzdg7pPh7fwuSs1v8tHnIoJm8-3P0Xq30q67Vg015KyZPublH6Z5RP2euJ4rGf9QTI9mMdjoo7cdILZ5YE7UF0SH2JS1CGm2oHxQKbgPT76g\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://sharedspace.co.nz \u203A ... \u203A Auckland City \u203A Parnell",
+              "website_name": "sharedspace.co.nz",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "450 m2 Total Area (m2) heritage space is one of the best in Auckland. Space $275 p/month. Full Membership - $675 p/month - unlimited access to our space \u0026 hot\u00A0...",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "space",
+                "Auckland",
+                "Space"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 6,
+              "rank_absolute": 10,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[15]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "TOP 10 BEST Shared Office Spaces in Auckland, New ...",
+              "url": "https://google.com/goto?url=CAESbAHEIkXXS8pVSjvmBp4QRAZAJAaxHw5yf2kQd1xW7PLnRPxowONLt5Ke_KK7kXIr-cVlrHNxnGzEJ-AUQ39CqAJISsNK5O-ZOyYezaJgtlwMRFNhGDB1aXc_s1cayEehnDTDCdXOMAGrqL3aPQ\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://m.yelp.com \u203A ... \u203A Shared Office Spaces",
+              "website_name": "Yelp",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "Top 10 Best Shared Office Spaces Near Auckland, Auckland (Updated 2026) \u00B7 Generator \u00B7 mCubed Offices \u00B7 ecentre \u00B7 The Common \u00B7 Woodfarm Space \u00B7 MTGRM \u00B7 BNZ Business\u00A0... Read more",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "Generator"
+              ],
+              "links": [
+                {
+                  "type": "link_element",
+                  "title": "Read more",
+                  "description": null,
+                  "url": "https://google.com/goto?url=CAESzAIBxCJF19rHr2zo7LOp0BrZA6G3P6L4-eOnOZin01ObEA0QmFuyUiY1WhRN2WO-KNhflBpbeVeSZI1F1IuFJmA518nj0pM5h2YPH0bQKNb-F6-AH-0UN7zpUMvXYTg-mXdJbAxP5i6EFCs-slOECw9DpK_APfdu-o-G5GDkLG3YGAxo1AKzn7qfQtaxNSKqRr-7WbcqD-wkxr1LgUMGPHc2OLT2CnrBRvfx7BRvXBeD0_X4M3m78uA2ZCIMyHptwMuUpeVOQteW0yIAW0REa9Xynsx0hYaTcQFoivMDzxuTvTgL_pDWLtvXhpjm88m3Yn86VZXw1TNZjqrTXHrxZHlXmf7xstpzNkiuIBViY2w3rSmFmRLdTzMuuJwqwNOyBWSRzcCiYaGN8zL6M3BOlXxRG9ycQUodARvBAmRTjH-uHgiKg1ozcsVFh16Yzg\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+                  "domain": "google.com"
+                }
+              ],
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 7,
+              "rank_absolute": 11,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[17]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "auckland-city spaces for rent, hire or share - Sharedspace",
+              "url": "https://google.com/goto?url=CAESlwEBxCJF18Qamf0gO4HzdHDj1cG1GiBXpQHCf32xjP-n3LfZKSv3ICesBqf33N6JZ_wEkMeA9txNTNUdm8S9Z4kv3Y8A7i_Rlwp0t_JAIbisI_t6wAs9PvNlLv81J4yooJ2yyc914vKjcECKE87DCnmGChgcKvUeNStiWtcsfF0vClaxetNF5VyDy9_QyE5VmHos5DAYv2id\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A auckland",
+              "website_name": "sharedspace.co.nz",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "Discover shared office space, coworking spaces, retail space, car parks for hire, storage space, meeting rooms, event spaces, commercial kitchen and\u00A0...",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "shared office space"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            },
+            {
+              "type": "organic",
+              "rank_group": 8,
+              "rank_absolute": 12,
+              "page": 1,
+              "position": "left",
+              "xpath": "/html[1]/body[1]/div[3]/div[1]/div[14]/div[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[19]/div[1]/div[1]",
+              "domain": "google.com",
+              "title": "Corporate/Professional Office - Westgate - Sharedspace",
+              "url": "https://google.com/goto?url=CAESsgEBxCJF1-lEoOg4e47m9S1ShHlLcxb6Jgz_Pf_30WURIO4wSh-iKFYOtku_59ySeOtycqPXdc7Ol0C5Qk4Vgv33Zjp4fp2TYtW9w2foCgLQJqnNgn4FDNHre6Mq6zxvbENJTQhWyLxdLtTgdCJ6yOaMDkUHWjp2LxUuoQ9GDpfUHfc7gEG-pG1SMKFS4i8uWvFLtHh-5k2oUCOr-lcGVxbYSYOBFrb4rjIvRkDXQddNPrHs\u0026gsessionid=bRiFdm7B4A8wkc26Npo4Qn6mYhPT_YbIT01JUywz7YAfwQvZZ0Rlvw",
+              "cache_url": null,
+              "related_search_url": null,
+              "breadcrumb": "https://www.sharedspace.co.nz \u203A ... \u203A Massey North",
+              "website_name": "sharedspace.co.nz",
+              "is_image": false,
+              "is_video": false,
+              "is_featured_snippet": false,
+              "is_malicious": false,
+              "is_web_story": false,
+              "checks": null,
+              "description": "Corporate/Professional office available with access to meeting rooms Are you a corporate or professional looking for a permanent office to rent?",
+              "pre_snippet": null,
+              "extended_snippet": null,
+              "images": null,
+              "amp_version": false,
+              "rating": null,
+              "price": null,
+              "highlighted": [
+                "Corporate/Professional office available with access to meeting rooms"
+              ],
+              "links": null,
+              "faq": null,
+              "extended_people_also_search": null,
+              "about_this_result": null,
+              "related_result": null,
+              "timestamp": null,
+              "rectangle": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
