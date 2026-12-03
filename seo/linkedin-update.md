@@ -62,7 +62,7 @@ Jay's choice (the real number of staff).
 > • Dedicated desks from $300 a month part-time or $430 a month full-time.
 > • Meeting and training room hire: $60 an hour, $200 a half day (up to 4 hours) or $360 a full day (up to 8 hours).
 > Seats 12 boardroom-style or 20+ presentation-style, with a 65-inch interactive display, HDMI and fast internet.
-> • Virtual office: a professional Epsom business address. Enquire for details.
+> • Virtual office: a professional Epsom business address with mail handling, $108 a month.
 >
 > On site: showers, lockers, printing and air conditioning. Free street parking nearby; on-site parking by
 > arrangement.
@@ -84,7 +84,7 @@ Jay's choice (the real number of staff).
 
 ## Notes
 
-- Uses only facts from `seo/product-facts.md` marked `publish: yes`. No virtual-office price (kept private).
+- Uses only facts from `seo/product-facts.md` marked `publish: yes`. Virtual office $108 + GST / month (owner decision 2026-12-04).
 - Leaves out "all suites leased, waitlist open": it goes stale quickly. The website's pricing page carries it.
 - I'll re-run the same Perplexity questions after the change to see whether the phone and price answers correct
   themselves.

@@ -107,7 +107,7 @@ test("structured data describes services, prices and visible FAQs", () => {
   assert.equal(service.offers.price, 60);
   assert.equal(service.offers.priceCurrency, "NZD");
   assert.equal(service.offers.priceSpecification.valueAddedTaxIncluded, false);
-  assert.equal(structuredDataForPath("/virtual-office-auckland")["@graph"].find((item) => item["@type"] === "Service").offers, undefined);
+  assert.equal(structuredDataForPath("/virtual-office-auckland")["@graph"].find((item) => item["@type"] === "Service").offers.price, 108);
   const faq = structuredDataForPath("/office-suites")["@graph"].find((item) => item["@type"] === "FAQPage");
   assert.deepEqual(faq.mainEntity.map((item) => item.name), servicePages.offices.faqs.map(([question]) => question));
   const business = JSON.stringify(structuredDataForPath("/")["@graph"].find((item) => item["@type"] === "LocalBusiness"));
@@ -138,10 +138,10 @@ test("build prerenders crawlable pages and crawler files", { skip: !existsSync(n
 test("pricing page repeats only the published prices", () => {
   const published = [...pricing.desks, ...pricing.meeting].map(([, price]) => price);
   assert.ok(published.every((price) => priceList.some((row) => row.price === price)));
-  for (const figure of ["$1,200", "$300", "$430", "$60", "$200", "$360"]) assert.ok(pricingSummary.includes(figure), figure);
-  assert.ok(priceList.some((row) => row.path === "/virtual-office-auckland" && /Enquire/.test(row.price)));
+  for (const figure of ["$1,200", "$300", "$430", "$60", "$200", "$360", "$108"]) assert.ok(pricingSummary.includes(figure), figure);
+  assert.ok(priceList.some((row) => row.path === "/virtual-office-auckland" && row.price === "$108 + GST / month"));
   const catalog = structuredDataForPath("/pricing")["@graph"].find((item) => item["@type"] === "OfferCatalog");
-  assert.deepEqual(catalog.itemListElement.map((offer) => offer.price), [1200, 300, 60]);
+  assert.deepEqual(catalog.itemListElement.map((offer) => offer.price), [1200, 300, 60, 108]);
   assert.ok(catalog.itemListElement.every((offer) => offer.priceSpecification.valueAddedTaxIncluded === false));
 });
 

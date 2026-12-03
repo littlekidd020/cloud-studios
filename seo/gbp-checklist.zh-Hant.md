@@ -52,20 +52,21 @@ Cloud Studios 的評論數已經比其中三家多。排名主要取決於搜尋
 > Cloud Studios is a quiet, low-density serviced office and coworking space at Level 2, 109 Great South Road, Epsom,
 > close to Newmarket. We offer private office suites for 1–4 people from $1,200 a month, dedicated desks from $300 a
 > month part-time and $430 full-time, and a meeting and training room for up to 12 people (20+ presentation style)
-> with a 65-inch interactive display, from $60 an hour. All prices + GST. Internet, utilities and coffee are included
+> with a 65-inch interactive display, from $60 an hour, plus a virtual office address with mail handling at $108 a
+> month. All prices + GST. Internet, utilities and coffee are included
 > with offices. Showers, lockers, printing and air conditioning on site, with free street parking nearby. Suited to
 > consultants, advisers, brokers, accountants, agencies and small teams. Open 8 am to 2 am, seven days.
 
-（中文翻譯：Cloud Studios 是位於 Epsom、109 Great South Road 二樓的安靜、低密度服務式辦公室與共享辦公空間，鄰近 Newmarket。我們提供 1–4 人的私人辦公室，每月 $1,200 起；固定座位兼職每月 $300 起、全職每月 $430 起；以及可容納 12 人（簡報形式 20 人以上）的會議暨培訓室，配備 65 吋互動顯示器，每小時 $60 起。以上價格均未含 GST。辦公室含網路、水電和咖啡。現場有淋浴間、置物櫃、列印和空調，附近有免費路邊停車。適合顧問、理財顧問、經紀人、會計師、代理商和小型團隊。每天 8 am 至 2 am 營業。）
+（中文翻譯：Cloud Studios 是位於 Epsom、109 Great South Road 二樓的安靜、低密度服務式辦公室與共享辦公空間，鄰近 Newmarket。我們提供 1–4 人的私人辦公室，每月 $1,200 起；固定座位兼職每月 $300 起、全職每月 $430 起；以及可容納 12 人（簡報形式 20 人以上）的會議暨培訓室，配備 65 吋互動顯示器，每小時 $60 起；另有虛擬辦公室地址及郵件代收，每月 $108。以上價格均未含 GST。辦公室含網路、水電和咖啡。現場有淋浴間、置物櫃、列印和空調，附近有免費路邊停車。適合顧問、理財顧問、經紀人、會計師、代理商和小型團隊。每天 8 am 至 2 am 營業。）
 
-（未包含虛擬辦公室價格，該價格不公開。）
+（虛擬辦公室每月 $108 + GST：Jay 於 2026-12-04 決定公開，網站也已同步。）
 
 ### 6. 服務與產品
 逐項新增為服務，附上網站上的價格和對應頁面連結：
 - [ ] 私人辦公室（Private office suite）：每月 $1,200 起 + GST → https://cloudstudios.co.nz/office-suites
 - [ ] 固定座位（Dedicated desk）：兼職每月 $300 起，全職每月 $430 起 + GST → https://cloudstudios.co.nz/dedicated-desks
 - [ ] 會議／培訓室（Meeting / training room）：每小時 $60，半天 $200（最多 4 小時），全天 $360（最多 8 小時）+ GST → https://cloudstudios.co.nz/meeting-rooms
-- [ ] 虛擬辦公室（Virtual office）：不列價格，寫「Enquire」（歡迎洽詢）→ https://cloudstudios.co.nz/virtual-office-auckland
+- [ ] 虛擬辦公室（Virtual office）：每月 $108 + GST → https://cloudstudios.co.nz/virtual-office-auckland
 
 ### 7. 屬性
 只勾選屬實的項目：Wi-Fi、無障礙通道（只有在有電梯或無階梯通往二樓時才勾）、空調、淋浴間、停車（路邊、免費）。如果檔案提供線上預約／「預約參觀」連結 → https://cloudstudios.co.nz/book-a-tour。

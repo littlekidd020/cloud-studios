@@ -24,7 +24,7 @@ Every listing, directory, GBP field, llms.txt line and schema value must match t
 | Dedicated desk, part-time | from $300 / month | yes |
 | Dedicated desk, full-time | from $430 / month | yes |
 | Meeting / training room | $60 / hour · $200 / half day · $360 / full day | yes |
-| Virtual office | "Enquire" (no published price) | yes; **owner decision 2026-12-02: price stays private** |
+| Virtual office | $108 + GST / month (business address and mail handling) | yes; **owner decision 2026-12-04**: publish on the site and every listing. Replaces the 2026-12-02 "price stays private" decision. Jay removed the 10% Office Hub discount, so Office Hub also shows $108 |
 
 ## Meeting room
 | fact | value | publish |
@@ -44,5 +44,5 @@ Every listing, directory, GBP field, llms.txt line and schema value must match t
 ## Still open
 | item | note |
 |---|---|
-| Office Hub prices | lists desk $409/mo and virtual office $98/mo. Jay asked whether differing prices are OK: they confuse AI answers, and the $98 publishes the virtual-office price he wants private. Recommend matching the site and removing the virtual-office price there. |
+| Office Hub prices | Office Hub requires a price on every listing and Jay can't remove it (Jay, 2026-12-04). Private office listings (Jay's screenshot, 2026-12-04): NZ$1,200/mth for 1 person and NZ$1,600/mth (NZ$800/person) for 2 people, both "Leased". These are real per-office prices and fit the site's "from $1,200 + GST"; GST treatment isn't shown on the screenshot. Desk listing corrected on Office Hub to match the site (Jay, 2026-12-04; not verified by us: the page needs a browser). Virtual office: Jay's price is NZ$108/mth; Office Hub shows it 10% off (≈ NZ$97, the "$98" in snippets) because Office Hub requires a price (Jay, 2026-12-04). The website still says "Enquire" until Jay decides otherwise. |
 | Part-time desk days/week, desk inclusions | needed for the dedicated-desks brief |

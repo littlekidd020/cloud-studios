@@ -65,7 +65,7 @@ https://cloudstudios.co.nz
 > • Dedicated desks from $300 a month part-time or $430 a month full-time.
 > • Meeting and training room hire: $60 an hour, $200 a half day (up to 4 hours) or $360 a full day (up to 8 hours).
 > Seats 12 boardroom-style or 20+ presentation-style, with a 65-inch interactive display, HDMI and fast internet.
-> • Virtual office: a professional Epsom business address. Enquire for details.
+> • Virtual office: a professional Epsom business address with mail handling, $108 a month.
 >
 > On site: showers, lockers, printing and air conditioning. Free street parking nearby; on-site parking by
 > arrangement.
@@ -87,7 +87,7 @@ https://cloudstudios.co.nz
 > • 1–4 人私人辦公室，每月 $1,200 起，含網路、水電、咖啡和共用設施。最多 8 人的 M2 團隊辦公室價格另議。
 > • 固定座位：兼職每月 $300 起，全職每月 $430 起。
 > • 會議暨培訓室租用：每小時 $60，半天 $200（最多 4 小時），全天 $360（最多 8 小時）。會議桌形式可坐 12 人，簡報形式 20 人以上，配備 65 吋互動顯示器、HDMI 和高速網路。
-> • 虛擬辦公室：專業的 Epsom 商業地址，詳情請洽詢。
+> • 虛擬辦公室：專業的 Epsom 商業地址及郵件代收，每月 $108。
 >
 > 現場設施：淋浴間、置物櫃、列印和空調。附近有免費路邊停車；現場停車位需事先安排。
 >
@@ -107,6 +107,6 @@ https://cloudstudios.co.nz
 
 ## 備註
 
-- 只使用 `seo/product-facts.md` 中標記為 `publish: yes` 的資料。不列虛擬辦公室價格（不公開）。
+- 只使用 `seo/product-facts.md` 中標記為 `publish: yes` 的資料。虛擬辦公室每月 $108 + GST（Jay 於 2026-12-04 決定公開）。
 - 沒有寫「所有辦公室已租滿、開放候補」：這類資訊很快就會過時，網站的價格頁面會顯示。
 - 專頁更新後，我會重新用同樣的問題測試 Perplexity，看電話和價格的回答是否改正。

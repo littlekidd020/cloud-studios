@@ -97,7 +97,8 @@ export const services = [
     eyebrow: "A credible Auckland presence",
     title: "Virtual Office",
     summary: "Use a professional Epsom business address with mail handling, without taking a permanent office.",
-    price: "Enquire for current options",
+    price: "$108 + GST / month",
+    offer: { price: 108, unit: "month" },
     image: assets.virtual,
     imageAlt: "Cloud Studios staff member sorting mail for virtual office clients",
     features: ["Professional business address", "Mail handling", "Upgrade when your workspace needs change"],
@@ -141,7 +142,7 @@ export const priceList = [
   { service: "Virtual office", path: "/virtual-office-auckland", option: "Business address and mail handling", price: services[3].price, detail: "A professional Epsom address without a permanent office" },
 ];
 
-export const pricingSummary = "Cloud Studios prices in Epsom, Auckland: private office suites from $1,200 + GST a month, dedicated desks from $300 + GST a month part-time or $430 + GST full-time, and meeting and training room hire at $60 + GST an hour, $200 a half day or $360 a full day. Virtual office options are quoted on enquiry.";
+export const pricingSummary = "Cloud Studios prices in Epsom, Auckland: private office suites from $1,200 + GST a month, dedicated desks from $300 + GST a month part-time or $430 + GST full-time, meeting and training room hire at $60 + GST an hour, $200 a half day or $360 a full day, and a virtual office (business address and mail handling) at $108 + GST a month.";
 
 export const servicePages = {
   offices: {
@@ -202,7 +203,7 @@ export const servicePages = {
   virtual: {
     title: "Virtual Office Services",
     intro: "A Cloud Studios virtual office gives your business a professional Epsom, Auckland address with mail handling, without renting a permanent office.",
-    kicker: "Enquire for current options",
+    kicker: "$108 + GST / month · address and mail handling",
     action: { label: "Ask about virtual office", to: "/contact?interest=Virtual%20Office#enquiry" },
     gallery: [assets.virtual, assets.building, assets.community],
     facts: [
@@ -213,6 +214,7 @@ export const servicePages = {
     ],
     faqs: [
       ["What is a virtual office?", "It provides a professional business address without renting a full-time physical office, with mail handling available."],
+      ["How much is a virtual office?", "A Cloud Studios virtual office is $108 + GST per month for a professional Epsom business address with mail handling."],
       ["Is Epsom a suitable business address?", "Epsom is a central, well-known Auckland location close to Newmarket."],
       ["Can I upgrade later?", "Yes. You can move into a dedicated desk or private office when you need physical workspace."],
     ],
@@ -232,6 +234,7 @@ export const faqs = [
   ["Can I use Cloud Studios as my business address?", "Yes. Virtual office services include a professional Epsom business address and mail handling."],
   ["How much does it cost to hire the meeting room?", "Meeting and training room hire at Cloud Studios in Epsom is $60 per hour, $200 per half day (up to 4 hours) or $360 per full day (up to 8 hours), all plus GST. Ask about recurring or multi-day bookings."],
   ["How much is a dedicated desk?", "Dedicated desks start from $300 + GST per month part-time and from $430 + GST per month full-time."],
+  ["How much is a virtual office?", "A virtual office at Cloud Studios is $108 + GST per month, for a professional Epsom business address with mail handling."],
   ["How much is a private office?", "Private office suites start from $1,200 + GST per month, including internet, utilities and shared amenities. The M2 team suite for up to eight people is priced on application."],
 ];
 
@@ -240,12 +243,12 @@ export const pageMeta = {
   "/office-suites": { title: "Private Office Suites Epsom | Cloud Studios", description: "Furnished, lockable serviced offices for small teams in Epsom, with flexible terms, included utilities and free street parking nearby." },
   "/dedicated-desks": { title: "Dedicated Desks Epsom Auckland | Cloud Studios", description: "Part-time and full-time reserved desks in a quiet professional workspace near Newmarket, from $300 + GST per month." },
   "/meeting-rooms": { title: "Meeting & Training Room Hire Epsom | Cloud Studios", description: "Hire a meeting and training room near Newmarket for up to 12 boardroom-style or 20+ presentation-style, from $60 + GST per hour." },
-  "/virtual-office-auckland": { title: "Virtual Office & Business Address Epsom | Cloud Studios", description: "A professional Epsom business address and mail handling for Auckland businesses that do not need a permanent office." },
+  "/virtual-office-auckland": { title: "Virtual Office & Business Address Epsom | Cloud Studios", description: "A professional Epsom business address with mail handling for $108 + GST a month, for Auckland businesses that do not need a permanent office." },
   "/experiences": { title: "Training, Workshops & Private Sessions | Cloud Studios", description: "A premium Epsom setting for training, workshops, presentations and carefully planned private sessions." },
   "/community": { title: "Professional Workspace Community Epsom | Cloud Studios", description: "A calm, work-oriented community for independent professionals and small teams in Epsom, Auckland." },
   "/contact": { title: "Contact Cloud Studios Epsom", description: "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom." },
   "/book-a-tour": { title: "Book a Cloud Studios Tour | Epsom Auckland", description: "Request a quick, no-pressure tour of Cloud Studios at 109 Great South Road, Epsom." },
-  "/pricing": { title: "Workspace Prices Epsom Auckland | Cloud Studios", description: "Current Cloud Studios prices: private offices from $1,200, dedicated desks from $300 a month and meeting rooms from $60 an hour, all + GST, in Epsom." },
+  "/pricing": { title: "Workspace Prices Epsom Auckland | Cloud Studios", description: "Current Cloud Studios prices: private offices from $1,200, dedicated desks from $300 a month, meeting rooms from $60 an hour and a virtual office at $108 a month, all + GST, in Epsom." },
   "/faq": { title: "Cloud Studios FAQ | Epsom Workspace", description: "Answers about Cloud Studios office suites, dedicated desks, meeting rooms, virtual office services, access and parking." },
   "/privacy-policy": { title: "Privacy Policy | Cloud Studios", description: "How Cloud Studios handles information submitted through enquiries, tour requests and website use." },
   "/workplace-policy": { title: "Workplace Policy | Cloud Studios", description: "Professional conduct, access, shared-space, guest, safety and privacy expectations at Cloud Studios." },

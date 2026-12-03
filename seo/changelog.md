@@ -85,3 +85,16 @@ runs before `.htaccess`; the `.htaccess` www rule already goes straight to the f
 Submitted at search.brave.com/submit-url, each answered "Success": /pricing, /faq, /location, /experiences (missing
 from Brave's index) and /office-suites (to refresh the parking wording). Re-check `site:cloudstudios.co.nz` on Brave
 around 2026-12-18; compare Claude answers before and after if a Claude run is done.
+
+## 2026-12-04 · virtual office price published (local, awaiting deploy)
+
+Owner decision (Jay, 2026-12-04): the virtual office is $108 + GST a month. It replaces the 2026-12-02 decision to keep the price private. Jay removed the 10% Office Hub discount (the ~$98 AI answers quoted), so the site and Office Hub show the same figure.
+
+| Change | Where | Why |
+|---|---|---|
+| Virtual office price "Enquire for current options" → "$108 + GST / month" on the service card, /virtual-office-auckland, /pricing and llms.txt | `src/site.js`, `src/App.jsx` | One price everywhere; p06 competitors all publish prices |
+| "How much is a virtual office?" added to the virtual office page FAQ and /faq | `src/site.js` | Answer-first passage for price questions |
+| Virtual office Service `offers` (108 NZD / month, GST excluded) and /pricing OfferCatalog entry | `src/site.js` | Price is now visible on the page |
+| Meta descriptions for /virtual-office-auckland and /pricing name the price | `src/site.js` | Snippet shows the price |
+
+Factual correction, allowed during the 60-day WAIT.

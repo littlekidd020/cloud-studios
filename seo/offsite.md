@@ -5,12 +5,12 @@ then the local "best coworking in Auckland" lists AI already cites. AI-tool dire
 
 Consistency rule: every listing uses the name **Cloud Studios**, Level 2, 109 Great South Road, Epsom, Auckland,
 the website's phone, and only the prices the website publishes (private office from $1,200/mo, dedicated desk from $300/mo part-time and $430/mo full-time,
-meeting room $60/hr, all + GST). No hours, amenities or prices that the owner hasn't confirmed.
+meeting room $60/hr, virtual office $108/mo, all + GST). No hours, amenities or prices that the owner hasn't confirmed.
 
 | target | type / tier | cited by AI? | lists Cloud Studios? | ask | status | date |
 |---|---|---|---|---|---|---|
 | Google Business Profile | maps / A | yes (p07–p12 cards, 5.0 · 35 reviews) | yes | confirm hours (8am–2am shown), services, categories, website link, photos; keep asking happy members for reviews | owner action | 2026-12-02 |
-| office-hub.com property + listings | marketplace / A | yes (p09) | yes | check prices ($409 desk, $98 virtual office shown) and amenities match the site; request corrections | owner action (login) | 2026-12-02 |
+| office-hub.com property + listings | marketplace / A | yes (p09) | yes | Office Hub requires a price per listing (Jay, 2026-12-04). Private offices $1,200 and $1,600/mth fit "from $1,200". Desk listing corrected to match the site (Jay, 2026-12-04). Virtual office stays listed: NZ$108 less Office Hub's 10% (≈$97) | done (desk); VO price public by Office Hub's rule | 2026-12-04 |
 | sharedspace.co.nz | directory + lists / A | yes (p09) | not on "Top 12" (Jun 2025) or "Central Auckland" (Aug 2025) lists | claim/verify listing; pitch inclusion in the Auckland list update | candidate | 2026-12-02 |
 | wisemove.co.nz guide (updated Jul 2026) | listicle / A | yes (p08) | no | pitch inclusion (Epsom/Newmarket angle: quiet, smaller space with on-site meeting room) | candidate | 2026-12-02 |
 | workin.space Auckland | aggregator / A | yes (p07) | no (only Regus/Spaces/BizDojo) | submit listing | candidate | 2026-12-02 |

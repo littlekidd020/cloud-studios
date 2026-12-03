@@ -60,11 +60,12 @@ Suggested text. It only uses facts already published on the website; edit freely
 > Cloud Studios is a quiet, low-density serviced office and coworking space at Level 2, 109 Great South Road, Epsom,
 > close to Newmarket. We offer private office suites for 1–4 people from $1,200 a month, dedicated desks from $300 a
 > month part-time and $430 full-time, and a meeting and training room for up to 12 people (20+ presentation style)
-> with a 65-inch interactive display, from $60 an hour. All prices + GST. Internet, utilities and coffee are included
+> with a 65-inch interactive display, from $60 an hour, plus a virtual office address with mail handling at $108 a
+> month. All prices + GST. Internet, utilities and coffee are included
 > with offices. Showers, lockers, printing and air conditioning on site, with free street parking nearby. Suited to
 > consultants, advisers, brokers, accountants, agencies and small teams. Open 8 am to 2 am, seven days.
 
-(Leaves out the virtual-office price, which stays private.)
+(Virtual office $108 + GST / month: published on the site from 2026-12-04, owner decision.)
 
 ### 6. Services and products
 Add each as a service with the website's price and a link to its page:
@@ -72,7 +73,7 @@ Add each as a service with the website's price and a link to its page:
 - [ ] Dedicated desk: from $300/month part-time, $430/month full-time + GST → https://cloudstudios.co.nz/dedicated-desks
 - [ ] Meeting / training room: $60/hour, $200 half day (up to 4 h), $360 full day (up to 8 h) + GST →
       https://cloudstudios.co.nz/meeting-rooms
-- [ ] Virtual office: no price, "Enquire" → https://cloudstudios.co.nz/virtual-office-auckland
+- [ ] Virtual office: $108/month + GST → https://cloudstudios.co.nz/virtual-office-auckland
 
 ### 7. Attributes
 Tick only what's true: Wi-Fi, wheelchair accessibility (only if there is a lift or step-free access to Level 2),
