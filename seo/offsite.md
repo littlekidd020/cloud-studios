@@ -20,3 +20,35 @@ meeting room $60/hr, all + GST). No hours, amenities or prices that the owner ha
 | coworkingspaces.me, Newmarket Business Association | directory / local | seen in SERPs | unknown | check / ask to list | candidate | 2026-12-02 |
 | Bing Places | maps | Copilot source | unknown | claim, copy GBP facts | owner action | 2026-12-02 |
 | Apple Business Connect | maps | Apple Maps / Siri | unknown | claim, copy GBP facts | owner action | 2026-12-02 |
+
+## Competitor link gap (Bing Webmaster Tools, 2026-12-04)
+
+Source: Bing Webmaster Tools → Backlinks → "Backlinks to any site". Bing knows **0** referring domains for
+cloudstudios.co.nz; theworkshopauckland.co.nz has 41, thinkspace.nz 22 (56 domains combined). Counts are Bing's
+estimate. Bing AI Performance (Copilot citations): 1 citation in 3 months (14 Sep 2026) — the baseline.
+
+Not screened yet at page level: before asking, open the linking page and check it's indexed and gets traffic. A link on
+a dead page does nothing. Only list facts from `product-facts.md`.
+
+| prospect | type | links to | why it fits | ask |
+|---|---|---|---|---|
+| neighbourly.co.nz / neighbourlink.nz | local community | Workshop (42 / 58) | Neighbourhood network; Epsom business page | create a business page for Epsom (owner) |
+| sharedspace.co.nz | workspace marketplace | both (Thinkspace 28) | Already in tier A above; Maps + AI cite it | list a space / desk (owner) |
+| coworkspot.io | coworking directory | both | Coworking-specific listing | submit listing |
+| surfoffice.com | coworking guide | Workshop (9) | Auckland coworking guide pages | pitch inclusion |
+| easycowork.com, digitalnomads.world, nomadgrab.com, nzremote.com | coworking / remote-work directories | Workshop | Coworking or remote-work listings | submit listing where free and relevant |
+| callaghaninnovation.govt.nz | government innovation agency | both | Likely a workspace or ecosystem list | check page; ask to be added if it lists spaces |
+| creativehq.co.nz, whatfounderswant.com, nzentrepreneur.co.nz | startup ecosystem | mixed | Founder resources and lists | check pages; pitch where a workspace list exists |
+| aucklandmagazine.com, goodmagazine.co.nz | local media | Workshop | Editorial mentions | pitch a story angle (quiet, low-density space in Epsom) |
+| ponsonbynews.co.nz | local paper (Ponsonby) | Workshop | Shows local papers link to their own suburb's space | find the Epsom / Remuera / Newmarket equivalent |
+| opendi.co.nz, companyhub.nz, findglocal.com, a-zbusinessfinder.com, topnzreview.com, topreviews.co.nz | business directories | Workshop | Same name, address and phone everywhere | claim or correct where a listing exists; low value |
+| hnry.co.nz | freelancer accounting (partner perks) | Thinkspace | Thinkspace is a member-perk partner | ask whether they list partner workspaces |
+
+Dropped (not relevant or low quality): aeroleads.com, fastbase.com, vimarsana.com, wixsite.com, kurrant.ai, lucke /
+luckeapparel, thecreativestore.*, thedigitalstore.co.uk, glartent.com, bwpsites.com, crumbsontheweb.com, ezilon.com,
+businessmodulehub.com, futurewebdesign.au, springtimesoft.co.nz, parksidehotel.co.nz, lepetitjournal.com,
+travelerquests.com, goatsontheroad.com, mapy.com, events1000.com, abetterlemonadestand.com, weareindy.com,
+businessnz.com, colonyone.nz, consciousaction.co.nz.
+
+Pace: a few a week, steady (≤10 a day at most). Rotate in other competitors (spacesworks.com, footprint.org.nz) to
+refill the list.
