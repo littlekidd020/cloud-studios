@@ -2,6 +2,10 @@
 ErrorDocument 404 /404.html
 DirectorySlash Off
 
+# Declare UTF-8 in the Content-Type header so it matches the pages' <meta charset>.
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .txt .xml
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
 

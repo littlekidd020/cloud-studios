@@ -44,3 +44,16 @@ Factual correction backed by the owner's confirmation (Jay, 2026-12-02): free st
 | `/office-suites` and `/location` meta descriptions aligned | `src/site.js` | Same contradiction in search snippets and llms.txt |
 
 Expected to affect: p01 (quiet coworking near Newmarket/Epsom with parking). Re-test on the 2026-12-09 AI Mode run.
+
+## 2026-12-03 · DataForSEO on-page crawl + charset header (local, not yet live)
+
+Crawl: DataForSEO On-Page via treg, 20 URLs, task `12022316-2171-0216-0000-b88b77186bc9`, cost $0.036. Score 98.6; 0 broken
+links/resources, 0 duplicate titles/descriptions/content, 0 non-indexable pages; `?interest=` form URLs canonicalise to
+their base page.
+
+| Change | Where | Why |
+|---|---|---|
+| `AddDefaultCharset UTF-8` and `AddCharset UTF-8 .html .txt .xml` | `public/.htaccess` | Header sent `content-type: text/html` with no charset while pages declare `<meta charset="UTF-8">` |
+
+Not changed: `http://www` → `https://www` → `https://` is two hops, but the first hop is Hostinger's forced HTTPS, which
+runs before `.htaccess`; the `.htaccess` www rule already goes straight to the final URL.
