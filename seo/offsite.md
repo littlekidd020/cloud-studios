@@ -24,7 +24,8 @@ meeting room $60/hr, virtual office $108/mo, all + GST). No hours, amenities or 
 | thinkspace.nz | competitor | 4 answers | — | study: publishes desk prices + parking, which AI lifts | note | 2026-12-02 |
 | LinkedIn company page | social | yes (p09) | yes | keep description in the same words as the site | owner action | 2026-12-02 |
 | coworkingspaces.me, Newmarket Business Association | directory / local | seen in SERPs | unknown | check / ask to list | candidate | 2026-12-02 |
-| Bing Places | maps | Copilot source | unknown | claim, copy GBP facts | owner action | 2026-12-02 |
+| ChatGPT Business Hub profile | first-party profile / A | ChatGPT links named brands to it | unknown | check NZ local businesses can claim (beta); claim, verify, enter details + products from `chatgpt-business-hub.md`; log Hub mentions/clicks/discovery topics monthly | drafted, Jay to check | 2026-12-05 |
+| Bing Places | maps / A | Copilot source | unknown | claim, copy GBP facts; then read Bing Webmaster AI Performance (grounding queries, Intents, Topics, Citation Share) monthly | owner action | 2026-12-05 |
 | Apple Business Connect | maps | Apple Maps / Siri | unknown | claim, copy GBP facts | owner action | 2026-12-02 |
 
 ## Competitor link gap (Bing Webmaster Tools, 2026-12-04)

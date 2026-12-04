@@ -124,3 +124,7 @@ Structured-data change only; no visible copy changed.
 
 ## 2026-12-05 — off-site drafts (no site change)
 - `seo/outreach/2026-12-listings.md`: wisemove guide pitch with a ready-made entry, and listing copy for 12 directories/lists the rivals are on. Nothing sent or submitted; Jay does each. Tracked in `offsite.md`.
+
+## 2026-12-05 — ChatGPT Business Hub sheet (no site change)
+- `seo/chatgpt-business-hub.md` (+ `.zh-Hant.md`): eligibility check, profile details, product list and upkeep for Jay. Nothing claimed. Tracked in `offsite.md` with Bing Places.
+- Seen while checking: a burst of spoofed crawler requests got 403 from the host; spaced requests as Googlebot, bingbot and OAI-SearchBot all return 200. Hosting rate limit, not a block. Jay to glance at crawl errors in GSC and Bing.
