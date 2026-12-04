@@ -12,8 +12,14 @@ meeting room $60/hr, virtual office $108/mo, all + GST). No hours, amenities or 
 | Google Business Profile | maps / A | yes (p07–p12 cards, 5.0 · 35 reviews) | yes | confirm hours (8am–2am shown), services, categories, website link, photos; keep asking happy members for reviews | owner action | 2026-12-02 |
 | office-hub.com property + listings | marketplace / A | yes (p09) | yes | Office Hub requires a price per listing (Jay, 2026-12-04). Private offices $1,200 and $1,600/mth fit "from $1,200". Desk listing corrected to match the site (Jay, 2026-12-04). Virtual office stays listed: NZ$108 less Office Hub's 10% (≈$97) | done (desk); VO price public by Office Hub's rule | 2026-12-04 |
 | sharedspace.co.nz | directory + lists / A | yes (p09) | not on "Top 12" (Jun 2025) or "Central Auckland" (Aug 2025) lists | claim/verify listing; pitch inclusion in the Auckland list update | candidate | 2026-12-02 |
-| wisemove.co.nz guide (updated Jul 2026) | listicle / A | yes (p08) | no | pitch inclusion (Epsom/Newmarket angle: quiet, smaller space with on-site meeting room) | candidate | 2026-12-02 |
-| workin.space Auckland | aggregator / A | yes (p07) | no (only Regus/Spaces/BizDojo) | submit listing | candidate | 2026-12-02 |
+| wisemove.co.nz guide (updated Jul 2026) | listicle / A | yes (p08; 30 of 114 answers on 2026-12-05) | no | pitch inclusion; email + ready-made entry in `outreach/2026-12-listings.md` | drafted, Jay to send | 2026-12-05 |
+| workin.space Auckland | aggregator / A | yes (p07) | no (only Regus/Spaces/BizDojo) | partner sign-up (check commission terms); see `outreach/2026-12-listings.md` | drafted, Jay to submit | 2026-12-05 |
+| whatfounderswant.com NZ co-working directory | directory (beta, collecting missing spaces) | — | no | Tally form on the page, no account | drafted, Jay to submit | 2026-12-05 |
+| coworkbooking.com | booking marketplace | — | no (Workshop listed) | /add-your-space, operator account | drafted, Jay to submit | 2026-12-05 |
+| Hnry "NZ's coworking spaces" | editorial list | — | no (both rivals listed) | email draft A | drafted, Jay to send | 2026-12-05 |
+| Creative HQ "Co-working spaces in Aotearoa" | editorial list | — | no (Workshop listed) | contact form, draft A | drafted, Jay to send | 2026-12-05 |
+| nzremote.com, neighbourly.co.nz, finda.co.nz | directories | — | no (Workshop listed) | account sign-up, short description | drafted, Jay to submit | 2026-12-05 |
+| surfoffice.com, weareindy.com, getnomadr.com | editorial guides | getnomadr cited | no | email draft A (lower odds) | drafted, Jay to send | 2026-12-05 |
 | heartofthecity | city guide | yes (p08) | unknown | check | candidate | 2026-12-02 |
 | thinkspace.nz | competitor | 4 answers | — | study: publishes desk prices + parking, which AI lifts | note | 2026-12-02 |
 | LinkedIn company page | social | yes (p09) | yes | keep description in the same words as the site | owner action | 2026-12-02 |

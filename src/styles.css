@@ -266,6 +266,14 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
 .pricing-heading { padding-bottom: 90px; }
 .pricing-heading > p:last-child { max-width: 760px; }
 .pricing-overview { padding-block: 20px 110px; }
+.quick-answers { padding-block: 64px 56px; }
+.quick-answers h2 { margin-bottom: 18px; font: 500 clamp(30px, 3vw, 42px)/1.05 var(--serif); }
+.quick-answers dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; margin: 0; }
+.quick-answers dl > div { display: grid; grid-template-columns: 11em minmax(0, 1fr); gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); }
+.quick-answers dt { color: var(--gold-ink); font-size: 10px; font-weight: 700; letter-spacing: .13em; line-height: 2; text-transform: uppercase; }
+.quick-answers dd { margin: 0; font-size: 14px; line-height: 1.65; }
+@media (max-width: 900px) { .quick-answers dl { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 560px) { .quick-answers dl > div { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
 .pricing-table { width: 100%; border-collapse: collapse; text-align: left; }
 .pricing-table caption { caption-side: bottom; padding-top: 22px; color: var(--gold-ink); font-size: 10px; font-weight: 700; letter-spacing: .1em; text-align: left; text-transform: uppercase; }
 .pricing-table thead th { padding: 0 20px 16px 0; border-bottom: 1px solid var(--ink); color: var(--gold-ink); font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
-import { allImageSources, availabilityChecked, classifyIntent, contact, imagePreloadsForPath, pageMeta, priceList, pricing, pricingSummary, routes, servicePages, siteUrl, structuredDataForPath, validateForm } from "../src/site.js";
+import { allImageSources, availabilityChecked, classifyIntent, contact, imagePreloadsForPath, pageMeta, priceList, pricing, pricingSummary, quickAnswers, routes, servicePages, siteUrl, structuredDataForPath, validateForm } from "../src/site.js";
 
 test("route manifest and shared business facts stay complete", () => {
   assert.equal(routes.length, 15);
@@ -150,4 +150,13 @@ test("opening hours appear in page copy but never in structured data", () => {
     const json = JSON.stringify(structuredDataForPath(route));
     assert.doesNotMatch(json, /openingHours|2:00 am/i, route);
   }
+});
+
+test("quick answers state only published figures", () => {
+  const text = quickAnswers.map(([, answer]) => answer).join(" ");
+  const figures = text.match(/\$[\d,]+/g);
+  const published = ["$1,200", "$300", "$430", "$60", "$200", "$360", "$108"];
+  for (const figure of figures) assert.ok(published.includes(figure), figure);
+  for (const figure of published) assert.ok(text.includes(figure), figure);
+  assert.ok(!JSON.stringify(structuredDataForPath("/pricing")).includes("2:00 am"));
 });

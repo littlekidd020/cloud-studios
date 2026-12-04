@@ -115,3 +115,12 @@ Factual correction, allowed during the 60-day WAIT.
 | Map link (`hasMap`, "Open in Google Maps", "Get directions", llms.txt) → `https://www.google.com/maps?cid=14328732366073356675` | `src/site.js` | Same listing; drops the old "Cloud Studios 雲間" slug from the URL |
 
 Structured-data change only; no visible copy changed.
+
+## 2026-12-05 — Quick answers on /pricing and in llms.txt (local, not deployed)
+- New "Quick answers" block on `/pricing` (above the price table) and a matching "## Quick answers" section in `llms.txt`: every published price, what is and isn't on the price list (no hot desks or day passes listed), parking, hours and facilities, address. Built from `quickAnswers` in `src/site.js`; a test checks every dollar figure matches the published prices and that hours stay out of structured data.
+- Why: in the 5 December rival teardown, Cloud Studios appeared in 3 of 30 AI price answers; Thinkspace's `/pricing` was cited 26 times and its llms.txt carries the same kind of block.
+- /pricing went live 2026-12-02, so this is inside the 60-day window: changed at the user's explicit request (2026-12-05). Only additive; title, H1, table and existing copy unchanged.
+- Expected to move: price prompts (p03–p05, n-series price questions). Verdict no earlier than ~2027-01-05.
+
+## 2026-12-05 — off-site drafts (no site change)
+- `seo/outreach/2026-12-listings.md`: wisemove guide pitch with a ready-made entry, and listing copy for 12 directories/lists the rivals are on. Nothing sent or submitted; Jay does each. Tracked in `offsite.md`.

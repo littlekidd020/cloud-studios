@@ -4,7 +4,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import {
-  availabilityChecked, contact, faqs, imagePreloadsForPath, pageMeta, pricing, routes, servicePages, services,
+  availabilityChecked, contact, faqs, imagePreloadsForPath, pageMeta, pricing, quickAnswers, routes, servicePages, services,
   siteUrl, socialImageForPath, structuredDataForPath,
 } from "../src/site.js";
 
@@ -116,6 +116,10 @@ writeFileSync(path.join(client, "llms.txt"), [
   `- Phone: ${contact.phone}`,
   `- Email: ${contact.email}`,
   `- Map: ${contact.maps}`,
+  "",
+  "## Quick answers",
+  "",
+  ...quickAnswers.map(([topic, answer]) => `- ${topic}: ${answer}`),
   "",
   "## Services",
   "",

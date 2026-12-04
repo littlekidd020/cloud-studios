@@ -6,7 +6,7 @@ import {
   ClockCounterClockwise, CurrencyDollar, EnvelopeSimple, List, MapPin, Phone, X,
 } from "@phosphor-icons/react";
 import { HeroScene } from "./HeroScene.jsx";
-import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, normalizePath, pageMeta, priceList, pricing, pricingSummary, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
+import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, normalizePath, pageMeta, priceList, pricing, pricingSummary, quickAnswers, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
 
 const primaryNav = [
   ["/meeting-rooms", "Meeting rooms"], ["/virtual-office-auckland", "Virtual office"],
@@ -516,6 +516,10 @@ const priceFaqs = faqs.filter(([question]) => question.startsWith("How much"));
 function PricingPage() {
   return <>
     <section className="form-page-heading pricing-heading"><p className="eyebrow">Current published rates</p><h1 tabIndex="-1">Workspace<br /><em>pricing.</em></h1><p>{pricingSummary}</p></section>
+    <section className="quick-answers section-shell" aria-labelledby="quick-answers-title">
+      <h2 id="quick-answers-title">Quick answers</h2>
+      <dl>{quickAnswers.map(([topic, answer]) => <div key={topic}><dt>{topic}</dt><dd>{answer}</dd></div>)}</dl>
+    </section>
     <section className="pricing-overview section-shell" aria-labelledby="price-list-title">
       <h2 id="price-list-title" className="sr-only">Cloud Studios price list</h2>
       <table className="pricing-table">

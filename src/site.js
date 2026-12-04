@@ -147,7 +147,20 @@ export const priceList = [
   { service: "Virtual office", path: "/virtual-office-auckland", option: "Business address and mail handling", price: services[3].price, detail: "A professional Epsom address without a permanent office" },
 ];
 
-export const pricingSummary = "Cloud Studios prices in Epsom, Auckland: private office suites from $1,200 + GST a month, dedicated desks from $300 + GST a month part-time or $430 + GST full-time, meeting and training room hire at $60 + GST an hour, $200 a half day or $360 a full day, and a virtual office (business address and mail handling) at $108 + GST a month.";
+// Short, quotable answers for /pricing and llms.txt. Every figure matches the price data above (tests check it); the other
+// lines repeat facts the owner confirmed and the FAQ already publishes. Opening hours stay out of structured data.
+export const quickAnswers = [
+  ["Private office suites", `${services[0].price} for 1–4 people, with internet, utilities, coffee and shared amenities included. All five suites are leased and the waitlist is open. The M2 team suite for up to 8 people is priced on application.`],
+  ["Dedicated desks", `${deskPartTime[1]} part-time (a reserved desk a few days a week) or ${deskFullTime[1].replace("From ", "")} full-time (every weekday). Fixed seating, so you can leave your setup in place.`],
+  ["Meeting & training room", "$60 + GST an hour, $200 a half day (up to 4 hours) or $360 a full day (up to 8 hours). Seats 12 boardroom-style or 20+ for presentations, with a 65-inch interactive display, HDMI and fast internet."],
+  ["Virtual office", `${services[3].price} for a professional Epsom business address with mail handling.`],
+  ["What's on the price list", "Private office suites, dedicated desks (part-time or full-time), meeting and training room hire and a virtual office. Hot desks and day passes are not on the published price list."],
+  ["Parking", "Free street parking nearby. On-site parking by arrangement, subject to availability."],
+  ["Hours and facilities", "Open 8:00 am to 2:00 am, seven days a week. Showers, lockers, printing and air conditioning."],
+  ["Where", "Level 2, 109 Great South Road, Epsom, Auckland 1051, close to Newmarket. All prices are in NZD and exclude GST."],
+];
+
+export const pricingSummary ="Cloud Studios prices in Epsom, Auckland: private office suites from $1,200 + GST a month, dedicated desks from $300 + GST a month part-time or $430 + GST full-time, meeting and training room hire at $60 + GST an hour, $200 a half day or $360 a full day, and a virtual office (business address and mail handling) at $108 + GST a month.";
 
 export const servicePages = {
   offices: {
