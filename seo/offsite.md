@@ -22,9 +22,10 @@ meeting room $60/hr, virtual office $108/mo, all + GST). No hours, amenities or 
 | surfoffice.com, weareindy.com, getnomadr.com | editorial guides | getnomadr cited | no | email draft A (lower odds) | drafted, Jay to send | 2026-12-05 |
 | heartofthecity | city guide | yes (p08) | unknown | check | candidate | 2026-12-02 |
 | thinkspace.nz | competitor | 4 answers | — | study: publishes desk prices + parking, which AI lifts | note | 2026-12-02 |
-| LinkedIn company page | social | yes (p09) | yes | keep description in the same words as the site | owner action | 2026-12-02 |
+| LinkedIn company page | social | yes (p09) | yes | done by Jay: About has prices, phone, hours; HQ Level 2, 109 Great South Road, Epsom 1051; pricing post 2026-12-04. Open: Specialties lack Coworking, Dedicated desks, Meeting room hire, Virtual office; post says desks "$300" (site: from $300); a July 2026 post still says 2 offices available | mostly done | 2026-12-05 |
 | coworkingspaces.me, Newmarket Business Association | directory / local | seen in SERPs | unknown | check / ask to list | candidate | 2026-12-02 |
 | ChatGPT Business Hub profile | first-party profile / A | ChatGPT links named brands to it | unknown | check NZ local businesses can claim (beta); claim, verify, enter details + products from `chatgpt-business-hub.md`; log Hub mentions/clicks/discovery topics monthly | drafted, Jay to check | 2026-12-05 |
+| Foursquare (via Swarm) → WeChat Moments / Douyin location lists | place data / local | likely source of overseas POIs in WeChat and Douyin (unofficial; Douyin addresses use Foursquare's "(at X St)" format) | no (other 109 Great South Rd tenants are listed) | WeChat and Douyin can't create overseas places themselves; Jay added Cloud Studios in Swarm (Jay: "搞定了", 2026-12-05; not verified by us). Re-search "Cloud Studios" in WeChat Moments 所在位置 and Douyin 添加位置 around 2026-12-19 | done by Jay, recheck | 2026-12-05 |
 | Bing Places | maps / A | Copilot source | unknown | claim, copy GBP facts; then read Bing Webmaster AI Performance (grounding queries, Intents, Topics, Citation Share) monthly | owner action | 2026-12-05 |
 | Apple Business Connect | maps | Apple Maps / Siri | unknown | claim, copy GBP facts | owner action | 2026-12-02 |
 
