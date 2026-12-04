@@ -10,6 +10,20 @@ Off-cluster (defects if a listing says it): cloud software, recording/photo stud
 Newmarket and Remuera; on-site meeting/training room with 65-inch interactive display; part-time desk from $300 + GST;
 5.0 Google rating (35 reviews, GBP, 2026-12-02; not to be put in schema).
 
+## Knowledge Graph check (2026-12-05, manual, Google NZ, unpersonalised)
+- **Entity exists, one id:** `kg:/g/11yvkvfdnp` (the Business Profile; `/g/` = created after 2015). Searching
+  "Cloud Studios" shows its local panel; `google.com/search?kgmid=/g/11yvkvfdnp` opens the same panel. No second
+  Cloud Studios id on the page, so not split.
+- **Panel:** category "Coworking space in Auckland"; address, phone 09 218 8670 and hours match the site; owner
+  description present ("serviced office and coworking space located in Epsom ... near Newmarket"); Products list the
+  meeting room ($60), private offices and coworking. Profiles linked: Facebook, Instagram (no LinkedIn).
+- **Same-name things in the results:** cloudstudios.online (a Berlin product studio) and "Cloud Studio" (an IoT
+  platform on GetApp). Disambiguate by always pairing the name with Epsom / Auckland / coworking.
+- **Gap (fixed 2026-12-05, see changelog):** the site's Organization JSON-LD has `hasMap` pointing at this id but no `sameAs`. Adding `sameAs`
+  (Instagram, Facebook, LinkedIn, the Maps cid URL) ties the website to the same entity. The `contact.maps` URL still
+  carries the old "Cloud Studios 雲間" slug; a `maps.google.com/?cid=14328732366073356675` link is cleaner.
+- `kg.py` (API) not run: no `KG_API_KEY`. Re-check monthly.
+
 ## Topic map → URL owner
 | topic | sub-topics | URL |
 |---|---|---|

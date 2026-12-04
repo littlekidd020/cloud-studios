@@ -98,3 +98,20 @@ Owner decision (Jay, 2026-12-04): the virtual office is $108 + GST a month. It r
 | Meta descriptions for /virtual-office-auckland and /pricing name the price | `src/site.js` | Snippet shows the price |
 
 Factual correction, allowed during the 60-day WAIT.
+
+## 2026-12-05 · measurement only (no site change)
+
+- `seo/geo/prompts.csv`: added a `capability` column to the 9 unbranded prompts (wording unchanged, so no new
+  version). `ledger.py lint` passes. First gap list: "training room hire" never named us (p04).
+- Manual Knowledge Graph check: Cloud Studios is one entity, `kg:/g/11yvkvfdnp`, category coworking space. Details and
+  the `sameAs` gap in `seo/entity.md`.
+
+
+## 2026-12-05 · entity links (local, awaiting push)
+
+| Change | Where | Why |
+|---|---|---|
+| LocalBusiness `sameAs`: Google Maps listing, Instagram, Facebook, LinkedIn (profile URLs taken from the Business Profile's own "Profiles" links) | `src/site.js` | Ties the website to the Knowledge Graph entity `kg:/g/11yvkvfdnp` |
+| Map link (`hasMap`, "Open in Google Maps", "Get directions", llms.txt) → `https://www.google.com/maps?cid=14328732366073356675` | `src/site.js` | Same listing; drops the old "Cloud Studios 雲間" slug from the URL |
+
+Structured-data change only; no visible copy changed.
