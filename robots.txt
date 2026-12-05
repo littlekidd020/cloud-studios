@@ -1,0 +1,8 @@
+# Cloud Studios welcomes search engines and AI answer engines.
+User-agent: *
+Allow: /
+Disallow: /send-enquiry.php
+Disallow: /send-tour.php
+Disallow: /includes/
+
+Sitemap: https://cloudstudios.co.nz/sitemap.xml
