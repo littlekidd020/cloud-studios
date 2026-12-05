@@ -128,3 +128,11 @@ Structured-data change only; no visible copy changed.
 ## 2026-12-05 — ChatGPT Business Hub sheet (no site change)
 - `seo/chatgpt-business-hub.md` (+ `.zh-Hant.md`): eligibility check, profile details, product list and upkeep for Jay. Nothing claimed. Tracked in `offsite.md` with Bing Places.
 - Seen while checking: a burst of spoofed crawler requests got 403 from the host; spaced requests as Googlebot, bingbot and OAI-SearchBot all return 200. Hosting rate limit, not a block. Jay to glance at crawl errors in GSC and Bing.
+
+## 2026-12-05 — crawl check and indexing requests (no site change)
+- Search Console (URL Inspection API, all 15 sitemap URLs): no 403s; every fetched page "Successful". /meeting-rooms, /dedicated-desks, /virtual-office-auckland, /book-a-tour were "Page with redirect" (last crawled 19–25 Nov, before the 1 Dec slash-free switch; Google still holds the old `/…/` canonical). /faq, /location, /privacy-policy "Discovered – not indexed"; /terms-of-service unknown.
+- GSC "Request indexing" (via Chrome, user's request): /meeting-rooms, /dedicated-desks, /virtual-office-auckland, /location, /book-a-tour, /faq.
+- Bing Site Explorer: Indexed 1 (/privacy-policy only), Error 0, Warning 4 (old 404s: /ai, /about-us, /booking, /meeting-room), Excluded 14. /meeting-rooms "Discovered but not crawled" since 8 Jan 2026; /pricing and /location not known to Bing.
+- Bing URL Submission (10/day quota, used in full): /, /pricing, /office-suites, /meeting-rooms, /dedicated-desks, /virtual-office-auckland, /location, /book-a-tour, /faq, /contact.
+- Recheck both around 2026-12-12. If Bing still hasn't crawled them, consider IndexNow (needs a key file and a build step).
+- Spoofed Googlebot requests from our machine got intermittent 403 from Hostinger's CDN; real Googlebot fetches succeed (GSC). No action.

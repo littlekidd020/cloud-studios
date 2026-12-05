@@ -20,6 +20,7 @@ meeting room $60/hr, virtual office $108/mo, all + GST). No hours, amenities or 
 | Creative HQ "Co-working spaces in Aotearoa" | editorial list | — | no (Workshop listed) | contact form, draft A | drafted, Jay to send | 2026-12-05 |
 | nzremote.com, neighbourly.co.nz, finda.co.nz | directories | — | no (Workshop listed) | account sign-up, short description | drafted, Jay to submit | 2026-12-05 |
 | surfoffice.com, weareindy.com, getnomadr.com | editorial guides | getnomadr cited | no | email draft A (lower odds) | drafted, Jay to send | 2026-12-05 |
+| Meeting-room venue listings (Sharedspace room listing, Spacetoco, workin.space room, thecommunity.co.nz) | venue directories | yes: cited for p04/p05 room-hire answers (Sharedspace 16, Spacetoco 10) | no | separate room listing with the copy in `outreach/2026-12-listings.md` §3 | drafted, Jay to submit | 2026-12-05 |
 | heartofthecity | city guide | yes (p08) | unknown | check | candidate | 2026-12-02 |
 | thinkspace.nz | competitor | 4 answers | — | study: publishes desk prices + parking, which AI lifts | note | 2026-12-02 |
 | LinkedIn company page | social | yes (p09) | yes | done by Jay: About has prices, phone, hours; HQ Level 2, 109 Great South Road, Epsom 1051; pricing post 2026-12-04. Open: Specialties lack Coworking, Dedicated desks, Meeting room hire, Virtual office; post says desks "$300" (site: from $300); a July 2026 post still says 2 offices available | mostly done | 2026-12-05 |

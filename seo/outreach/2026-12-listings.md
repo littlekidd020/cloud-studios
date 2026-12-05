@@ -135,6 +135,40 @@ Change `[list name]` and `[audience]` for each.
 > Thanks,
 > Jay, Cloud Studios
 
+## 3. Meeting and training room: venue listings
+
+Why: on 5 December, AI named Cloud Studios in 0 of 6 answers to "training workshop for 15 people" and 1 of 6 to "small
+meeting room by the hour near Newmarket". Those answers cited venue listings, not coworking guides. Most cited:
+Sharedspace meeting-room listings (16 citations), Spacetoco (10, including an Epsom community venue), workin.space's
+meeting-room booking pages, and venue pages such as the Auckland Chamber's room hire.
+
+| # | Site | Evidence | How to get on it | Cost | Notes |
+|---|---|---|---|---|---|
+| 13 | **sharedspace.co.nz: a separate "Meeting room for hire" listing** | AI cited Sharedspace meeting-room listings 16 times (e.g. Spaces Newmarket, a Kingsland training room) | In Jay's existing Sharedspace account → Create listing → Meeting space | see sharedspace.co.nz/listing-fees (page needs a browser) | Cloud Studios' current listing is for offices. A room listing is its own page, which is what the room-hire answers cite |
+| 14 | **spacetoco.com** | Cited 10 times for room hire, including an Epsom venue "near Newmarket with free parking" | https://platform.spacetoco.com/list-your-venue-on-spacetoco | Free plan; booking fees apply on some plans, see platform.spacetoco.com/pricing-and-features | Hourly-booking marketplace (halls, meeting rooms). Use hourly / half-day / full-day prices |
+| 15 | **workin.space meeting rooms** | AI cited book.workin.space/…/auckland/meeting-room | Same partner sign-up as row 5; add the meeting room as its own space | check partner terms | Do it in the same sign-up as row 5 |
+| 16 | **thecommunity.co.nz/venues** | The Workshop is listed as a "coworking & conference space" | Ask via https://thecommunity.co.nz/partners/ (no self-serve form found) | unknown | Community venue directory. Lower priority |
+
+**Room listing copy (keep identical everywhere)**
+
+- Title: Meeting & Training Room, Epsom (near Newmarket): Cloud Studios
+- Capacity: 12 boardroom-style, 20+ presentation-style
+- Price: $60 + GST an hour, $200 + GST half day (up to 4 hours), $360 + GST full day (up to 8 hours)
+- Equipment: 65-inch interactive display, HDMI, fast internet, air conditioning
+- Access: open 8:00 am to 2:00 am, seven days a week
+- Parking: free street parking nearby; on-site parking by arrangement (don't write "free on-site parking": AI already
+  repeats that wrongly)
+- Address: Level 2, 109 Great South Road, Epsom, Auckland 1051
+- Link: https://cloudstudios.co.nz/meeting-rooms
+
+> A meeting and training room on Level 2 at 109 Great South Road, Epsom, close to Newmarket. Seats 12 boardroom-style or
+> 20+ for presentations and workshops, with a 65-inch interactive display, HDMI and fast internet. $60 an hour, $200 a
+> half day (up to 4 hours) or $360 a full day (up to 8 hours), all + GST. Air-conditioned; free street parking nearby and
+> on-site parking by arrangement. Available 8:00 am to 2:00 am, seven days a week. Book at
+> https://cloudstudios.co.nz/meeting-rooms or call 09 218 8670.
+
+Photos: the room set up both ways (boardroom and presentation) with the display on.
+
 ## After each one
 
 - Log it in `seo/offsite.md` (status: sent / listed / declined, with the date).
