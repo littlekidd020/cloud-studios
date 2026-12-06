@@ -136,3 +136,11 @@ Structured-data change only; no visible copy changed.
 - Bing URL Submission (10/day quota, used in full): /, /pricing, /office-suites, /meeting-rooms, /dedicated-desks, /virtual-office-auckland, /location, /book-a-tour, /faq, /contact.
 - Recheck both around 2026-12-12. If Bing still hasn't crawled them, consider IndexNow (needs a key file and a build step).
 - Spoofed Googlebot requests from our machine got intermittent 403 from Hostinger's CDN; real Googlebot fetches succeed (GSC). No action.
+
+## 2026-12-06 — Google Analytics (local, not deployed)
+- New GA4 account "Cloud Studios", property cloudstudios.co.nz (properties/567563599), web stream measurement ID G-V2TFXWZEHG. NZ time zone, NZD. All optional Google data sharing off; marketing emails declined. Terms accepted by the user.
+- Tag in `index.html`, loaded only on the cloudstudios.co.nz hostname (local previews and Sites handoffs don't count). Enhanced measurement on (page views incl. client-side route changes, scrolls, outbound clicks).
+- Existing intent events now also go to GA: phone_click, email_click, map_click, tour_cta, service_cta, form_start, form_submit_success/error, plus generate_lead on a successful tour or enquiry. Event name, page and button label only; form contents are never sent.
+- Privacy policy: new "Website analytics" section; updated date 6 December 2026 (factual change, allowed inside the 60-day window).
+- AI referrals: the default channel group already has an "AI Assistant" channel, assigned by Google's own classification. No custom group yet; revisit if AI sources show up under Referral.
+- To do after deploy: star generate_lead and phone_click as key events once they appear (GA only lets you star events it has seen); consider raising data retention from 2 to 14 months.
