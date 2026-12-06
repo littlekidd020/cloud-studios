@@ -137,10 +137,22 @@ Structured-data change only; no visible copy changed.
 - Recheck both around 2026-12-12. If Bing still hasn't crawled them, consider IndexNow (needs a key file and a build step).
 - Spoofed Googlebot requests from our machine got intermittent 403 from Hostinger's CDN; real Googlebot fetches succeed (GSC). No action.
 
-## 2026-12-06 — Google Analytics (local, not deployed)
+## 2026-12-06 — Google Analytics (deployed 46a5711)
 - New GA4 account "Cloud Studios", property cloudstudios.co.nz (properties/567563599), web stream measurement ID G-V2TFXWZEHG. NZ time zone, NZD. All optional Google data sharing off; marketing emails declined. Terms accepted by the user.
 - Tag in `index.html`, loaded only on the cloudstudios.co.nz hostname (local previews and Sites handoffs don't count). Enhanced measurement on (page views incl. client-side route changes, scrolls, outbound clicks).
 - Existing intent events now also go to GA: phone_click, email_click, map_click, tour_cta, service_cta, form_start, form_submit_success/error, plus generate_lead on a successful tour or enquiry. Event name, page and button label only; form contents are never sent.
 - Privacy policy: new "Website analytics" section; updated date 6 December 2026 (factual change, allowed inside the 60-day window).
 - AI referrals: the default channel group already has an "AI Assistant" channel, assigned by Google's own classification. No custom group yet; revisit if AI sources show up under Referral.
-- To do after deploy: star generate_lead and phone_click as key events once they appear (GA only lets you star events it has seen); consider raising data retention from 2 to 14 months.
+- To do after deploy: star generate_lead and phone_click as key events once they appear (GA only lets you star events it has seen). Deployed 46a5711 and verified live (gtag loads, collect hit received). Event data retention raised from 2 to 14 months on 2026-12-06 (user data was already 14 months; reset on new activity stays on).
+
+## 2026-12-06 — Google Business Profile: pacing, tracked link, review pace (docs only)
+- Source: seogeo batch 15, new `references/local.md` (local SEO playbook checked against Google's representation guidelines).
+- Primary category already shows "Coworking space" on Google Maps (seen 2026-12-06): marked done in the checklist.
+- Checklist: one major profile edit at a time, about two weeks apart (additional categories and services about
+  2026-12-20, then description, attributes and website link); prices only in the price field, never in service names;
+  profile website field to carry `?utm_source=google&utm_medium=organic&utm_campaign=gbp` so GA can separate Maps
+  visits (every other listing keeps the plain URL).
+- Review pace baseline (Maps, newest first): The Workshop Ponsonby 161 total, 5 in about 30 days, 8 in about 3 months;
+  Cloud Studios 35 total, 0 in 30 days, about 15 in 3 months (about 13 in one burst roughly 3 months ago), no owner
+  replies for about 4 months. Target about 3 a month, steady. Recount 2027-01-05.
+- New WhatsApp for Jay: `seo/jay-whatsapp-2026-12-06.md` (+ zh-Hant). Not sent.

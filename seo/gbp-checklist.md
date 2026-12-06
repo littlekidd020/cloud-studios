@@ -1,6 +1,6 @@
 # Google Business Profile: checklist and review requests (for Jay)
 
-Drafted 2026-12-04. Nothing here has been sent or changed. Jay makes every change in the Business Profile himself.
+Drafted 2026-12-04. Nothing here has been sent or changed. Jay makes every change in the Business Profile. Updated 2026-12-06: pacing, tracked website link, service names, review pace.
 
 ## Why this comes first
 
@@ -30,13 +30,24 @@ the profile is.
 
 Tick each item in the Business Profile (search "Cloud Studios" on Google while signed in, or business.google.com).
 
+### Pace the changes (added 2026-12-06)
+Google's guidance lists "many big edits at once" among the things that get profiles re-verified or suspended. Make one
+major change, wait about two weeks, then the next:
+1. **Done:** primary category. Google Maps showed Cloud Studios as "Coworking space" on 2026-12-06.
+2. **Next (about 20 December):** additional categories and the services list (sections 2 and 6).
+3. **About two weeks later:** description, attributes and the tracked website link (sections 3, 5 and 7).
+
+Small things can happen any time: replying to reviews, adding photos, posts, and holiday hours (add those before
+Christmas whatever else is pending).
+
 ### 1. Name
 - [x] Profile name is exactly **Cloud Studios**. Confirmed 2026-12-04 from Jay's Business information screenshot and
       on Google Maps in English, Traditional Chinese and Simplified Chinese. No action. (An earlier draft said the name
       showed "Cloud Studios 雲間"; that was wrong.)
 
 ### 2. Categories
-- [ ] Primary category: **Coworking space**. This is the category that matches "coworking space auckland".
+- [x] Primary category: **Coworking space**. This is the category that matches "coworking space auckland". Shown on
+      Google Maps on 2026-12-06; don't change it again (a category change can trigger re-verification).
 - [ ] Additional categories, only those that are true: Office space rental agency, Meeting room hire / Conference
       center (pick the closest one Google offers), Virtual office rental.
 - [ ] Remove any category that is off-topic (photo or recording studio, event venue, software company).
@@ -46,7 +57,9 @@ These must match the website exactly, and every other listing (Office Hub, Share
 Connect, Yelp).
 - [ ] Address: Level 2, 109 Great South Road, Epsom, Auckland 1051
 - [ ] Phone: 09 218 8670
-- [ ] Website: https://cloudstudios.co.nz (not www, not a tracking link)
+- [ ] Website field in the Business Profile only: `https://cloudstudios.co.nz/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
+      The tag lets Google Analytics count visits from the Maps listing separately from ordinary Google searches. It
+      doesn't change ranking. Every other listing and the website itself keep the plain https://cloudstudios.co.nz.
 - [ ] Map pin sits on 109 Great South Road
 
 ### 4. Hours
@@ -68,7 +81,9 @@ Suggested text. It only uses facts already published on the website; edit freely
 (Virtual office $108 + GST / month: published on the site from 2026-12-04, owner decision.)
 
 ### 6. Services and products
-Add each as a service with the website's price and a link to its page:
+Add each as a service. Put the price only in the price field: Google's rules ban prices and phone numbers in custom
+service names, so the names stay as written below ("Private office suite", not "Private office suite $1,200").
+Each service with the website's price and a link to its page:
 - [ ] Private office suite: from $1,200/month + GST → https://cloudstudios.co.nz/office-suites
 - [ ] Dedicated desk: from $300/month part-time, $430/month full-time + GST → https://cloudstudios.co.nz/dedicated-desks
 - [ ] Meeting / training room: $60/hour, $200 half day (up to 4 h), $360 full day (up to 8 h) + GST →
@@ -87,12 +102,30 @@ air conditioning, showers, parking (street, free). Online appointments / "book a
 - [ ] Add a few new photos each month; current photos keep the profile active.
 
 ### 9. Reviews: recency and replies
+- [ ] Reply to the reviews from the last 3 months first: about 15 have no reply yet (2026-12-06). The last owner replies
+      were about 4 months ago.
 - [ ] Reply to every review, new and old, within 1–2 days. Short, specific, no copy-paste ("Thanks Sam, glad the
       meeting room worked for your workshop").
 - [ ] Ask for reviews steadily (see the messages below): a few a month beats a burst. Recent reviews (last 90 days)
       count more than the total.
+- [ ] Pace target: **about 3 new reviews a month**, every month. That matches the fastest rival (below). Ask every
+      member and meeting-room client on the day, with one reminder after 3 days; never a burst.
 - [ ] Never offer a discount, gift or anything else for a review. Never write reviews or have staff write them. Google
       removes those and can suspend the profile.
+
+Review pace snapshot (Google Maps, sorted by newest, 2026-12-06). Recount on 2027-01-05.
+
+| Business | Total | Last ~30 days | Last ~3 months | Note |
+|---|---|---|---|---|
+| The Workshop Ponsonby | 161 | 5 | 8 | 3 in the past week; owner replies to each |
+| **Cloud Studios** | 35 | 0 | about 15 | about 13 arrived together roughly 3 months ago, 2 since; no owner replies since |
+
+Totals only (same date): Sharedspace 64, GridAKL 281, BizDojo Cider Building 120, Textile Lofts 52, Spaces Commercial
+Bay 24, Spaces Carlton Gore Rd 19, Sinclair House 17, Thinkspace Downtown 14 (other Thinkspace sites 0–3), O3 528
+(listed as a coworking space; looks like a café, check before comparing).
+
+A burst followed by silence looks less natural to Google than a steady trickle, and recent reviews count more than the
+total, so the steady monthly ask matters more than catching up.
 
 ### 10. Questions and posts
 - [ ] Questions & answers: if the section is still shown, answer existing questions. Common ones to cover with the

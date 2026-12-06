@@ -9,7 +9,7 @@ meeting room $60/hr, virtual office $108/mo, all + GST). No hours, amenities or 
 
 | target | type / tier | cited by AI? | lists Cloud Studios? | ask | status | date |
 |---|---|---|---|---|---|---|
-| Google Business Profile | maps / A | yes (p07–p12 cards, 5.0 · 35 reviews) | yes | confirm hours (8am–2am shown), services, categories, website link, photos; keep asking happy members for reviews | owner action | 2026-12-02 |
+| Google Business Profile | maps / A | yes (p07–p12 cards, 5.0 · 35 reviews) | yes | primary category done (Coworking space, seen 12-06); next edits paced ~2 weeks apart (checklist); reply to ~15 unreplied reviews; ~3 new reviews/month (Workshop pace); tracked website link | owner action | 2026-12-06 |
 | office-hub.com property + listings | marketplace / A | yes (p09) | yes | Office Hub requires a price per listing (Jay, 2026-12-04). Private offices $1,200 and $1,600/mth fit "from $1,200". Desk listing corrected to match the site (Jay, 2026-12-04). Virtual office stays listed: NZ$108 less Office Hub's 10% (≈$97) | done (desk); VO price public by Office Hub's rule | 2026-12-04 |
 | sharedspace.co.nz | directory + lists / A | yes (p09) | not on "Top 12" (Jun 2025) or "Central Auckland" (Aug 2025) lists | claim/verify listing; pitch inclusion in the Auckland list update | candidate | 2026-12-02 |
 | wisemove.co.nz guide (updated Jul 2026) | listicle / A | yes (p08; 30 of 114 answers on 2026-12-05) | no | pitch inclusion; email + ready-made entry in `outreach/2026-12-listings.md` | drafted, Jay to send | 2026-12-05 |
