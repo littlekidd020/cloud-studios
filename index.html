@@ -12,7 +12,7 @@
     <meta name="msvalidate.01" content="DA36F13E6779BF3D2AB7BC6E292D9B14" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <script>
-      // Google Analytics on the live domain only, so local previews and Sites handoffs don't count as visits.
+      // Google Analytics and Microsoft Clarity on the live domain only, so local previews and Sites handoffs don't count as visits.
       if (location.hostname === "cloudstudios.co.nz") {
         var ga = document.createElement("script");
         ga.async = true;
@@ -22,6 +22,12 @@
         window.gtag = function () { dataLayer.push(arguments); };
         gtag("js", new Date());
         gtag("config", "G-V2TFXWZEHG");
+        // Microsoft Clarity: heatmaps, masked session recordings, AI-assistant referrals and bot activity.
+        (function (c, l, a, r, i, t, y) {
+          c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+          t = l.createElement(r); t.async = 1; t.src = "https://www.clarity.ms/tag/" + i;
+          y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "zqultwcva7");
       }
     </script>
     <meta property="og:site_name" content="Cloud Studios" />

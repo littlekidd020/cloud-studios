@@ -156,3 +156,26 @@ Structured-data change only; no visible copy changed.
   Cloud Studios 35 total, 0 in 30 days, about 15 in 3 months (about 13 in one burst roughly 3 months ago), no owner
   replies for about 4 months. Target about 3 a month, steady. Recount 2027-01-05.
 - New WhatsApp for Jay: `seo/jay-whatsapp-2026-12-06.md` (+ zh-Hant). Not sent.
+
+## 2026-12-07 — Site name in Google results (check only, no change)
+- Jay's screenshot: Google shows "cloudstudios.co.nz" above the result instead of "Cloud Studios" (favicon now shows).
+- Live homepage already sends every site-name signal: WebSite JSON-LD name "Cloud Studios" + alternateName "Cloud Studios Epsom" (since ff22362, 2026-12-02), og:site_name, application-name, title starting "Cloud Studios", logo alt "Cloud Studios". Signals first live 2026-09-05 (2e65558).
+- GSC URL inspection: homepage last crawled 2026-12-06 07:37 UTC, indexed, canonical correct, so Google has seen the alternateName. Site names update on Google's own schedule after a crawl; nothing more to change on the site.
+- Recheck the result 2026-12-21. If it still shows the domain, review the homepage H1 ("Space to focus. Room to grow.", no brand name) after the 60-day freeze.
+
+## 2026-12-07 — Verified Jay's "all done" (public views only)
+- Google Business Profile (Maps, 2026-12-07): primary category Coworking space ✓. Not yet visible: website link still plain (no UTM; fine, it was scheduled for later), no business description, no services shown; 0 of the 16 reviews from the last ~4 months have owner replies (18 unreplied in total). Edits can take a few days to show after Google reviews them.
+- GBP attributes list "Free parking lot", "Free multi-storey car park", "On-site parking" and "Paid street parking": contradicts the site ("free street parking nearby; on-site by arrangement") and is the likely source of the "free on-site parking" AI claim (wrong-claims.md).
+- Bing Places: claimed and verified ✓ (category, description, hours, phone, website).
+- LinkedIn: Specialties unchanged (no Coworking / Dedicated desks / Meeting room hire / Virtual office); pricing post still "$300" without "from"; the July post (P2 & O1 available, "from $300/week", "Parking available") still up.
+- Not checkable from outside: Apple Business Connect, wisemove email, directory sign-ups, What Founders Want form.
+
+## 2026-12-11 — Weekly checks, AI Mode re-run, Clarity (Clarity local, not deployed)
+- Search Console, Generative AI report (new clicks/CTR columns): 2026-09-09 to 12-08, 5 clicks, 288 impressions, CTR 1.7%; home page 4 clicks / 236 impressions, /meeting-rooms 1 / 8. Five-band impression share not shown yet (rollout, or under 100 impressions per group). Baseline for the Google AI side.
+- Crawl stats (90 days): 641 requests, avg response 456 ms, host OK; 64% 200, 20% 301, 9% 404, 7% 304. Purpose 98% refresh.
+- Indexing: 12 of 15 sitemap URLs indexed; /privacy-policy and /terms-of-service "Discovered – not indexed", /workplace-policy "Crawled – not indexed" (legal pages, fine). /pricing last crawled 2026-12-01, before Quick answers went live (12-05): Google hasn't seen them yet.
+- GA: phone_click marked as a key event (2 events since 12-06). generate_lead not received yet; star it when it appears. First AI Assistant session already recorded (12-06 to 12-11: 19 sessions, 10 direct, 8 organic, 1 AI Assistant).
+- Google Business Profile: owner replies now on all recent reviews (posted ~12-08). Parking attributes unchanged; no description or services visible yet.
+- Mentions sweep: `seo/outreach/2026-12-listing-fixes.md`. Office Hub shows virtual office $98 "was $109" (owner price $108, no discount), labels the $430 desk "Coworking/Hot Desk", and says "on-site parking and ample free street parking"; Yellow lacks Level 2 and uses http.
+- AI Mode re-run (ledger.csv): signed-in personalised run 2026-12-10 named us in 7/9 unbranded answers, but the same prompts with personalisation off (peek_pws=0, 2026-12-11) named us in 4/9 (p01, p07, p08, p12), the same level as 2026-12-02 (4/10). Treat the unpersonalised run as the comparable series; future AI Mode runs use &peek_pws=0. Gaps unchanged: p04 training room, p05 hourly meeting room; p03 dedicated desk and p06 virtual office not found unpersonalised. Branded p09–p11 all correct. ChatGPT re-run not done (it used the paid DataForSEO scraper; needs a cost OK).
+- Microsoft Clarity: project "Cloud Studios" (zqultwcva7), tag added inside the same hostname gate as GA in index.html; masking left at Balanced (typed text masked). Privacy policy: new "Microsoft Clarity" section, updated 11 December 2026. Build, npm test (13) and test:sites (4) pass. A duplicate empty project (zqulridalo) was created by a failed first attempt; to delete with the user's OK.
