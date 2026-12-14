@@ -187,3 +187,10 @@ Structured-data change only; no visible copy changed.
 
 ## 2026-12-15 — IndexNow
 - Bing check: Webmaster Tools was signed out in Chrome and Bing's `site:` search returned a CAPTCHA, so Bing's index count could not be read. Added IndexNow anyway (discovery only, free): key file in `public/`, `npm run indexnow` posts every live sitemap URL (or named paths) to api.indexnow.org, which shares with Bing, Yandex, Naver and Seznam. Run it after any deploy that changes a page. Reason: Yahoo Scout answers are grounded on Bing (skill batch 37).
+
+## 2026-12-15 — Core-update baseline and AI landing pages (measurement only)
+- Google December core update baseline, Search Console 2026-11-14 to 12-11 (28 days, web): 22 clicks, 1,606 impressions (daily 27–94). Home page 19 clicks / 1,001 impressions; /contact 3 clicks; every other page 0 clicks. Trailing-slash URLs (/dedicated-desks/, /meeting-rooms/ etc.) still collect impressions from before the slash-free canonicals.
+- Notable queries: "coworking space auckland" 68 impressions at avg position 1.1 with 0 clicks (likely a local/map result; check the SERP before acting); "dedicated desk north shore" 94 impressions at 45, "hot desk" 61 at 70, "professional webinar studio auckland" 76 at 50 (not our market or product).
+- Rule: once Google marks the update complete, wait a week, then compare equal-length windows against this one. No page edits are planned before then (60-day freeze runs to ~2027-01-31).
+- GA landing pages for AI assistants (2026-12-06 to 12-15): 3 sessions, all chatgpt.com (2 on /, 1 on /meeting-rooms), no key events yet. Same period: 21 organic Google, 14 direct sessions. A "serpcraft.online" referral looks like spam; ignore.
+- Instagram search-engine setting added to the listing fixes for Jay (`seo/outreach/2026-12-listing-fixes.md`).
