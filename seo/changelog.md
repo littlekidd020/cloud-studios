@@ -198,3 +198,6 @@ Structured-data change only; no visible copy changed.
 
 ## 2026-12-15 — Search Console linked to GA4
 - GA4 property cloudstudios.co.nz (p567563599) → Product links → Search Console: linked to the URL-prefix property https://cloudstudios.co.nz/ and the "Cloud Studios website" web stream. Google confirmed "Link created". Search Console data appears in GA after about a day (up to 48 h); the Search Console report collection may need publishing in Reports → Library to show in the left menu.
+
+## 2026-12-15 — AI-visibility coverage table
+- Added `seo/geo/coverage.md` (skill batch 40): per engine, crawler allowed / indexed / cited kept apart. Claude and Copilot have never been run and are marked **unverified**, not "not mentioned". Notes only; no site change.
