@@ -184,3 +184,6 @@ Structured-data change only; no visible copy changed.
 - `public/.htaccess`: 301 `/meeting-room` → `/meeting-rooms`, `/booking` → `/book-a-tour`, `/about-us` → `/`. All three returned 404 on 2026-12-14 and appear in Bing's crawl warnings (skill batch 33: redirect old linked URLs that now 404). `/ai` left as 404 (no known equivalent).
 - Tour and enquiry forms: optional "How did you hear about us?" select (Google search, Google Maps, ChatGPT or another AI assistant, listing site, social, recommendation, walked past, other). Sent in the admin email and stored in the private submission log as `heard_from`; not sent to Google Analytics. Reason: AI referrals often arrive as "direct" in analytics (skill batch 38). Form change only; page copy untouched (60-day freeze).
 - Expect: count of "ChatGPT or another AI assistant" answers per month, read next to GA's AI Assistant channel.
+
+## 2026-12-15 — IndexNow
+- Bing check: Webmaster Tools was signed out in Chrome and Bing's `site:` search returned a CAPTCHA, so Bing's index count could not be read. Added IndexNow anyway (discovery only, free): key file in `public/`, `npm run indexnow` posts every live sitemap URL (or named paths) to api.indexnow.org, which shares with Bing, Yandex, Naver and Seznam. Run it after any deploy that changes a page. Reason: Yahoo Scout answers are grounded on Bing (skill batch 37).
