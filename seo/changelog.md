@@ -187,6 +187,7 @@ Structured-data change only; no visible copy changed.
 
 ## 2026-12-15 — IndexNow
 - Bing check: Webmaster Tools was signed out in Chrome and Bing's `site:` search returned a CAPTCHA, so Bing's index count could not be read. Added IndexNow anyway (discovery only, free): key file in `public/`, `npm run indexnow` posts every live sitemap URL (or named paths) to api.indexnow.org, which shares with Bing, Yandex, Naver and Seznam. Run it after any deploy that changes a page. Reason: Yahoo Scout answers are grounded on Bing (skill batch 37).
+- First submission 2026-12-15: Hostinger missed the webhook for 91a1dec; pushing the docs commits made it deploy ae0d590. Key file then live (200). `npm run indexnow` → **202 Accepted for 15 URLs** (all sitemap URLs). Next: check Bing Webmaster Tools → URL submission / IndexNow once signed in.
 
 ## 2026-12-15 — Core-update baseline and AI landing pages (measurement only)
 - Google December core update baseline, Search Console 2026-11-14 to 12-11 (28 days, web): 22 clicks, 1,655 impressions (daily 27–94). Home page 19 clicks / 1,001 impressions; /contact 3 clicks; every other page 0 clicks. Trailing-slash URLs (/dedicated-desks/, /meeting-rooms/ etc.) still collect impressions from before the slash-free canonicals.
