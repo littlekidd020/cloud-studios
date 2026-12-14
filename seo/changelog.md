@@ -194,3 +194,6 @@ Structured-data change only; no visible copy changed.
 - Rule: once Google marks the update complete, wait a week, then compare equal-length windows against this one. No page edits are planned before then (60-day freeze runs to ~2027-01-31).
 - GA landing pages for AI assistants (2026-12-06 to 12-15): 3 sessions, all chatgpt.com (2 on /, 1 on /meeting-rooms), no key events yet. Same period: 21 organic Google, 14 direct sessions. A "serpcraft.online" referral looks like spam; ignore.
 - Instagram search-engine setting added to the listing fixes for Jay (`seo/outreach/2026-12-listing-fixes.md`).
+
+## 2026-12-15 — Search Console linked to GA4
+- GA4 property cloudstudios.co.nz (p567563599) → Product links → Search Console: linked to the URL-prefix property https://cloudstudios.co.nz/ and the "Cloud Studios website" web stream. Google confirmed "Link created". Search Console data appears in GA after about a day (up to 48 h); the Search Console report collection may need publishing in Reports → Library to show in the left menu.
