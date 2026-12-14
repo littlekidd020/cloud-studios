@@ -23,6 +23,7 @@ $phone = cs_clean_single_line($_POST['phone'] ?? '', 60);
 $preferredDatetime = cs_clean_single_line($_POST['preferred_datetime'] ?? '', 80);
 $interest = cs_clean_single_line($_POST['interest'] ?? '', 120);
 $message = cs_clean_multiline($_POST['message'] ?? '', 5000);
+$heardFrom = cs_clean_single_line($_POST['heard_from'] ?? '', 80);
 
 if ($name === '' || $email === '' || $preferredDatetime === '' || $interest === '') {
   cs_fail(400, 'Please complete all required fields.', $isAjax);
@@ -50,6 +51,7 @@ $logged = cs_log_submission('tour', $requestId, array(
   'preferred_datetime_pretty' => $preferredPretty,
   'interest' => $interest,
   'message' => $message,
+  'heard_from' => $heardFrom,
 ));
 if (!$logged) {
   cs_fail(503, 'We could not safely record your tour request right now. Please call 09 218 8670 or email admin@cloudstudios.co.nz.', $isAjax);
@@ -62,7 +64,8 @@ $adminBody =
   "Email: {$email}\n" .
   'Phone: ' . ($phone !== '' ? $phone : '-') . "\n" .
   "Preferred date & time: {$preferredPretty}\n" .
-  "Interest: {$interest}\n\n" .
+  "Interest: {$interest}\n" .
+  'Heard about us: ' . ($heardFrom !== '' ? $heardFrom : '-') . "\n\n" .
   "Team requirements:\n" . ($message !== '' ? $message : '-') . "\n";
 $adminHeaders = "Reply-To: {$email}\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: quoted-printable";
 $adminMail = cs_send_message('tour-admin', $requestId, (string) $config['admin_to'], 'New Book a Tour Request — Cloud Studios', quoted_printable_encode($adminBody), $adminHeaders);

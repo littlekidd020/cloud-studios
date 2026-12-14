@@ -22,6 +22,7 @@ $email = cs_clean_single_line($_POST['email'] ?? '', 180);
 $phone = cs_clean_single_line($_POST['phone'] ?? '', 60);
 $subject = cs_clean_single_line($_POST['subject'] ?? '', 180);
 $message = cs_clean_multiline($_POST['message'] ?? '', 5000);
+$heardFrom = cs_clean_single_line($_POST['heard_from'] ?? '', 80);
 
 if ($name === '' || $email === '' || $subject === '' || $message === '') {
   cs_fail(400, 'Please complete all required fields.', $isAjax);
@@ -38,6 +39,7 @@ $logged = cs_log_submission('enquiry', $requestId, array(
   'phone' => $phone,
   'subject' => $subject,
   'message' => $message,
+  'heard_from' => $heardFrom,
 ));
 if (!$logged) {
   cs_fail(503, 'We could not safely record your enquiry right now. Please call 09 218 8670 or email admin@cloudstudios.co.nz.', $isAjax);
@@ -50,7 +52,8 @@ $adminBody =
   "Name: {$name}\n" .
   "Email: {$email}\n" .
   'Phone: ' . ($phone !== '' ? $phone : '-') . "\n" .
-  "Subject: {$subject}\n\n" .
+  "Subject: {$subject}\n" .
+  'Heard about us: ' . ($heardFrom !== '' ? $heardFrom : '-') . "\n\n" .
   "Message:\n{$message}\n";
 
 $adminMail = cs_send_message(

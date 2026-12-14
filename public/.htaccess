@@ -20,6 +20,11 @@ AddCharset UTF-8 .html .txt .xml
   RewriteCond %{REQUEST_FILENAME}/index.html -f
   RewriteRule ^(.+)/$ /$1 [R=301,L]
 
+  # Old URLs that other sites and Bing still request: send them to the current pages.
+  RewriteRule ^meeting-room/?$ /meeting-rooms [R=301,L]
+  RewriteRule ^booking/?$ /book-a-tour [R=301,L]
+  RewriteRule ^about-us/?$ / [R=301,L]
+
   # Serve the prerendered page for the slash-free URL.
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_FILENAME}/index.html -f
