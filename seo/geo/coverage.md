@@ -16,7 +16,7 @@ An ordinary search result is not an AI citation. An engine we have not run is **
 | Gemini | scraper | 12 (12-04) | yes | yes (Google index) | 4/12 | 0/12 | measured, one date |
 | Perplexity | api | 12 (12-04) | yes | unknown: never cited our URLs | 4/12 | 0/12 | measured, one date |
 | Claude | — | 0 | yes | Brave index not checked | — | — | **unverified** |
-| Copilot | — | 0 | yes | Bing index unknown (Webmaster Tools signed out). IndexNow returned 200 for 15 URLs on 12-15 | — | — | **unverified** |
+| Copilot | — | 0 | yes | **no**: Bing has indexed 1 of 17 known URLs (privacy policy only); the homepage is "Discovered but not crawled" (Bing Webmaster Tools, 12-15). Bing AI Performance: 0 citations in the last 3 months | — | — | **unverified**; blocked by Bing indexing |
 
 Notes
 - Crawler allowed: the live robots.txt has `User-agent: *` / `Allow: /` with no AI-bot blocks; only the form handlers and `/includes/` are disallowed.

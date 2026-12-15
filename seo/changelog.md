@@ -208,3 +208,10 @@ Structured-data change only; no visible copy changed.
 - wisemove guide: still "Updated July 30, 2026", no Cloud Studios or Epsom.
 - Not checkable from outside: LinkedIn (sign-in wall), Yellow (search not reachable), Apple Business Connect, ChatGPT Business Hub, directory sign-ups, emails, Instagram setting.
 - `offsite.md` Office Hub row corrected: it still said the ≈$97 discounted price was acceptable, which the 2026-12-04 owner decision replaced.
+
+## 2026-12-15 — Bing Webmaster Tools check (signed in)
+- IndexNow: all 15 sitemap URLs listed as received today at 07:56 (source "Self"). Confirms the submission worked.
+- **Index: Bing has indexed 1 of 17 known URLs** (`/privacy-policy`, last crawled 2026-10-13); 15 excluded, 1 warning, 0 errors, 0 guideline issues. Homepage: "Discovered but not crawled", discovered 2025-12-14. Live URL test today: "URL can be indexed by Bing" (only notice: 3 images with empty alt, the decorative home collage). So nothing technical blocks Bing; it hasn't chosen to crawl.
+- Search performance: 0 clicks, 0 impressions (3 months). AI Performance (Copilot and partners): 0 citations in the last 3 months (the 2026-09-14 citation is now outside the window). Explains Copilot/Bing-grounded engines' blind spot (ChatGPT search, Yahoo Scout).
+- Sitemaps: sitemap.xml last read 2026-12-01, Success, 14 URLs (before /location was added). A stale 2026-02-17 entry for `http://cloudstudios.co.nz/` (0 URLs) is harmless. Recommendations: none.
+- Next: request indexing for the money pages in URL Submission (needs the owner's OK); recheck Site Explorer in a week.
