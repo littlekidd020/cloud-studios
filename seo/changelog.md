@@ -201,3 +201,10 @@ Structured-data change only; no visible copy changed.
 
 ## 2026-12-15 — AI-visibility coverage table
 - Added `seo/geo/coverage.md` (skill batch 40): per engine, crawler allowed / indexed / cited kept apart. Claude and Copilot have never been run and are marked **unverified**, not "not mentioned". Notes only; no site change.
+
+## 2026-12-15 — Jay's to-do list recheck (public views only)
+- Google Business Profile: still 35 reviews (no new ones since 12-02); owner replies on recent reviews ✓; parking attributes unchanged (free lot, multi-storey, on-site, paid street); no description, services or tracked website link yet (services were scheduled for ~12-20).
+- Office Hub: unchanged — virtual office NZ$98 "was NZ$109", $430 desk as "Coworking/Hot Desk", "on-site parking" text. Also lists a 3-person office at NZ$1,500, below the 2-person NZ$1,600; ask Jay if that's right.
+- wisemove guide: still "Updated July 30, 2026", no Cloud Studios or Epsom.
+- Not checkable from outside: LinkedIn (sign-in wall), Yellow (search not reachable), Apple Business Connect, ChatGPT Business Hub, directory sign-ups, emails, Instagram setting.
+- `offsite.md` Office Hub row corrected: it still said the ≈$97 discounted price was acceptable, which the 2026-12-04 owner decision replaced.
