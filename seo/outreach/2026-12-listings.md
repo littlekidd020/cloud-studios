@@ -107,8 +107,17 @@ Checked 2026-12-05 (read-only). "Rival listing" is the page where the rival appe
 | 11 | **getnomadr.com Auckland** | AI cited it | https://getnomadr.com/contact (draft A, short) | no | Lower priority. |
 | 12 | **sharedspace.co.nz** | both rivals | Already listed. Pitch the "Top 12 Auckland" and "Central Auckland" list updates (offsite.md) | — | Existing row in offsite.md. |
 
-Suggested order: 4 (form, no account) → 2 and 3 (emails) → 1 and 5 (marketplaces) → 6, 7, 8 → the rest.
-At most a few a day; don't spray every site in one afternoon.
+Order by how each site takes a listing (2026-12-16). Quickest first, so a few minutes each day clears the top groups:
+
+| Group | How | Sites (# above) | Jay's time each |
+|---|---|---|---|
+| A | Form on the page, no account | 4 What Founders Want (Tally form); 3 Creative HQ (contact form, paste draft A) | ~5 min |
+| B | One email, paste draft A | 2 Hnry; 10 weareindy; 9 surfoffice; 11 getnomadr | ~5 min; replies may take weeks |
+| C | Free account, then a listing form | 6 nzremote; 7 neighbourly; 8 finda | ~15 min; needs an email login |
+| D | Operator/partner account with terms | 1 coworkbooking; 5 workin.space | ~30 min; read the commission terms first |
+| E | Already listed: update or pitch | 12 sharedspace | — |
+
+Within each group, do the AI-cited site first (5 workin.space and 11 getnomadr are cited in AI answers). At most a few a day; don't spray every site in one afternoon.
 
 ### Draft A: email to an editorial list (Hnry, Creative HQ, Surf Office, Indy, getnomadr)
 
