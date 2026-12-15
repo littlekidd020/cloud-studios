@@ -18,6 +18,11 @@ Keep only "Free of charge street parking". Remove free parking lot, free multi-s
 3️⃣ *Christmas / New Year hours*
 If you're closed or have shorter hours on any day, please add holiday hours on Google before Christmas so it doesn't show you as open
 
+4️⃣ *Bing (Microsoft's search, also used by Copilot and partly by ChatGPT)*
+Bing has only indexed 1 of our pages, the privacy policy. I've asked it to index the main pages again, but it mostly waits until other sites link to us. That's why the listings help so much. If you can do two this week:
+• Send the wisemove email (ready to copy-paste)
+• Fill in the What Founders Want form (no account needed, 5 mins)
+
 📅 Around 20 Dec: add the extra categories and the 4 services on Google (checklist sent before)
 
 Let me know when they're done and I'll check them 🙏
