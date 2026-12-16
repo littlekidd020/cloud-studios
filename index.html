@@ -13,7 +13,18 @@
     <meta name="robots" content="index,follow,max-image-preview:large" />
     <script>
       // Google Analytics and Microsoft Clarity on the live domain only, so local previews and Sites handoffs don't count as visits.
-      if (location.hostname === "cloudstudios.co.nz") {
+      // Also skipped on the 404 page (the only noindex page), in automated browsers, and on devices opted out with
+      // ?no_analytics=1 (undo with ?no_analytics=0), so test and audit visits don't inflate the baselines.
+      var csNoAnalytics = false;
+      try {
+        var csOptOut = new URLSearchParams(location.search).get("no_analytics");
+        if (csOptOut === "1") localStorage.setItem("cs_no_analytics", "1");
+        if (csOptOut === "0") localStorage.removeItem("cs_no_analytics");
+        csNoAnalytics = localStorage.getItem("cs_no_analytics") === "1";
+      } catch (e) {}
+      var csRobots = document.querySelector('meta[name="robots"]');
+      var csIs404 = !!(csRobots && /noindex/.test(csRobots.getAttribute("content") || ""));
+      if (location.hostname === "cloudstudios.co.nz" && !navigator.webdriver && !csIs404 && !csNoAnalytics) {
         var ga = document.createElement("script");
         ga.async = true;
         ga.src = "https://www.googletagmanager.com/gtag/js?id=G-V2TFXWZEHG";

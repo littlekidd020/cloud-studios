@@ -222,3 +222,7 @@ Structured-data change only; no visible copy changed.
 - Judging windows written into coverage.md: compare ChatGPT over 20+ days; new pages median 76 days to a first ChatGPT citation, so the ChatGPT verdict on the relaunched pages is about mid-February 2027.
 - Answer framing: stored 12-04 answers have no "avoid" framing; rule-outs (large teams, networking events, staffed reception, waitlist) are accurate. Ledger `notes` gets `framing=` from the next run.
 - Jay's directory list grouped by listing form (`seo/outreach/2026-12-listings.md`). New offsite row: localnewzealand.net lists Cloud Studios under "Staffing in Auckland".
+
+## 2026-12-17 — Analytics hygiene (skill source #216)
+- `index.html`: Google Analytics and Clarity no longer load on the 404 page (detected by its noindex robots meta, the only noindex page), in automated browsers (`navigator.webdriver`), or on devices opted out with `?no_analytics=1` (stored in localStorage; `?no_analytics=0` undoes it). The live-domain-only rule stays. Why: test, audit and bot visits were inflating the GA4/Clarity baselines we compare in January. The built-in Claude browser reports `webdriver=false`, so it needs the opt-out flag. Build, 13 + 4 tests pass; guard checked on the live 404 page (would not load) and /pricing (would load).
+- Note for later comparisons: GA4 sessions and 404 page views before this deploy include those visits.
