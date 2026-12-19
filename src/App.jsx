@@ -9,8 +9,8 @@ import { HeroScene } from "./HeroScene.jsx";
 import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, normalizePath, pageMeta, priceList, pricing, pricingSummary, quickAnswers, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
 
 const primaryNav = [
-  ["/meeting-rooms", "Meeting rooms"], ["/virtual-office-auckland", "Virtual office"],
-  ["/experiences", "Experiences"], ["/location", "Location"], ["/community", "Community"], ["/contact", "Contact"],
+  ["/meeting-rooms", "Meeting rooms"], ["/virtual-office-auckland", "Virtual office"], ["/pricing", "Pricing"],
+  ["/experiences", "Experiences", "nav-optional"], ["/location", "Location"], ["/community", "Community", "nav-optional"], ["/contact", "Contact"],
 ];
 
 const warmedImages = new Map();
@@ -265,8 +265,8 @@ function Header({ menuOpen, setMenuOpen }) {
     };
   }, [menuOpen, setMenuOpen]);
 
-  const mainMenuRoutes = routes.slice(0, 9);
-  const utilityMenuRoutes = routes.slice(9);
+  const mainMenuRoutes = routes.slice(0, 10);
+  const utilityMenuRoutes = routes.slice(10);
   const headerClasses = ["site-header", menuOpen && "menu-open", header.scrolled && "is-scrolled", header.hidden && !menuOpen && "is-hidden"].filter(Boolean).join(" ");
   const menu = <div ref={menuRef} id="mobile-menu" className={`mobile-menu ${menuOpen ? "is-open" : ""}`} aria-hidden={!menuOpen} role="dialog" aria-modal="true" aria-label="Site navigation">
       <nav aria-label="Mobile navigation">{mainMenuRoutes.map(([path, label], index) => <NavLink key={path} to={path}><span>{String(index + 1).padStart(2, "0")}</span>{label}</NavLink>)}</nav>
@@ -283,7 +283,7 @@ function Header({ menuOpen, setMenuOpen }) {
           <NavLink to="/office-suites">Offices & desks <CaretDown size={13} weight="bold" /></NavLink>
           <div className="dropdown-panel"><NavLink to="/office-suites">Office suites</NavLink><NavLink to="/dedicated-desks">Dedicated desks</NavLink></div>
         </div>
-        {primaryNav.map(([path, label]) => path.includes("#") ? <a key={path} href={path}>{label}</a> : <NavLink key={path} to={path}>{label}</NavLink>)}
+        {primaryNav.map(([path, label, className]) => path.includes("#") ? <a key={path} href={path} className={className}>{label}</a> : <NavLink key={path} to={path} className={className}>{label}</NavLink>)}
       </nav>
       <div className="header-actions">
         <Link className="dark-button header-tour" to="/book-a-tour" aria-label="Book a tour"><CalendarBlank size={20} /><span>Book a tour</span></Link>
@@ -345,9 +345,9 @@ function ServiceFacts({ items }) {
 }
 
 function PricingSection({ kind }) {
-  if (kind === "virtual") return <section className="price-section dark-section"><div data-reveal><p className="eyebrow">A flexible starting point</p><h2>Your business address,<br />without a permanent office.</h2><p>A professional Epsom business address with mail handling is $108 + GST per month. Talk with the Cloud Studios team to set it up.</p><Link className="light-button" to="/contact?interest=Virtual%20Office#enquiry" data-intent="service_cta" data-label="Virtual office pricing enquiry">Ask about virtual office <ArrowRight /></Link></div></section>;
+  if (kind === "virtual") return <section className="price-section dark-section"><div data-reveal><p className="eyebrow">A flexible starting point</p><h2>Your business address,<br />without a permanent office.</h2><p>A professional Epsom business address with mail handling is $108 + GST per month. Talk with the Cloud Studios team to set it up.</p><Link className="light-button" to="/contact?interest=Virtual%20Office#enquiry" data-intent="service_cta" data-label="Virtual office pricing enquiry">Ask about virtual office <ArrowRight /></Link><Link className="text-link price-all-link" to="/pricing" data-intent="service_cta" data-label="See all prices">See all prices <ArrowRight /></Link></div></section>;
   const rows = kind === "offices" ? pricing.offices.map(({ name, detail, status }) => [name, `${detail} · ${status}`]) : pricing[kind];
-  return <section className="price-section dark-section"><div className="price-heading" data-reveal><p className="eyebrow">Current pricing & availability</p><h2>Simple, visible terms.</h2><p>{kind === "offices" ? "Private office suites begin from $1,200 + GST per month. Five private suites are leased; join the waitlist or ask about the M2 team suite." : "Pricing shown is the current rate published by Cloud Studios."}</p><small>Published details checked {availabilityChecked}</small>{kind === "offices" && <Link className="light-button" to="/contact?interest=Office%20Suite%20Waitlist#enquiry" data-intent="service_cta" data-label="Office suite waitlist">Join the waitlist <ArrowRight /></Link>}</div><div className="price-table" data-reveal>{rows.map(([label, value]) => <div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div></section>;
+  return <section className="price-section dark-section"><div className="price-heading" data-reveal><p className="eyebrow">Current pricing & availability</p><h2>Simple, visible terms.</h2><p>{kind === "offices" ? "Private office suites begin from $1,200 + GST per month. Five private suites are leased; join the waitlist or ask about the M2 team suite." : "Pricing shown is the current rate published by Cloud Studios."}</p><small>Published details checked {availabilityChecked}</small>{kind === "offices" && <Link className="light-button" to="/contact?interest=Office%20Suite%20Waitlist#enquiry" data-intent="service_cta" data-label="Office suite waitlist">Join the waitlist <ArrowRight /></Link>}<Link className="text-link price-all-link" to="/pricing" data-intent="service_cta" data-label="See all prices">See all prices <ArrowRight /></Link></div><div className="price-table" data-reveal>{rows.map(([label, value]) => <div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div></section>;
 }
 
 function PageHero({ eyebrow, title, intro, image, imageStyle, alt, kicker, action = { label: "Book a tour", to: "/book-a-tour" } }) {
