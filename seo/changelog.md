@@ -251,3 +251,4 @@ Structured-data change only; no visible copy changed.
 - ChatGPT index (temporary chat, `site:` searches): unchanged since 2026-12-16; `/pricing` not found.
 - Follow-up questions from Google's People also ask and AI answers for 7 queries saved in `seo/geo/follow-ups.md`, with 8 questions for Jay (minimum term, deposit, virtual-address use for company/IRD/bank, mail handling, trial day, meeting room for non-members and equipment, suite sizes, waitlist length). No site text until Jay answers.
 - `seo/outreach/2026-12-listings.md`: check before paying any listing site (indexed, real traffic, outbound links; DR alone isn't a signal).
+- 2026-12-22: Jay's WhatsApp draft (English + zh-Hant) gets item 5, the 8 booking questions from `seo/geo/follow-ups.md`. Not sent. The /pricing meta description trim (183 → 152 characters) is already in uncommitted site changes dated 2026-12-21 (not from this session), so it was not edited again here.

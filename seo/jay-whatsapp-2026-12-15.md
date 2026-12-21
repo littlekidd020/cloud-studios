@@ -23,6 +23,17 @@ Bing has only indexed 1 of our pages, the privacy policy. I've asked it to index
 • Send the wisemove email (ready to copy-paste)
 • Fill in the What Founders Want form (no account needed, 5 mins)
 
+5️⃣ *Questions people ask before booking*
+Google and AI answers keep asking these, and the site can't answer them yet. Short answers are fine, and say if you'd rather keep any of them private:
+• Private office or desk: is there a minimum term, and how much notice to leave?
+• Is there a deposit or bond?
+• Virtual office: can the address be used to register a company, for IRD and for bank accounts?
+• How is mail and parcels handled for virtual office clients (scanned, forwarded, collected)? Any extra cost?
+• Can someone try a desk for a day first? Price?
+• Can non-members book the meeting room? What's in it (screen, video calls, whiteboard)? Catering allowed?
+• Roughly how big is each suite (m², or how many desks fit)?
+• How long is the waitlist for a private suite right now, roughly? (Only if you're happy to share it)
+
 📅 Around 20 Dec: add the extra categories and the 4 services on Google (checklist sent before)
 
 Let me know when they're done and I'll check them 🙏
