@@ -252,3 +252,13 @@ Structured-data change only; no visible copy changed.
 - Follow-up questions from Google's People also ask and AI answers for 7 queries saved in `seo/geo/follow-ups.md`, with 8 questions for Jay (minimum term, deposit, virtual-address use for company/IRD/bank, mail handling, trial day, meeting room for non-members and equipment, suite sizes, waitlist length). No site text until Jay answers.
 - `seo/outreach/2026-12-listings.md`: check before paying any listing site (indexed, real traffic, outbound links; DR alone isn't a signal).
 - 2026-12-22: Jay's WhatsApp draft (English + zh-Hant) gets item 5, the 8 booking questions from `seo/geo/follow-ups.md`. Not sent. The /pricing meta description trim (183 → 152 characters) is already in uncommitted site changes dated 2026-12-21 (not from this session), so it was not edited again here.
+
+## 2026-12-22 — Site update (owner's 2026-12-21 changes)
+- `/pricing`: meta description trimmed to 154 characters (Bing flagged 183). Structured data: OfferCatalog now lists all seven published prices (office $1,200; desk $300 / $430; room $60 / $200 / $360; virtual office $108, all ex-GST) plus a FAQPage of the four "How much…" questions, all visible on the page.
+- Service pages: price tables are real `<table>` markup; one in-text link per service mention in the facts and FAQ answers (to the matching service page or /location).
+- Every `<img>` has width and height (layout shift); `img { height: auto }`. Image cache warming waits for page load and idle time; the 4096px location image is no longer pre-warmed.
+- Hydration only when the prerendered page matches the current route (fixes SPA-fallback mismatches); `vite preview` serves slash-free subroutes like Hostinger.
+- `.htaccess`: HSTS (1 year, includeSubDomains); Google verification file noindex; HTML cached 5 min in browsers and 1 hour at the CDN (stale-while-revalidate 1 day), so a deploy can take up to an hour to show everywhere.
+- Enquiry form: optional preferred date, session length and layout for meeting-room and experiences enquiries; added to the log and both emails. Honeypot, admin and customer emails and the private log are unchanged.
+- llms.txt: services and price headings say "Epsom, Auckland, New Zealand".
+- Build, 13 + 4 tests pass; checked in `vite preview`: /pricing, /office-suites, /meeting-rooms, meeting-room enquiry form, no console errors.

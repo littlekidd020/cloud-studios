@@ -6,7 +6,7 @@ import {
   ClockCounterClockwise, CurrencyDollar, EnvelopeSimple, List, MapPin, Phone, X,
 } from "@phosphor-icons/react";
 import { HeroScene } from "./HeroScene.jsx";
-import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, normalizePath, pageMeta, priceList, pricing, pricingSummary, quickAnswers, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
+import { allImageSources, assets, availabilityChecked, classifyIntent, contact, faqs, imagePreloadsForPath, imageSizeFor, normalizePath, pageMeta, priceList, pricing, pricingSummary, quickAnswers, routes, servicePages, services, siteUrl, socialImageForPath, structuredDataForPath, validateForm } from "./site.js";
 
 const primaryNav = [
   ["/meeting-rooms", "Meeting rooms"], ["/virtual-office-auckland", "Virtual office"], ["/pricing", "Pricing"],
@@ -16,13 +16,53 @@ const primaryNav = [
 const warmedImages = new Map();
 
 function warmImageCache(sources) {
+  const active = new Set(
+    [...document.querySelectorAll('img[src], link[rel="preload"][as="image"][href]')].map(
+      (node) => node.getAttribute("src") || node.getAttribute("href"),
+    ),
+  );
   for (const source of sources) {
-    if (warmedImages.has(source)) continue;
+    if (warmedImages.has(source) || active.has(source)) continue;
     const image = new Image();
     image.decoding = "async";
     image.src = source;
     warmedImages.set(source, image);
   }
+}
+
+const mentionTargets = [
+  [/\b(?:Meeting and training room hire|Meeting rooms|meeting rooms|meeting room)\b/, "/meeting-rooms"],
+  [/\b(?:Private office suites|private suites|private office|office suite|M2 team suite)\b/, "/office-suites"],
+  [/\b(?:Dedicated desks|dedicated desk)\b/, "/dedicated-desks"],
+  [/\b(?:Virtual office services|virtual office)\b/, "/virtual-office-auckland"],
+  [/\b(?:Epsom near Newmarket|near Newmarket|free street parking nearby|Free street parking)\b/, "/location"],
+  [/\b(?:presentations)\b/, "/experiences"],
+];
+
+function linkifyMentions(text, currentPath) {
+  let nodes = [text];
+  for (const [pattern, target] of mentionTargets) {
+    if (target === currentPath) continue;
+    const next = [];
+    let linked = false;
+    for (const part of nodes) {
+      if (linked || typeof part !== "string") {
+        next.push(part);
+        continue;
+      }
+      const match = pattern.exec(part);
+      if (!match) {
+        next.push(part);
+        continue;
+      }
+      linked = true;
+      if (match.index > 0) next.push(part.slice(0, match.index));
+      next.push(<Link className="inline-link" key={`${target}-${match.index}`} to={target}>{match[0]}</Link>);
+      if (match.index + match[0].length < part.length) next.push(part.slice(match.index + match[0].length));
+    }
+    nodes = next;
+  }
+  return nodes.length === 1 ? nodes[0] : nodes;
 }
 
 export function App() {
@@ -47,7 +87,19 @@ export function Site() {
   }, [location.pathname, location.hash]);
 
   useEffect(() => {
-    warmImageCache(allImageSources);
+    const schedule = window.requestIdleCallback || ((cb) => window.setTimeout(cb, 250));
+    const cancel = window.cancelIdleCallback || window.clearTimeout;
+    let idleId = 0;
+    const run = () => { idleId = schedule(() => warmImageCache(allImageSources)); };
+    if (document.readyState === "complete") {
+      run();
+      return () => { if (idleId) cancel(idleId); };
+    }
+    window.addEventListener("load", run, { once: true });
+    return () => {
+      window.removeEventListener("load", run);
+      if (idleId) cancel(idleId);
+    };
   }, []);
 
   useEffect(() => {
@@ -63,7 +115,7 @@ export function Site() {
   }, []);
 
   useLayoutEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (navigator.webdriver || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let active = true;
     let context;
     Promise.all([import("gsap"), import("gsap/ScrollTrigger")]).then(([gsapModule, triggerModule]) => {
@@ -73,9 +125,10 @@ export function Site() {
       gsap.registerPlugin(ScrollTrigger);
       context = gsap.context(() => {
         gsap.utils.toArray("[data-reveal]").forEach((node) => {
-          gsap.fromTo(node, { y: 42, opacity: 0 }, {
-            y: 0, opacity: 1, duration: 0.9, ease: "power3.out",
-            scrollTrigger: { trigger: node, start: "top 88%", once: true },
+          if (node.getBoundingClientRect().top < window.innerHeight * 0.92) return;
+          gsap.fromTo(node, { y: 26 }, {
+            y: 0, duration: 0.85, ease: "power3.out",
+            scrollTrigger: { trigger: node, start: "top 92%", once: true },
           });
         });
         gsap.utils.toArray("[data-parallax]").forEach((node) => {
@@ -276,7 +329,8 @@ function Header({ menuOpen, setMenuOpen }) {
   return <>
     <header className={headerClasses} onFocusCapture={header.show}>
       <Link className="brand" to="/" aria-label="Cloud Studios home" tabIndex={menuOpen ? -1 : undefined}>
-        <img src={assets.logo} alt="Cloud Studios" loading="eager" decoding="async" fetchPriority="high" />
+        <img src={assets.logo} {...imageSizeFor(assets.logo)} alt="Cloud Studios" loading="eager" decoding="async" fetchPriority="high" />
+        <span className="sr-only">Cloud Studios</span>
       </Link>
       <nav className="desktop-nav" aria-label="Primary navigation">
         <div className="nav-dropdown">
@@ -309,14 +363,14 @@ function Home() {
     </section>
 
     <section id="spaces" className="service-mosaic">
-      <Link className="mosaic-card mosaic-office" to="/office-suites"><img src={assets.mosaicOffice} alt="Warm private office at Cloud Studios" loading="eager" decoding="async" /><div><h2>Quiet Offices</h2><p>Private offices for focused teams.</p><ArrowDown /></div></Link>
-      <Link className="mosaic-card mosaic-meeting" to="/meeting-rooms"><img src={assets.mosaicMeeting} alt="Cloud Studios meeting room ready for a client session" loading="eager" decoding="async" /><div><h2>Meeting &<br />Making</h2><p>Professional rooms, ready when you are.</p><ArrowDown /></div></Link>
-      <Link className="mosaic-card mosaic-address" to="/virtual-office-auckland"><img src={assets.mosaicAddress} alt="Cloud Studios building at 109 Great South Road" loading="eager" decoding="async" /><div><h2>Professional<br />Address</h2><p>A credible Epsom address for business and mail.</p><ArrowDown /></div></Link>
-      <Link className="mosaic-card mosaic-brand" to="/community"><img src={assets.mosaicCommunity} alt="Professionals collaborating at Cloud Studios" loading="eager" decoding="async" /><div><h2>Community</h2><p>A professional community built around focused work.</p><ArrowDown /></div></Link>
+      <Link className="mosaic-card mosaic-office" to="/office-suites"><img src={assets.mosaicOffice} {...imageSizeFor(assets.mosaicOffice)} alt="Warm private office at Cloud Studios" loading="eager" decoding="async" /><div><h2>Quiet Offices</h2><p>Private offices for focused teams.</p><ArrowDown /></div></Link>
+      <Link className="mosaic-card mosaic-meeting" to="/meeting-rooms"><img src={assets.mosaicMeeting} {...imageSizeFor(assets.mosaicMeeting)} alt="Cloud Studios meeting room ready for a client session" loading="eager" decoding="async" /><div><h2>Meeting &<br />Making</h2><p>Professional rooms, ready when you are.</p><ArrowDown /></div></Link>
+      <Link className="mosaic-card mosaic-address" to="/virtual-office-auckland"><img src={assets.mosaicAddress} {...imageSizeFor(assets.mosaicAddress)} alt="Cloud Studios building at 109 Great South Road" loading="eager" decoding="async" /><div><h2>Professional<br />Address</h2><p>A credible Epsom address for business and mail.</p><ArrowDown /></div></Link>
+      <Link className="mosaic-card mosaic-brand" to="/community"><img src={assets.mosaicCommunity} {...imageSizeFor(assets.mosaicCommunity)} alt="Professionals collaborating at Cloud Studios" loading="eager" decoding="async" /><div><h2>Community</h2><p>A professional community built around focused work.</p><ArrowDown /></div></Link>
     </section>
 
     <section className="editorial-section split-section" data-reveal><div><p className="eyebrow">A quieter way to work</p><h2>Professional space,<br /><em>without the noise.</em></h2></div><div><p>Cloud Studios is deliberately calm and low-density: a place for meaningful work, clear conversations and teams who value their environment.</p><Link className="text-link" to="/community">Meet the community <ArrowRight /></Link></div></section>
-    <section className="spaces-grid section-shell">{services.map((service, index) => <Link className="service-tile" to={service.path} key={service.path} data-reveal><figure><img src={service.image} alt={service.imageAlt} data-parallax loading="eager" decoding="async" /></figure><span>0{index + 1}</span><h3>{service.title}</h3><p>{service.availability || service.price}</p><ArrowRight /></Link>)}</section>
+    <section className="spaces-grid section-shell">{services.map((service, index) => <Link className="service-tile" to={service.path} key={service.path} data-reveal><figure><img src={service.image} {...imageSizeFor(service.image)} alt={service.imageAlt} data-parallax loading="eager" decoding="async" /></figure><span>0{index + 1}</span><h3>{service.title}</h3><p>{service.availability || service.price}</p><ArrowRight /></Link>)}</section>
     <LocationSection />
     <TourBand />
   </>;
@@ -331,28 +385,29 @@ function ServicePage({ service, kind }) {
 
   return <>
     <PageHero eyebrow={service.eyebrow} title={page.title} intro={page.intro} image={page.image ?? service.image} alt={service.imageAlt} kicker={page.kicker} action={page.action} />
-    <ServiceFacts items={page.facts} />
+    <ServiceFacts items={page.facts} currentPath={service.path} />
     <section className="editorial-section split-section" data-reveal><div><p className="eyebrow">Made for clear work</p><h2>{kind === "meeting" ? "Everything ready, when you are." : "A considered place to settle in."}</h2></div><div><p>{service.summary}</p><ul className="tick-list">{service.features.map((item) => <li key={item}><Check />{item}</li>)}</ul></div></section>
     <PricingSection kind={kind} />
-    <section className="gallery-strip section-shell">{page.gallery.map((image, index) => <figure key={`${image}-${index}`} data-reveal><img src={image} alt={`${service.title} at Cloud Studios ${index + 1}`} loading="eager" decoding="async" /></figure>)}</section>
-    <ContextFaqs title={`${service.title} questions`} items={page.faqs} />
+    <section className="gallery-strip section-shell">{page.gallery.map((image, index) => <figure key={`${image}-${index}`} data-reveal><img src={image} {...imageSizeFor(image)} alt={`${service.title} at Cloud Studios ${index + 1}`} loading="eager" decoding="async" /></figure>)}</section>
+    <ContextFaqs title={`${service.title} questions`} items={page.faqs} currentPath={service.path} />
     <TourBand />
   </>;
 }
 
-function ServiceFacts({ items }) {
-  return <section className="service-facts section-shell" aria-label="Service at a glance">{items.map(([label, value]) => <article key={label}><p>{label}</p><strong>{value}</strong></article>)}</section>;
+function ServiceFacts({ items, currentPath }) {
+  return <section className="service-facts section-shell" aria-label="Service at a glance">{items.map(([label, value]) => <article key={label}><p>{label}</p><strong>{currentPath ? linkifyMentions(value, currentPath) : value}</strong></article>)}</section>;
 }
 
 function PricingSection({ kind }) {
   if (kind === "virtual") return <section className="price-section dark-section"><div data-reveal><p className="eyebrow">A flexible starting point</p><h2>Your business address,<br />without a permanent office.</h2><p>A professional Epsom business address with mail handling is $108 + GST per month. Talk with the Cloud Studios team to set it up.</p><Link className="light-button" to="/contact?interest=Virtual%20Office#enquiry" data-intent="service_cta" data-label="Virtual office pricing enquiry">Ask about virtual office <ArrowRight /></Link><Link className="text-link price-all-link" to="/pricing" data-intent="service_cta" data-label="See all prices">See all prices <ArrowRight /></Link></div></section>;
   const rows = kind === "offices" ? pricing.offices.map(({ name, detail, status }) => [name, `${detail} · ${status}`]) : pricing[kind];
-  return <section className="price-section dark-section"><div className="price-heading" data-reveal><p className="eyebrow">Current pricing & availability</p><h2>Simple, visible terms.</h2><p>{kind === "offices" ? "Private office suites begin from $1,200 + GST per month. Five private suites are leased; join the waitlist or ask about the M2 team suite." : "Pricing shown is the current rate published by Cloud Studios."}</p><small>Published details checked {availabilityChecked}</small>{kind === "offices" && <Link className="light-button" to="/contact?interest=Office%20Suite%20Waitlist#enquiry" data-intent="service_cta" data-label="Office suite waitlist">Join the waitlist <ArrowRight /></Link>}<Link className="text-link price-all-link" to="/pricing" data-intent="service_cta" data-label="See all prices">See all prices <ArrowRight /></Link></div><div className="price-table" data-reveal>{rows.map(([label, value]) => <div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div></section>;
+  const caption = kind === "offices" ? "Private office suites and availability" : kind === "desks" ? "Dedicated desk pricing" : "Meeting and training room rates";
+  return <section className="price-section dark-section"><div className="price-heading" data-reveal><p className="eyebrow">Current pricing & availability</p><h2>Simple, visible terms.</h2><p>{kind === "offices" ? "Private office suites begin from $1,200 + GST per month. Five private suites are leased; join the waitlist or ask about the M2 team suite." : "Pricing shown is the current rate published by Cloud Studios."}</p><small>Published details checked {availabilityChecked}</small>{kind === "offices" && <Link className="light-button" to="/contact?interest=Office%20Suite%20Waitlist#enquiry" data-intent="service_cta" data-label="Office suite waitlist">Join the waitlist <ArrowRight /></Link>}<Link className="text-link price-all-link" to="/pricing" data-intent="service_cta" data-label="See all prices">See all prices <ArrowRight /></Link></div><table className="price-table" data-reveal><caption className="sr-only">{caption}</caption><tbody>{rows.map(([label, value]) => <tr key={label}><th scope="row">{label}</th><td><strong>{value}</strong></td></tr>)}</tbody></table></section>;
 }
 
 function PageHero({ eyebrow, title, intro, image, imageStyle, alt, kicker, action = { label: "Book a tour", to: "/book-a-tour" } }) {
   const compactTitle = typeof title === "string" && title.length > 24;
-  return <section className={`page-hero${compactTitle ? " page-hero-compact" : ""}`}><div className="page-hero-copy"><p className="eyebrow">{eyebrow}</p><h1 tabIndex="-1">{title}</h1><p>{intro}</p><strong>{kicker}</strong><Link className="primary-button" to={action.to} data-intent="service_cta" data-label={action.label}>{action.label.toLowerCase().includes("tour") || action.label.toLowerCase().includes("viewing") ? <CalendarBlank /> : null}{action.label}<ArrowRight /></Link></div><figure><img src={image} alt={alt} style={imageStyle} loading="eager" decoding="async" fetchPriority="high" /></figure></section>;
+  return <section className={`page-hero${compactTitle ? " page-hero-compact" : ""}`}><div className="page-hero-copy"><p className="eyebrow">{eyebrow}</p><h1 tabIndex="-1">{title}</h1><p>{intro}</p><strong>{kicker}</strong><Link className="primary-button" to={action.to} data-intent="service_cta" data-label={action.label}>{action.label.toLowerCase().includes("tour") || action.label.toLowerCase().includes("viewing") ? <CalendarBlank /> : null}{action.label}<ArrowRight /></Link></div><figure><img src={image} {...imageSizeFor(image)} alt={alt} style={imageStyle} loading="eager" decoding="async" fetchPriority="high" /></figure></section>;
 }
 
 const editorialContent = {
@@ -369,7 +424,7 @@ function LocationPage() {
   return <>
     <section className="page-hero location-page-hero">
       <div className="page-hero-copy"><p className="eyebrow">Epsom · Auckland</p><h1 tabIndex="-1">Close to the city.<br /><em>Calm by design.</em></h1><p>{contact.address}</p><strong>Near Newmarket · free street parking nearby</strong><a className="primary-button" href={contact.maps} target="_blank" rel="noreferrer">Open in Google Maps <ArrowRight /></a></div>
-      <figure><img src={assets.location} srcSet={`${assets.location} 2048w, ${assets.location4k} 4096w`} sizes="(max-width: 780px) 100vw, 55vw" alt="Cloud Studios building at 109 Great South Road, Epsom" loading="eager" decoding="sync" fetchPriority="high" /></figure>
+      <figure><img src={assets.location} {...imageSizeFor(assets.location)} srcSet={`${assets.location} 2048w, ${assets.location4k} 4096w`} sizes="(max-width: 780px) 100vw, 55vw" alt="Cloud Studios building at 109 Great South Road, Epsom" loading="eager" decoding="sync" fetchPriority="high" /></figure>
     </section>
     <ServiceFacts items={[["Address", "Level 2, 109 Great South Road"], ["Suburb", "Epsom, Auckland 1051"], ["Nearby", "Close to Newmarket"], ["Parking", "Free street parking nearby; on-site by arrangement"]]} />
     <TourBand />
@@ -377,7 +432,7 @@ function LocationPage() {
 }
 
 function LocationSection() {
-  return <section id="location" className="location-section"><figure data-reveal><img src={assets.location} srcSet={`${assets.location} 2048w, ${assets.location4k} 4096w`} sizes="(max-width: 780px) 100vw, 55vw" alt="Cloud Studios building at 109 Great South Road, Epsom" loading="eager" decoding="sync" /></figure><div data-reveal><p className="eyebrow">Epsom · Auckland</p><h2>Close to the city.<br /><em>Calm by design.</em></h2><address>{contact.address}</address><p>Near Newmarket, with free street parking nearby and on-site parking by arrangement.</p><Link className="text-link" to="/location">View location <ArrowRight /></Link></div></section>;
+  return <section id="location" className="location-section"><figure data-reveal><img src={assets.location} {...imageSizeFor(assets.location)} srcSet={`${assets.location} 2048w, ${assets.location4k} 4096w`} sizes="(max-width: 780px) 100vw, 55vw" alt="Cloud Studios building at 109 Great South Road, Epsom" loading="eager" decoding="sync" /></figure><div data-reveal><p className="eyebrow">Epsom · Auckland</p><h2>Close to the city.<br /><em>Calm by design.</em></h2><address>{contact.address}</address><p>Near Newmarket, with free street parking nearby and on-site parking by arrangement.</p><Link className="text-link" to="/location">View location <ArrowRight /></Link></div></section>;
 }
 
 function TourBand() {
@@ -393,7 +448,8 @@ function TourPage() {
 }
 
 function ContactCard({ tour = false }) {
-  return <aside className="contact-card"><img src={tour ? assets.meetingFour : assets.building} alt={tour ? "Cloud Studios meeting area" : "Cloud Studios exterior"} loading="eager" decoding="async" /><div><p>{tour ? "Most tours take 10–15 minutes and there is no commitment." : "Prefer to contact the team directly?"}</p><small>Cloud Studios confirms availability directly.</small><a href={contact.phoneHref}><Phone />{contact.phone}</a><a href={`mailto:${contact.email}`}><EnvelopeSimple />{contact.email}</a><a href={contact.maps} target="_blank" rel="noreferrer"><MapPin />Get directions</a></div></aside>;
+  const cardImage = tour ? assets.meetingFour : assets.building;
+  return <aside className="contact-card"><img src={cardImage} {...imageSizeFor(cardImage)} alt={tour ? "Cloud Studios meeting area" : "Cloud Studios exterior"} loading="eager" decoding="async" /><div><p>{tour ? "Most tours take 10–15 minutes and there is no commitment." : "Prefer to contact the team directly?"}</p><small>Cloud Studios confirms availability directly.</small><a href={contact.phoneHref}><Phone />{contact.phone}</a><a href={`mailto:${contact.email}`}><EnvelopeSimple />{contact.email}</a><a href={contact.maps} target="_blank" rel="noreferrer"><MapPin />Get directions</a></div></aside>;
 }
 
 // Prerendered pages carry no query string. The form first renders exactly as prerendered, then
@@ -503,7 +559,7 @@ function EnquiryFormFields({ type, search }) {
     {serverError && <div ref={summaryRef} className="form-error-summary" role="alert" tabIndex="-1"><strong>We couldn’t send the form.</strong><p>{serverError}</p>{requestId && <p>Your saved reference is <strong>{requestId}</strong>.</p>}</div>}
     <div className="field-row"><Field name="name" label="Name" required error={errors.name} autoComplete="name" /><Field name="phone" label="Phone" type="tel" error={errors.phone} autoComplete="tel" /></div>
     <Field name="email" label="Email" type="email" required error={errors.email} autoComplete="email" />
-    {isTour ? <><Field name="preferred_datetime" label="Preferred date and time" type="datetime-local" required error={errors.preferred_datetime} /><label className="field" htmlFor="interest"><span>Service interest <b aria-hidden="true">*</b></span><select id="interest" name="interest" required aria-required="true" aria-invalid={Boolean(errors.interest)} aria-describedby={errors.interest ? "interest-error" : undefined} aria-errormessage={errors.interest ? "interest-error" : undefined} defaultValue={tourInterests.includes(requestedInterest) ? requestedInterest : ""}><option value="">Choose an option</option>{tourInterests.map((interest) => <option key={interest}>{interest}</option>)}</select>{errors.interest && <small id="interest-error">{errors.interest}</small>}</label><label className="field" htmlFor="message"><span>Team requirements</span><textarea id="message" name="message" rows="5" placeholder="Tell us your team size and needs" /></label></> : <><Field name="subject" label="Subject" required error={errors.subject} defaultValue={requestedInterest ? `${requestedInterest} enquiry` : ""} /><label className="field" htmlFor="message"><span>Message <b aria-hidden="true">*</b></span><textarea id="message" name="message" rows="6" required aria-required="true" aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "message-error" : undefined} aria-errormessage={errors.message ? "message-error" : undefined} />{errors.message && <small id="message-error">{errors.message}</small>}</label></>}
+    {isTour ? <><Field name="preferred_datetime" label="Preferred date and time" type="datetime-local" required error={errors.preferred_datetime} /><label className="field" htmlFor="interest"><span>Service interest <b aria-hidden="true">*</b></span><select id="interest" name="interest" required aria-required="true" aria-invalid={Boolean(errors.interest)} aria-describedby={errors.interest ? "interest-error" : undefined} aria-errormessage={errors.interest ? "interest-error" : undefined} defaultValue={tourInterests.includes(requestedInterest) ? requestedInterest : ""}><option value="">Choose an option</option>{tourInterests.map((interest) => <option key={interest}>{interest}</option>)}</select>{errors.interest && <small id="interest-error">{errors.interest}</small>}</label><label className="field" htmlFor="message"><span>Team requirements</span><textarea id="message" name="message" rows="5" placeholder="Tell us your team size and needs" /></label></> : <><Field name="subject" label="Subject" required error={errors.subject} defaultValue={requestedInterest ? `${requestedInterest} enquiry` : ""} />{(requestedInterest === "Meeting Rooms" || requestedInterest === "Experiences") && <><div className="field-row"><Field name="preferred_date" label="Preferred date" type="date" /><label className="field" htmlFor="room_duration"><span>Session length</span><select id="room_duration" name="room_duration" defaultValue=""><option value="">Choose an option (optional)</option>{roomDurationOptions.map((option) => <option key={option}>{option}</option>)}</select></label></div><label className="field" htmlFor="room_layout"><span>Attendees & room format</span><select id="room_layout" name="room_layout" defaultValue=""><option value="">Choose an option (optional)</option>{roomLayoutOptions.map((option) => <option key={option}>{option}</option>)}</select></label></>}{requestedInterest === "Virtual Office" && <Field name="preferred_date" label="Preferred start date" type="date" />}<label className="field" htmlFor="message"><span>Message <b aria-hidden="true">*</b></span><textarea id="message" name="message" rows="6" required aria-required="true" aria-invalid={Boolean(errors.message)} aria-describedby={errors.message ? "message-error" : undefined} aria-errormessage={errors.message ? "message-error" : undefined} />{errors.message && <small id="message-error">{errors.message}</small>}</label></>}
     <label className="field" htmlFor="heard_from"><span>How did you hear about us?</span><select id="heard_from" name="heard_from" defaultValue=""><option value="">Choose an option (optional)</option>{heardFromOptions.map((option) => <option key={option}>{option}</option>)}</select></label>
     <p className="form-privacy-note">Your details are sent securely to Cloud Studios and handled under the <Link to="/privacy-policy">privacy policy</Link>.</p>
     <button className="primary-button submit-button" type="submit" disabled={status === "submitting"}>{status === "submitting" ? "Sending…" : isTour ? "Request a tour" : "Send enquiry"}{status !== "submitting" && <ArrowRight />}</button>
@@ -511,13 +567,15 @@ function EnquiryFormFields({ type, search }) {
 }
 
 const heardFromOptions = ["Google search", "Google Maps", "ChatGPT or another AI assistant", "Office Hub, Sharedspace or another listing site", "Social media", "Recommended by someone", "Walked or drove past", "Other"];
+const roomDurationOptions = ["Hourly — $60 + GST / hour", "Half day (up to 4 hours) — $200 + GST", "Full day (up to 8 hours) — $360 + GST", "Recurring or multi-day"];
+const roomLayoutOptions = ["Boardroom (up to 12)", "Presentation or workshop (up to 20+)", "Not sure — please advise"];
 
 function Field({ name, label, type = "text", required = false, error, ...inputProps }) {
   return <label className="field" htmlFor={name}><span>{label} {required && <b aria-hidden="true">*</b>}</span><input id={name} name={name} type={type} required={required} aria-required={required || undefined} aria-invalid={Boolean(error)} aria-describedby={error ? `${name}-error` : undefined} aria-errormessage={error ? `${name}-error` : undefined} {...inputProps} />{error && <small id={`${name}-error`}>{error}</small>}</label>;
 }
 
-function ContextFaqs({ title, items }) {
-  return <section className="context-faq section-shell"><div><p className="eyebrow">Useful before you enquire</p><h2>{title}</h2><Link className="text-link" to="/faq">View all FAQs <ArrowRight /></Link></div><div>{items.map(([question, answer], index) => <details key={question} open={index === 0}><summary><h3>{question}</h3><CaretDown /></summary><p>{answer}</p></details>)}</div></section>;
+function ContextFaqs({ title, items, currentPath }) {
+  return <section className="context-faq section-shell"><div><p className="eyebrow">Useful before you enquire</p><h2>{title}</h2><Link className="text-link" to="/faq">View all FAQs <ArrowRight /></Link></div><div>{items.map(([question, answer], index) => <details key={question} open={index === 0}><summary><h3>{question}</h3><CaretDown /></summary><p>{linkifyMentions(answer, currentPath)}</p></details>)}</div></section>;
 }
 
 const priceFaqs = faqs.filter(([question]) => question.startsWith("How much"));
@@ -544,7 +602,7 @@ function PricingPage() {
 }
 
 function FaqPage() {
-  return <><section className="form-page-heading faq-heading"><p className="eyebrow">The practical details</p><h1 tabIndex="-1">Frequently asked<br /><em>questions.</em></h1></section><section className="faq-list section-shell">{faqs.map(([question, answer], index) => <details key={question} open={index === 0}><summary><span>{String(index + 1).padStart(2, "0")}</span><h2>{question}</h2><CaretDown /></summary><p>{answer}</p></details>)}</section><TourBand /></>;
+  return <><section className="form-page-heading faq-heading"><p className="eyebrow">The practical details</p><h1 tabIndex="-1">Frequently asked<br /><em>questions.</em></h1></section><section className="faq-list section-shell">{faqs.map(([question, answer], index) => <details key={question} open={index === 0}><summary><span>{String(index + 1).padStart(2, "0")}</span><h2>{question}</h2><CaretDown /></summary><p>{linkifyMentions(answer, "/faq")}</p></details>)}</section><TourBand /></>;
 }
 
 const policies = {
@@ -565,7 +623,7 @@ function NotFound() {
 function Footer() {
   const serviceLinks = routes.slice(1, 7);
   const detailLinks = routes.slice(7);
-  return <footer className="site-footer"><div className="footer-lead"><img src={assets.logo} alt="Cloud Studios" loading="eager" decoding="async" /><h2>A calmer place<br />to do <em>good work.</em></h2></div><div className="footer-links"><div><p>Workspaces</p>{serviceLinks.map(([path, label]) => <Link key={path} to={path}>{label}</Link>)}</div><div><p>Information</p>{detailLinks.map(([path, label]) => <Link key={path} to={path}>{label}</Link>)}</div><div><p>Visit</p><address>{contact.address}</address><a href={contact.phoneHref}>{contact.phone}</a><a href={`mailto:${contact.email}`}>{contact.email}</a></div></div><div className="footer-base"><span>{contact.brand}</span><span>© {new Date().getFullYear()} Cloud Studios</span></div></footer>;
+  return <footer className="site-footer"><div className="footer-lead"><img src={assets.logo} {...imageSizeFor(assets.logo)} alt="Cloud Studios" loading="eager" decoding="async" /><h2>A calmer place<br />to do <em>good work.</em></h2></div><div className="footer-links"><div><p>Workspaces</p>{serviceLinks.map(([path, label]) => <Link key={path} to={path}>{label}</Link>)}</div><div><p>Information</p>{detailLinks.map(([path, label]) => <Link key={path} to={path}>{label}</Link>)}</div><div><p>Visit</p><address>{contact.address}</address><a href={contact.phoneHref}>{contact.phone}</a><a href={`mailto:${contact.email}`}>{contact.email}</a></div></div><div className="footer-base"><span>{contact.brand}</span><span>© {new Date().getFullYear()} Cloud Studios</span></div></footer>;
 }
 
 function MobileCallBar({ menuOpen }) {

@@ -21,6 +21,9 @@ $name = cs_clean_single_line($_POST['name'] ?? '', 120);
 $email = cs_clean_single_line($_POST['email'] ?? '', 180);
 $phone = cs_clean_single_line($_POST['phone'] ?? '', 60);
 $subject = cs_clean_single_line($_POST['subject'] ?? '', 180);
+$preferredDate = cs_clean_single_line($_POST['preferred_date'] ?? '', 40);
+$roomDuration = cs_clean_single_line($_POST['room_duration'] ?? '', 120);
+$roomLayout = cs_clean_single_line($_POST['room_layout'] ?? '', 120);
 $message = cs_clean_multiline($_POST['message'] ?? '', 5000);
 $heardFrom = cs_clean_single_line($_POST['heard_from'] ?? '', 80);
 
@@ -38,12 +41,20 @@ $logged = cs_log_submission('enquiry', $requestId, array(
   'email' => $email,
   'phone' => $phone,
   'subject' => $subject,
+  'preferred_date' => $preferredDate,
+  'room_duration' => $roomDuration,
+  'room_layout' => $roomLayout,
   'message' => $message,
   'heard_from' => $heardFrom,
 ));
 if (!$logged) {
   cs_fail(503, 'We could not safely record your enquiry right now. Please call 09 218 8670 or email admin@cloudstudios.co.nz.', $isAjax);
 }
+
+$bookingLines =
+  ($preferredDate !== '' ? "Preferred date: {$preferredDate}\n" : '') .
+  ($roomDuration !== '' ? "Session length: {$roomDuration}\n" : '') .
+  ($roomLayout !== '' ? "Attendees & format: {$roomLayout}\n" : '');
 
 $plainHeaders = "Reply-To: {$email}\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: quoted-printable";
 $adminBody =
@@ -53,6 +64,7 @@ $adminBody =
   "Email: {$email}\n" .
   'Phone: ' . ($phone !== '' ? $phone : '-') . "\n" .
   "Subject: {$subject}\n" .
+  $bookingLines .
   'Heard about us: ' . ($heardFrom !== '' ? $heardFrom : '-') . "\n\n" .
   "Message:\n{$message}\n";
 
@@ -80,7 +92,7 @@ $customerBody =
   "Reference: {$requestId}\n\n" .
   "If it’s urgent, call 09 218 8670.\n\n" .
   "Kind regards,\nCloud Studios\nLevel 2, 109 Great South Road\nEpsom, Auckland 1051, New Zealand\ncloudstudios.co.nz\n\n" .
-  "Your enquiry details:\nSubject: {$subject}\nPhone: " . ($phone !== '' ? $phone : '-') . "\nMessage:\n{$message}\n";
+  "Your enquiry details:\nSubject: {$subject}\nPhone: " . ($phone !== '' ? $phone : '-') . "\n" . $bookingLines . "Message:\n{$message}\n";
 $customerHeaders = "Reply-To: admin@cloudstudios.co.nz\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: quoted-printable";
 $customerMail = cs_send_message('enquiry-customer', $requestId, $email, 'Your Cloud Studios Enquiry', quoted_printable_encode($customerBody), $customerHeaders);
 $confirmationSent = (bool) $customerMail['ok'];

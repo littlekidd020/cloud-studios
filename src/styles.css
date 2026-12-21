@@ -19,7 +19,7 @@ body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--cream);
 body, button, input, select, textarea { font-family: "Manrope", sans-serif; }
 a { color: inherit; text-decoration: none; }
 button, input, select, textarea { color: inherit; }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; height: auto; }
 address { font-style: normal; }
 h1, h2, h3, p, figure { margin: 0; }
 button, a { -webkit-tap-highlight-color: transparent; }
@@ -39,6 +39,8 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
 .primary-button:hover svg:last-child, .light-button:hover svg:last-child { transform: translateX(5px); }
 .dark-button { color: white; background: var(--ink); border-radius: 30px; }
 .light-button { color: var(--ink); background: var(--cream); }
+.inline-link { text-decoration: underline; text-decoration-color: rgba(23, 23, 23, .32); text-underline-offset: 3px; transition: text-decoration-color .2s; }
+.inline-link:hover, .inline-link:focus-visible { text-decoration-color: var(--terracotta); }
 .text-link { display: inline-flex; align-items: center; gap: 20px; padding-bottom: 7px; border-bottom: 1px solid currentColor; font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
 .text-link svg { transition: transform .25s; }
 .text-link:hover svg { transform: translateX(6px); }
@@ -186,9 +188,11 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
 .price-heading > small { display: block; margin-top: 22px; color: #d7b372; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .price-section .light-button { margin-top: 34px; }
 .price-section .price-all-link { display: flex; width: max-content; margin-top: 30px; color: var(--cream); }
-.price-table { border-top: 1px solid rgba(255,255,255,.28); }
-.price-table div { display: flex; justify-content: space-between; gap: 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
-.price-table span { font: 500 25px/1 var(--serif); }
+.price-table { width: 100%; border-collapse: collapse; border-top: 1px solid rgba(255,255,255,.28); }
+.price-table tbody { display: block; }
+.price-table tr, .price-table div { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,.2); }
+.price-table th, .price-table span { font: 500 25px/1 var(--serif); text-align: left; }
+.price-table td { padding: 0; text-align: right; }
 .price-table strong { color: #d8b77a; font-size: 11px; line-height: 1.4; letter-spacing: .08em; text-align: right; text-transform: uppercase; }
 .gallery-strip { display: grid; grid-template-columns: 1.05fr .9fr 1.05fr; align-items: start; gap: 28px; padding-block: 120px; }
 .gallery-strip figure { aspect-ratio: 1.12; overflow: hidden; }
@@ -397,6 +401,11 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
   .context-faq { grid-template-columns: 1fr; gap: 42px; }
   .context-faq > div:first-child { position: static; }
   .footer-links { padding-left: 0; }
+  .text-link, .price-section .price-all-link, .pricing-table tbody th a { display: inline-flex; align-items: center; min-height: 44px; }
+  .contact-card > div { gap: 6px; }
+  .contact-card a { min-height: 44px; }
+  .footer-links > div { gap: 2px; }
+  .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
 @media (max-width: 620px) {
@@ -438,7 +447,7 @@ em { position: relative; color: inherit; font-style: italic; font-weight: 400; }
   .service-facts article:first-child { border-top: 0; }
   .service-facts strong { margin-top: 12px; font-size: 22px; }
   .price-section { padding: 85px 24px; }
-  .price-table span { font-size: 21px; }
+  .price-table th, .price-table span { font-size: 21px; }
   .price-table strong { max-width: 170px; }
   .gallery-strip { grid-template-columns: 1fr; padding-block: 80px; }
   .gallery-strip figure, .gallery-strip figure:nth-child(2), .gallery-strip figure:last-child { aspect-ratio: 4 / 3; }

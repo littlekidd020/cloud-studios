@@ -42,7 +42,39 @@ export const assets = {
   mosaicCommunity: "/assets/cloud-studios/mosaic-community-v2.webp",
 };
 
-export const allImageSources = [...new Set(Object.values(assets))];
+export const imageDimensions = {
+  "/assets/cloud-studios/logo.webp": [1161, 1280],
+  "/assets/cloud-studios/office-o1-v4.webp": [1467, 1072],
+  "/assets/cloud-studios/office-o2-v4.webp": [1672, 940],
+  "/assets/cloud-studios/office-o3-v4.webp": [1672, 941],
+  "/assets/cloud-studios/desks-hero-v4.webp": [1536, 1024],
+  "/assets/cloud-studios/desks-wide-v4.webp": [1672, 941],
+  "/assets/cloud-studios/desks-d2-v4.webp": [1672, 941],
+  "/assets/cloud-studios/meeting-hero-v2.webp": [1538, 1023],
+  "/assets/cloud-studios/meeting-m1.webp": [1448, 1086],
+  "/assets/cloud-studios/meeting-classroom-v3.webp": [1280, 729],
+  "/assets/cloud-studios/meeting-2-v2.webp": [1528, 1029],
+  "/assets/cloud-studios/meeting-4-v2.webp": [1710, 919],
+  "/assets/cloud-studios/virtual-hero-v2.webp": [1537, 1023],
+  "/assets/cloud-studios/experiences-hero-v4.webp": [1448, 1086],
+  "/assets/cloud-studios/community-hero-v3.webp": [1536, 1024],
+  "/assets/cloud-studios/building-v4.webp": [1660, 948],
+  "/assets/cloud-studios/location-building-hd-v6.webp": [2048, 1170],
+  "/assets/cloud-studios/location-building-hd-v6-4k.webp": [4096, 2340],
+  "/assets/cloud-studios/mosaic-office-v2.webp": [1468, 1071],
+  "/assets/cloud-studios/mosaic-meeting-v2.webp": [1402, 1122],
+  "/assets/cloud-studios/mosaic-community-v2.webp": [1529, 1028],
+};
+
+export function imageSizeFor(source) {
+  const pair = imageDimensions[source];
+  return pair ? { width: pair[0], height: pair[1] } : {};
+}
+
+// Exclude the 4096w high-DPR srcset derivative from background cache warming; browsers request it via srcSet only when needed.
+export const allImageSources = [
+  ...new Set(Object.entries(assets).filter(([key]) => key !== "location4k").map(([, source]) => source)),
+];
 
 export const routes = [
   ["/", "Home"],
@@ -266,7 +298,7 @@ export const pageMeta = {
   "/community": { title: "Professional Workspace Community Epsom | Cloud Studios", description: "A calm, work-oriented community for independent professionals and small teams in Epsom, Auckland." },
   "/contact": { title: "Contact Cloud Studios Epsom", description: "Contact Cloud Studios about serviced offices, desks, meeting rooms, virtual office services or experiences in Epsom." },
   "/book-a-tour": { title: "Book a Cloud Studios Tour | Epsom Auckland", description: "Request a quick, no-pressure tour of Cloud Studios at 109 Great South Road, Epsom." },
-  "/pricing": { title: "Workspace Prices Epsom Auckland | Cloud Studios", description: "Current Cloud Studios prices: private offices from $1,200, dedicated desks from $300 a month, meeting rooms from $60 an hour and a virtual office at $108 a month, all + GST, in Epsom." },
+  "/pricing": { title: "Workspace Prices Epsom Auckland | Cloud Studios", description: "Cloud Studios prices in Epsom, Auckland: offices from $1,200/mo, dedicated desks from $300/mo, meeting rooms from $60/hr and virtual office $108/mo + GST." },
   "/faq": { title: "Cloud Studios FAQ | Epsom Workspace", description: "Answers about Cloud Studios office suites, dedicated desks, meeting rooms, virtual office services, access and parking." },
   "/privacy-policy": { title: "Privacy Policy | Cloud Studios", description: "How Cloud Studios handles information submitted through enquiries, tour requests and website use." },
   "/workplace-policy": { title: "Workplace Policy | Cloud Studios", description: "Professional conduct, access, shared-space, guest, safety and privacy expectations at Cloud Studios." },
@@ -445,21 +477,32 @@ export function structuredDataForPath(rawPath) {
   if (path === "/faq") graph.push(faqEntity(faqs.filter(([question]) => !/opening hours/i.test(question))));
 
   if (path === "/pricing") {
+    const pricedTiers = [
+      { name: "Private Office Suites", url: `${siteUrl}/office-suites`, description: services[0].price, price: 1200, unit: "month" },
+      { name: "Part-time dedicated desk", url: `${siteUrl}/dedicated-desks`, description: deskPartTime[1], price: 300, unit: "month" },
+      { name: "Full-time dedicated desk", url: `${siteUrl}/dedicated-desks`, description: deskFullTime[1], price: 430, unit: "month" },
+      { name: "Meeting & training room (hourly)", url: `${siteUrl}/meeting-rooms`, description: meetingHourly[1], price: 60, unit: "hour" },
+      { name: "Meeting & training room (half day, up to 4 hours)", url: `${siteUrl}/meeting-rooms`, description: meetingHalfDay[1], price: 200, unit: "half day" },
+      { name: "Meeting & training room (full day, up to 8 hours)", url: `${siteUrl}/meeting-rooms`, description: meetingFullDay[1], price: 360, unit: "day" },
+      { name: "Virtual Office", url: `${siteUrl}/virtual-office-auckland`, description: services[3].price, price: 108, unit: "month" },
+    ];
     graph.push({
       "@type": "OfferCatalog",
       "@id": `${pageUrl}#prices`,
       name: "Cloud Studios workspace prices",
       url: pageUrl,
-      itemListElement: services.filter((item) => item.offer).map((item) => ({
+      itemListElement: pricedTiers.map((tier) => ({
         "@type": "Offer",
-        url: `${siteUrl}${item.path}`,
-        description: item.price,
+        name: tier.name,
+        url: tier.url,
+        description: tier.description,
         priceCurrency: "NZD",
-        price: item.offer.price,
-        priceSpecification: { "@type": "UnitPriceSpecification", priceCurrency: "NZD", price: item.offer.price, unitText: item.offer.unit, valueAddedTaxIncluded: false },
-        itemOffered: { "@type": "Service", name: item.title, url: `${siteUrl}${item.path}`, provider: { "@id": businessId } },
+        price: tier.price,
+        priceSpecification: { "@type": "UnitPriceSpecification", priceCurrency: "NZD", price: tier.price, unitText: tier.unit, valueAddedTaxIncluded: false },
+        itemOffered: { "@type": "Service", name: tier.name, url: tier.url, provider: { "@id": businessId } },
       })),
     });
+    graph.push(faqEntity(faqs.filter(([question]) => question.startsWith("How much"))));
   }
 
   return { "@context": "https://schema.org", "@graph": graph };

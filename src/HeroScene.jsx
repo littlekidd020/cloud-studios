@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { assets } from "./site.js";
+import { assets, imageSizeFor } from "./site.js";
 
 const textures = [assets.desksTwo, assets.officeTwo, assets.meeting];
 
@@ -69,7 +69,7 @@ export function HeroScene() {
       group = new THREE.Group();
       scene.add(group);
 
-      const loader = new THREE.TextureLoader();
+      const loader = new THREE.TextureLoader().setCrossOrigin(undefined);
       let loadedTextures = 0;
       const borderMaterial = new THREE.MeshBasicMaterial({ color: 0xf4f0e8, toneMapped: false, depthTest: false, depthWrite: false });
       const frames = [
@@ -133,9 +133,9 @@ export function HeroScene() {
 
 function StaticCollage() {
   return <div className="static-collage">
-    <img src={textures[0]} alt="" loading="eager" decoding="async" fetchPriority="high" />
-    <img src={textures[1]} alt="" loading="eager" decoding="async" fetchPriority="high" />
-    <img src={textures[2]} alt="" loading="eager" decoding="async" fetchPriority="high" />
+    <img src={textures[0]} {...imageSizeFor(textures[0])} alt="" loading="eager" decoding="async" fetchPriority="high" />
+    <img src={textures[1]} {...imageSizeFor(textures[1])} alt="" loading="eager" decoding="async" fetchPriority="high" />
+    <img src={textures[2]} {...imageSizeFor(textures[2])} alt="" loading="eager" decoding="async" fetchPriority="high" />
   </div>;
 }
 

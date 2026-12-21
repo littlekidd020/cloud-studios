@@ -122,7 +122,10 @@ test("build prerenders crawlable pages and crawler files", { skip: !existsSync(n
     assert.match(html, /<h1[\s>]/);
     assert.ok(html.includes(`<link rel="canonical" href="https://cloudstudios.co.nz${route}" />`));
     assert.ok(read("sitemap.xml").includes(`<loc>https://cloudstudios.co.nz${route}</loc>`));
+    const imgTags = html.match(/<img\b[^>]*>/g) || [];
+    assert.ok(imgTags.length > 0 && imgTags.every((tag) => /\bwidth="\d+"/.test(tag) && /\bheight="\d+"/.test(tag)), `all images sized on ${route}`);
   }
+  assert.match(read("meeting-rooms/index.html"), /<table class="price-table"/);
   assert.match(read("meeting-rooms/index.html"), /\$60 \/ hour/);
   assert.match(read("faq/index.html"), /How much is a dedicated desk\?/);
   assert.match(read("404.html"), /noindex,follow/);
@@ -140,9 +143,13 @@ test("pricing page repeats only the published prices", () => {
   assert.ok(published.every((price) => priceList.some((row) => row.price === price)));
   for (const figure of ["$1,200", "$300", "$430", "$60", "$200", "$360", "$108"]) assert.ok(pricingSummary.includes(figure), figure);
   assert.ok(priceList.some((row) => row.path === "/virtual-office-auckland" && row.price === "$108 + GST / month"));
-  const catalog = structuredDataForPath("/pricing")["@graph"].find((item) => item["@type"] === "OfferCatalog");
-  assert.deepEqual(catalog.itemListElement.map((offer) => offer.price), [1200, 300, 60, 108]);
+  assert.ok(pageMeta["/pricing"].description.length >= 120 && pageMeta["/pricing"].description.length <= 160);
+  const pricingGraph = structuredDataForPath("/pricing")["@graph"];
+  const catalog = pricingGraph.find((item) => item["@type"] === "OfferCatalog");
+  assert.deepEqual(catalog.itemListElement.map((offer) => offer.price), [1200, 300, 430, 60, 200, 360, 108]);
   assert.ok(catalog.itemListElement.every((offer) => offer.priceSpecification.valueAddedTaxIncluded === false));
+  const pricingFaq = pricingGraph.find((item) => item["@type"] === "FAQPage");
+  assert.equal(pricingFaq.mainEntity.length, 4);
 });
 
 test("opening hours appear in page copy but never in structured data", () => {

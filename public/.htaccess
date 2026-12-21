@@ -32,6 +32,16 @@ AddCharset UTF-8 .html .txt .xml
 </IfModule>
 
 <IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+
+  <Files "google2583a46381846816.html">
+    Header set X-Robots-Tag "noindex, nofollow"
+  </Files>
+
+  <FilesMatch "\.html$">
+    Header set Cache-Control "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+  </FilesMatch>
+
   <FilesMatch "^(llms|robots)\.txt$">
     Header set Cache-Control "public, max-age=3600"
   </FilesMatch>
