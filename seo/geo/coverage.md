@@ -1,6 +1,6 @@
 # AI-visibility coverage by engine
 
-Last updated 2026-12-16. Source: `seo/geo/ledger.csv` (85 valid runs, 0 invalid) and the live `robots.txt`.
+Last updated 2026-12-22. Source: `seo/geo/ledger.csv` (85 valid runs, 0 invalid) and the live `robots.txt`.
 
 Three things are kept apart for every engine:
 - **Crawler allowed**: robots.txt lets its bots in.
@@ -25,7 +25,8 @@ Notes
   - **Claude:** check the Brave index (planned 2026-12-18), then run the frozen prompts in Claude.
   - **Copilot:** run it once Bing has crawled the money pages (Bing Webmaster Tools signed in 2026-12-15; 1 of 17 URLs indexed; recheck about 2026-12-22).
   - **All engines:** re-run late December or early January, with repeats.
-  - **ChatGPT index:** repeat the check below about 2026-12-22, together with the Bing recheck.
+  - **ChatGPT index:** rechecked 2026-12-22: unchanged (homepage plus the same stale slash copies; `/pricing` 0 results). Next check mid-January.
+  - **Bing (2026-12-22):** still 1 of 16 URLs indexed (privacy policy). Homepage and `/office-suites`: "Discovered but not crawled". `/pricing`: **"Blocked – URL cannot appear on Bing"**, although its Live URL test says it can be indexed (one notice: meta description 183 characters, too long). No manual URL blocks in Bing Webmaster Tools (0 active). Bing gives no reason; most likely its quality filter on a young site with few links. Next check mid-January.
 
 ## When to judge a change (Ahrefs data, skill sources #211 and #213)
 - ChatGPT's cited sources change a lot from day to day: 59% were gone the next day, and about three quarters of those came back within 20 days. Compare windows of **20 days or more**, never one day against the next.

@@ -117,6 +117,8 @@ Order by how each site takes a listing (2026-12-16). Quickest first, so a few mi
 | D | Operator/partner account with terms | 1 coworkbooking; 5 workin.space | ~30 min; read the commission terms first |
 | E | Already listed: update or pitch | 12 sharedspace | — |
 
+**Before paying any listing site** (skill source #257): several paid directories run on expired high-authority domains and send no visitors. Check first: (1) a `site:<domain>` Google search shows its pages; (2) it ranks or gets real traffic for a search like "coworking auckland"; (3) how many outbound links each listing page carries (hundreds = a link farm). A high DR/DA score alone means nothing. Everything above is free or commission-only, so this applies only if a site asks for money.
+
 Within each group, do the AI-cited site first (5 workin.space and 11 getnomadr are cited in AI answers). At most a few a day; don't spray every site in one afternoon.
 
 ### Draft A: email to an editorial list (Hnry, Creative HQ, Surf Office, Indy, getnomadr)
